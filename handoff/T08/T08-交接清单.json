@@ -1,6 +1,7 @@
 {
   "task_id": "T08",
   "status": "not_started",
+  "task_title": "共享详情、目录与逐步阅读",
   "baseline_versions": {
     "requirement": "待填写",
     "review": "待填写",
@@ -8,7 +9,10 @@
     "execution": "待填写",
     "tests": "待填写"
   },
-  "direct_dependencies": [],
+  "direct_dependencies": [
+    "T02A",
+    "T07B"
+  ],
   "required_files": [],
   "exported_files": [],
   "changed_files": [],
@@ -21,5 +25,10 @@
     "files": []
   },
   "known_issues": [],
-  "downstream_tasks": []
+  "downstream_tasks": [
+    "T09",
+    "T11A",
+    "T12A",
+    "T19"
+  ]
 }

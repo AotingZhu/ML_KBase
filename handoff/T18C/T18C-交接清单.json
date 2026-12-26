@@ -1,6 +1,7 @@
 {
   "task_id": "T18C",
   "status": "not_started",
+  "task_title": "全库编译与产物核对",
   "baseline_versions": {
     "requirement": "待填写",
     "review": "待填写",
@@ -8,7 +9,15 @@
     "execution": "待填写",
     "tests": "待填写"
   },
-  "direct_dependencies": [],
+  "direct_dependencies": [
+    "T07B",
+    "T09",
+    "T10",
+    "T13",
+    "T16",
+    "T18A",
+    "T18B"
+  ],
   "required_files": [],
   "exported_files": [],
   "changed_files": [],
@@ -21,5 +30,7 @@
     "files": []
   },
   "known_issues": [],
-  "downstream_tasks": []
+  "downstream_tasks": [
+    "T19"
+  ]
 }

@@ -1,6 +1,7 @@
 {
   "task_id": "T05",
   "status": "not_started",
+  "task_title": "六因素评分、判级与调级",
   "baseline_versions": {
     "requirement": "待填写",
     "review": "待填写",
@@ -8,7 +9,10 @@
     "execution": "待填写",
     "tests": "待填写"
   },
-  "direct_dependencies": [],
+  "direct_dependencies": [
+    "T03",
+    "T04"
+  ],
   "required_files": [],
   "exported_files": [],
   "changed_files": [],
@@ -21,5 +25,10 @@
     "files": []
   },
   "known_issues": [],
-  "downstream_tasks": []
+  "downstream_tasks": [
+    "T06",
+    "T17",
+    "T15",
+    "T16"
+  ]
 }

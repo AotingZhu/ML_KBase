@@ -1,6 +1,7 @@
 {
   "task_id": "T03",
   "status": "not_started",
+  "task_title": "知识点身份、位置与双路径索引",
   "baseline_versions": {
     "requirement": "待填写",
     "review": "待填写",
@@ -21,5 +22,13 @@
     "files": []
   },
   "known_issues": [],
-  "downstream_tasks": []
+  "downstream_tasks": [
+    "T04",
+    "T07A",
+    "T05",
+    "T17",
+    "T07B",
+    "T13",
+    "T09"
+  ]
 }

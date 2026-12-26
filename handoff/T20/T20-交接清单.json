@@ -1,6 +1,7 @@
 {
   "task_id": "T20",
   "status": "not_started",
+  "task_title": "三平台最终只读验收",
   "baseline_versions": {
     "requirement": "待填写",
     "review": "待填写",
@@ -8,7 +9,10 @@
     "execution": "待填写",
     "tests": "待填写"
   },
-  "direct_dependencies": [],
+  "direct_dependencies": [
+    "T19",
+    "T02B"
+  ],
   "required_files": [],
   "exported_files": [],
   "changed_files": [],

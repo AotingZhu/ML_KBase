@@ -1,6 +1,7 @@
 {
   "task_id": "T07A",
   "status": "not_started",
+  "task_title": "详情结构、片段与逻辑锚点",
   "baseline_versions": {
     "requirement": "待填写",
     "review": "待填写",
@@ -8,7 +9,10 @@
     "execution": "待填写",
     "tests": "待填写"
   },
-  "direct_dependencies": [],
+  "direct_dependencies": [
+    "T01",
+    "T03"
+  ],
   "required_files": [],
   "exported_files": [],
   "changed_files": [],
@@ -21,5 +25,9 @@
     "files": []
   },
   "known_issues": [],
-  "downstream_tasks": []
+  "downstream_tasks": [
+    "T07B",
+    "T18A",
+    "T09"
+  ]
 }

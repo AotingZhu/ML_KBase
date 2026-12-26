@@ -1,6 +1,7 @@
 {
   "task_id": "T01",
   "status": "not_started",
+  "task_title": "离线入口与加载清单",
   "baseline_versions": {
     "requirement": "待填写",
     "review": "待填写",
@@ -21,5 +22,8 @@
     "files": []
   },
   "known_issues": [],
-  "downstream_tasks": []
+  "downstream_tasks": [
+    "T02A",
+    "T07A"
+  ]
 }

@@ -1,6 +1,7 @@
 {
   "task_id": "T19",
   "status": "not_started",
+  "task_title": "唯一整包装配与联验",
   "baseline_versions": {
     "requirement": "待填写",
     "review": "待填写",
@@ -8,7 +9,20 @@
     "execution": "待填写",
     "tests": "待填写"
   },
-  "direct_dependencies": [],
+  "direct_dependencies": [
+    "T02A",
+    "T07B",
+    "T08",
+    "T09",
+    "T10",
+    "T12A",
+    "T13",
+    "T14",
+    "T15",
+    "T16",
+    "T18C",
+    "T18D"
+  ],
   "required_files": [],
   "exported_files": [],
   "changed_files": [],
@@ -21,5 +35,7 @@
     "files": []
   },
   "known_issues": [],
-  "downstream_tasks": []
+  "downstream_tasks": [
+    "T20"
+  ]
 }

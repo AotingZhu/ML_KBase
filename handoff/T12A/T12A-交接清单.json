@@ -1,6 +1,7 @@
 {
   "task_id": "T12A",
   "status": "not_started",
+  "task_title": "动态演示与时序控制框架",
   "baseline_versions": {
     "requirement": "待填写",
     "review": "待填写",
@@ -8,7 +9,11 @@
     "execution": "待填写",
     "tests": "待填写"
   },
-  "direct_dependencies": [],
+  "direct_dependencies": [
+    "T06",
+    "T08",
+    "T11A"
+  ],
   "required_files": [],
   "exported_files": [],
   "changed_files": [],
@@ -21,5 +26,8 @@
     "files": []
   },
   "known_issues": [],
-  "downstream_tasks": []
+  "downstream_tasks": [
+    "T18B",
+    "T19"
+  ]
 }
