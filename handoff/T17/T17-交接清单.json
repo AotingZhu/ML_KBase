@@ -1,33 +1,115 @@
 {
   "task_id": "T17",
-  "status": "not_started",
+  "status": "blocked",
   "task_title": "正式基础数据与评分审计",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "01 V1.1 @ b3b70063e01bd88ef94025b114741599a2c17754",
+    "review": "02 @ b3b70063e01bd88ef94025b114741599a2c17754",
+    "technical": "03 V1.3 @ b3b70063e01bd88ef94025b114741599a2c17754",
+    "execution": "04 @ b3b70063e01bd88ef94025b114741599a2c17754",
+    "tests": "05 测试用例及审核报告 @ b3b70063e01bd88ef94025b114741599a2c17754"
   },
   "direct_dependencies": [
     "T03",
     "T04",
     "T05"
   ],
-  "required_files": [],
+  "required_files": [
+    "handoff/T17/T17-交接摘要.md"
+  ],
   "exported_files": [],
-  "changed_files": [],
+  "changed_files": [
+    "handoff/T17/T17-交接摘要.md",
+    "handoff/T17/T17-交接清单.json",
+    "handoff/T17/T17-证据索引.md",
+    "handoff/T17/evidence/check.cjs",
+    "handoff/T17/evidence/results.txt"
+  ],
   "acceptance": {
     "status": "not_verified",
-    "items": []
+    "items": [
+      {
+        "scene": "01",
+        "req_ac": "005、007～009",
+        "status": "not_verified",
+        "evidence": "E2"
+      },
+      {
+        "scene": "03",
+        "req_ac": "030、030-01～06、031～035",
+        "status": "not_verified",
+        "evidence": "E5"
+      },
+      {
+        "scene": "04",
+        "req_ac": "036～041",
+        "status": "not_verified",
+        "evidence": "E5"
+      },
+      {
+        "scene": "07",
+        "req_ac": "058～067、067-01～02、068～070",
+        "status": "not_verified",
+        "evidence": "E3、E4"
+      },
+      {
+        "scene": "08",
+        "req_ac": "078～083、085",
+        "status": "not_verified",
+        "evidence": "E4"
+      },
+      {
+        "scene": "16",
+        "req_ac": "151、152",
+        "status": "not_verified",
+        "evidence": "E3、E4、E6"
+      },
+      {
+        "scene": "17",
+        "req_ac": "155、159、163",
+        "status": "not_verified",
+        "evidence": "E2、E5"
+      }
+    ]
   },
   "evidence": {
     "index_file": "handoff/T17/T17-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T17/evidence/check.cjs",
+      "handoff/T17/evidence/results.txt"
+    ]
   },
-  "known_issues": [],
+  "known_issues": [
+    "M1 缺正式材料、提供方、结构版本和批次 ID 范围",
+    "M2 缺身份及实际位置依据",
+    "M3 缺正式关系依据",
+    "M4 缺逐点评分与调级依据，T18C 无审计源"
+  ],
   "downstream_tasks": [
     "T18A",
     "T18D"
+  ],
+  "task_version": "T17 v1",
+  "branch": "task/T17",
+  "input_commit": "b3b70063e01bd88ef94025b114741599a2c17754",
+  "input_files": [
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-基线索引.md",
+    "execution/cards/T17.md",
+    "execution/excerpts/T17-01-需求依据.md",
+    "execution/excerpts/T17-03-技术依据.md",
+    "baseline/01-需求规格书-冻结版.md",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md",
+    "handoff/T03/T03-交接清单.json",
+    "handoff/T03/T03-交接摘要.md",
+    "runtime/assets/data/identity.js",
+    "handoff/T04/T04-交接清单.json",
+    "handoff/T04/T04-交接摘要.md",
+    "runtime/assets/data/relations.js",
+    "handoff/T05/T05-交接清单.json",
+    "handoff/T05/T05-交接摘要.md",
+    "runtime/assets/data/ratings.js"
   ]
 }

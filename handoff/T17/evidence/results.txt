@@ -1,0 +1,24 @@
+T03 v1 01051eaf06b0293a1b50b42704e189ded963ed23 runtime/assets/data/identity.js 713765c3e7b65fe5217cc68e5bb24d76618d7c51fe0c5330414ed5429b216991
+T04 v1 eb61841fed97eea2595e2c97324dbf82b10b1c51 runtime/assets/data/relations.js 757f19e361c4dec6c100ec1b9b9d06aa4f523e4a72c69ce61a5443709d56b819
+T05 v1 36f9700cf33cf06499a60038db2ad68d3cdef76c runtime/assets/data/ratings.js 7d2e008afecc2a0fd15b23282556e4c859f1df9d8ca5975452b27fa2b5bab38d
+输入树 b3b70063e01bd88ef94025b114741599a2c17754 [ 'baseline', 'execution', 'handoff', 'runtime' ]
+primary primary 接受
+primary primary 接受
+primary reference 接受
+reference primary 接受
+primary null 接受
+null primary 接受
+reference reference 拒收
+reference reference 拒收
+reference null 拒收
+null reference 拒收
+null null 拒收
+null null 拒收
+同维多主 两维均拒收
+单条前置及反推通过，前置环和显式与推导进阶并集环分别拒收
+30 档受控取值和加权复算一致
+2.95 一般
+3 重要
+3.95 重要
+4 核心
+仅受控验证，正式批次、逐 ID 位置、关系与评分审计均未核实
