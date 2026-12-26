@@ -1,32 +1,192 @@
 {
   "task_id": "T14",
-  "status": "not_started",
+  "status": "completed",
   "task_title": "最短路径与其余有效路径查询",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "01 V1.1 @ 1ed8eafff5dcb140f8bf8ea8a5d9bee3736b132f",
+    "review": "02 @ 1ed8eafff5dcb140f8bf8ea8a5d9bee3736b132f",
+    "technical": "03 V1.3 @ 1ed8eafff5dcb140f8bf8ea8a5d9bee3736b132f",
+    "execution": "04 @ 1ed8eafff5dcb140f8bf8ea8a5d9bee3736b132f",
+    "tests": "05 测试用例与审核报告 @ 1ed8eafff5dcb140f8bf8ea8a5d9bee3736b132f"
   },
   "direct_dependencies": [
     "T13"
   ],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "handoff/T14/T14-交接摘要.md",
+    "runtime/assets/js/paths.js"
+  ],
+  "exported_files": [
+    "handoff/T14/T14-交接摘要.md",
+    "handoff/T14/T14-交接清单.json",
+    "handoff/T14/T14-证据索引.md",
+    "handoff/T14/evidence/check.cjs",
+    "handoff/T14/evidence/expected.json",
+    "handoff/T14/evidence/results.txt",
+    "runtime/assets/js/paths.js"
+  ],
+  "changed_files": [
+    "handoff/T14/T14-交接摘要.md",
+    "handoff/T14/T14-交接清单.json",
+    "handoff/T14/T14-证据索引.md",
+    "handoff/T14/evidence/check.cjs",
+    "handoff/T14/evidence/expected.json",
+    "handoff/T14/evidence/results.txt",
+    "runtime/assets/js/paths.js"
+  ],
   "acceptance": {
-    "status": "not_verified",
-    "items": []
+    "status": "controlled_pass",
+    "scope": "T14 受控查路和续查。正式回测、界面、整包及三平台未核实",
+    "scenarios": [
+      "01",
+      "08",
+      "09",
+      "10",
+      "16"
+    ],
+    "support": "REQ/AC-011、071、073～077、084、091、093、101、144～146、162、EX-001～008",
+    "items": [
+      {
+        "req": "REQ-094",
+        "ac": "AC-094",
+        "status": "controlled_pass",
+        "evidence": [
+          "E02a",
+          "E02c",
+          "E02d",
+          "E04",
+          "E05",
+          "E06"
+        ]
+      },
+      {
+        "req": "REQ-095",
+        "ac": "AC-095",
+        "status": "controlled_pass",
+        "evidence": [
+          "E02a",
+          "E02b",
+          "E02c",
+          "E03",
+          "E04"
+        ]
+      },
+      {
+        "req": "REQ-096",
+        "ac": "AC-096",
+        "status": "controlled_pass",
+        "evidence": [
+          "E02a",
+          "E02c",
+          "E04",
+          "E06"
+        ]
+      },
+      {
+        "req": "REQ-097",
+        "ac": "AC-097",
+        "status": "controlled_pass",
+        "evidence": [
+          "E01",
+          "E02a",
+          "E02b",
+          "E04"
+        ]
+      },
+      {
+        "req": "REQ-098",
+        "ac": "AC-098",
+        "status": "controlled_pass",
+        "evidence": [
+          "E02a",
+          "E02c",
+          "E04",
+          "E06"
+        ]
+      },
+      {
+        "req": "REQ-099",
+        "ac": "AC-099",
+        "status": "controlled_pass",
+        "evidence": [
+          "E02a",
+          "E03",
+          "E04"
+        ]
+      },
+      {
+        "req": "REQ-100",
+        "ac": "AC-100",
+        "status": "controlled_pass",
+        "evidence": [
+          "E02a",
+          "E03",
+          "E04"
+        ]
+      },
+      {
+        "req": "REQ-147",
+        "ac": "AC-147",
+        "status": "controlled_pass",
+        "evidence": [
+          "E02a",
+          "E02d",
+          "E04",
+          "E05"
+        ]
+      }
+    ]
   },
   "evidence": {
     "index_file": "handoff/T14/T14-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T14/evidence/check.cjs",
+      "handoff/T14/evidence/expected.json",
+      "handoff/T14/evidence/results.txt"
+    ]
   },
   "known_issues": [],
   "downstream_tasks": [
     "T15",
     "T18D",
     "T19"
-  ]
+  ],
+  "task_version": "T14 v1",
+  "branch": "task/T14",
+  "base_commit": "1ed8eafff5dcb140f8bf8ea8a5d9bee3736b132f",
+  "inputs": [
+    "baseline/01-需求规格书-冻结版.md",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md",
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-基线索引.md",
+    "execution/cards/T14.md",
+    "execution/excerpts/T14-01-需求依据.md",
+    "execution/excerpts/T14-03-技术依据.md",
+    "handoff/T13/T13-交接摘要.md",
+    "handoff/T13/T13-交接清单.json",
+    "handoff/T13/T13-证据索引.md",
+    "handoff/T14/T14-交接摘要.md",
+    "handoff/T14/T14-交接清单.json",
+    "handoff/T14/T14-证据索引.md",
+    "runtime/assets/js/graphs.js"
+  ],
+  "dependency_versions": {
+    "T13": {
+      "version": "T13 v1",
+      "status": "completed",
+      "merge": "17ec3ce2d591febf3365bd5336715fdaddc60eea",
+      "pr": 16,
+      "manifest": "handoff/T13/T13-交接清单.json"
+    }
+  },
+  "sha256": {
+    "handoff/T14/T14-交接摘要.md": "966e20526db19893cc37b2c8e4ae06f4e1dfcadbf23f1fe7faea84855a02e0bc",
+    "handoff/T14/T14-证据索引.md": "0a59f1e55579ab2bee75eacdf7e9dcad24c2ff62e5ed74454efe2063933312a5",
+    "handoff/T14/evidence/check.cjs": "c359b199a0f2911f2bcacf1180c3fed560371d86b65a478100a97bde960e0fda",
+    "handoff/T14/evidence/expected.json": "f0d9921e6bd39cbf4ff03ca31bf2b47ba4c5afde380504fc45681b3a4e317b16",
+    "handoff/T14/evidence/results.txt": "f76c852953cf8f37c718f9e04be78bbdf7808f8d4f1651d261f3e5290131d632",
+    "runtime/assets/js/paths.js": "303c030b0c12233e5e7cb880a6e58bce7def541342068fe1eb60b2380c6d5255"
+  }
 }
