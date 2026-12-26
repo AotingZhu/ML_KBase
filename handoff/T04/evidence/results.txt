@@ -1,0 +1,41 @@
+E-001 九类显式记录及反向推导
+[{"fromId":"A","toId":"B","type":"REQ-058","fromRole":"当前知识","toRole":"必要前置","sources":[{"index":0,"derived":false,"basis":"受控/REQ-058/A/B","reason":"B 是 A 的必要前置"}]},{"fromId":"B","toId":"A","type":"REQ-059","fromRole":"当前知识","toRole":"后续进阶","sources":[{"index":0,"derived":true,"basis":"受控/REQ-058/A/B","reason":"B 是 A 的必要前置"}]}]
+[{"fromId":"A","toId":"B","type":"REQ-059","fromRole":"当前知识","toRole":"后续进阶","sources":[{"index":0,"derived":false,"basis":"受控/REQ-059/A/B","reason":"B 是 A 的后续进阶"}]}]
+[{"fromId":"A","toId":"B","type":"REQ-060","fromRole":"整体","toRole":"组成部分","sources":[{"index":0,"derived":false,"basis":"受控/REQ-060/A/B","reason":"B 是 A 的组成部分"}]}]
+[{"fromId":"A","toId":"B","type":"REQ-061","fromRole":"并列项","toRole":"并列项","sources":[{"index":0,"derived":false,"basis":"受控/REQ-061/A/B","reason":"A 与 B 同类并列"}]}]
+[{"fromId":"A","toId":"B","type":"REQ-062","fromRole":"相似易混项","toRole":"相似易混项","sources":[{"index":0,"derived":false,"basis":"受控/REQ-062/A/B","reason":"A 与 B 易混淆"}]}]
+[{"fromId":"A","toId":"B","type":"REQ-063","fromRole":"对比替代项","toRole":"对比替代项","sources":[{"index":0,"derived":false,"basis":"受控/REQ-063/A/B","reason":"A 与 B 可对比"}]}]
+[{"fromId":"A","toId":"B","type":"REQ-064","fromRole":"原理","toRole":"应用","sources":[{"index":0,"derived":false,"basis":"受控/REQ-064/A/B","reason":"B 应用原理 A"}]}]
+[{"fromId":"A","toId":"B","type":"REQ-065","fromRole":"上游","toRole":"下游","sources":[{"index":0,"derived":false,"basis":"受控/REQ-065/A/B","reason":"流程 A 先于 B"}]}]
+[{"fromId":"A","toId":"B","type":"REQ-066","fromRole":"原方法","toRole":"演化方法","sources":[{"index":0,"derived":false,"basis":"受控/REQ-066/A/B","reason":"B 由 A 演化"}]}]
+E-002 位置隔离、流程隔离、单向推导
+M、N 共同引用 C，D/E 同分支，空输入 → []
+仅先后 → REQ-065，单有进阶 → REQ-059
+E-003 跨维度汇聚、同点对多类型及重复来源
+A 仅流程，B/D/E 仅模型，C 流程主、模型仅引用，E 无边。E=显式 D=推导
+[["A","B","REQ-058",["E0","E5"]],["A","C","REQ-058",["E1"]],["B","D","REQ-058",["E2"]],["C","D","REQ-058",["E3"]],["B","A","REQ-059",["E4","D0","D5"]],["A","B","REQ-062",["E6"]],["C","A","REQ-059",["D1"]],["D","B","REQ-059",["D2"]],["D","C","REQ-059",["D3"]]]
+E-004 输入拒收
+basis relations[0].basis 缺失或无效
+basis relations[0].basis 缺失或无效
+basis relations[0].basis 缺失或无效
+reason relations[0].reason 缺失或无效
+reason relations[0].reason 缺失或无效
+reason relations[0].reason 缺失或无效
+悬空起点 relations[0].fromId 目标不存在 X
+悬空终点 relations[1].toId 目标不存在 X
+引用冒充关系 relations[0] 无效类型 REQ-067
+伪造来源 relations[0].derived 非法字段
+篡改角色 relations[0].toRole 非法字段
+无主 points[0] A 无主要归属
+E-005 先验依赖，再验进阶并集
+自环 必要前置成环：A → A (REQ-058 显式relations[0])
+多步环 必要前置成环：B → C (REQ-058 显式relations[1])，C → D (REQ-058 显式relations[2])，D → B (REQ-058 显式relations[3])
+自环 后续进阶成环：A → A (REQ-059 显式relations[0])
+多步环 后续进阶成环：B → C (REQ-059 显式relations[1])，C → D (REQ-059 显式relations[2])，D → B (REQ-059 显式relations[3])
+合成环 后续进阶成环：A → C (REQ-059 显式relations[1])，C → B (REQ-059 推导自relations[2])，B → A (REQ-059 推导自relations[0])
+双环优先级 必要前置成环：A → B (REQ-058 显式relations[1])，B → A (REQ-058 显式relations[2])
+E-006 长链
+12000 段依赖，合计 24000 条有效边
+E-007 三点图穷举
+{"accepted":289,"dependency":2496,"advancement":1311}
+PASS v24.22.3

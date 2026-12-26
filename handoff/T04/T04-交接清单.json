@@ -1,27 +1,485 @@
 {
   "task_id": "T04",
-  "status": "not_started",
+  "status": "completed",
   "task_title": "知识关系、方向与无环校验",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "01 V1.1 @ 59c8db0994a48428ad143252be3ca928870439b4",
+    "review": "02 @ 59c8db0994a48428ad143252be3ca928870439b4",
+    "technical": "03 V1.3 @ 59c8db0994a48428ad143252be3ca928870439b4",
+    "execution": "04 @ 59c8db0994a48428ad143252be3ca928870439b4",
+    "tests": "05 测试用例及审核报告 @ 59c8db0994a48428ad143252be3ca928870439b4"
   },
   "direct_dependencies": [
     "T03"
   ],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "handoff/T04/T04-交接摘要.md",
+    "runtime/assets/data/relations.js"
+  ],
+  "exported_files": [
+    "runtime/assets/data/relations.js",
+    "handoff/T04/T04-交接摘要.md",
+    "handoff/T04/T04-交接清单.json",
+    "handoff/T04/T04-证据索引.md",
+    "handoff/T04/evidence/check.cjs",
+    "handoff/T04/evidence/results.txt"
+  ],
+  "changed_files": [
+    "runtime/assets/data/relations.js",
+    "handoff/T04/T04-交接摘要.md",
+    "handoff/T04/T04-交接清单.json",
+    "handoff/T04/T04-证据索引.md",
+    "handoff/T04/evidence/check.cjs",
+    "handoff/T04/evidence/results.txt"
+  ],
   "acceptance": {
-    "status": "not_verified",
-    "items": []
+    "status": "passed",
+    "items": [
+      {
+        "scene": "07",
+        "req": "REQ-058",
+        "ac": "AC-058",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "07",
+        "req": "REQ-059",
+        "ac": "AC-059",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "07",
+        "req": "REQ-060",
+        "ac": "AC-060",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "07",
+        "req": "REQ-061",
+        "ac": "AC-061",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "07",
+        "req": "REQ-062",
+        "ac": "AC-062",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "07",
+        "req": "REQ-063",
+        "ac": "AC-063",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "07",
+        "req": "REQ-064",
+        "ac": "AC-064",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "07",
+        "req": "REQ-065",
+        "ac": "AC-065",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "07",
+        "req": "REQ-066",
+        "ac": "AC-066",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "08",
+        "req": "REQ-071",
+        "ac": "AC-071",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "08",
+        "req": "REQ-073",
+        "ac": "AC-073",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "08",
+        "req": "REQ-074",
+        "ac": "AC-074",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "08",
+        "req": "REQ-076",
+        "ac": "AC-076",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "08",
+        "req": "REQ-077",
+        "ac": "AC-077",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "08",
+        "req": "REQ-078",
+        "ac": "AC-078",
+        "role": "primary",
+        "evidence": [
+          "E-002"
+        ]
+      },
+      {
+        "scene": "08",
+        "req": "REQ-079",
+        "ac": "AC-079",
+        "role": "primary",
+        "evidence": [
+          "E-002"
+        ]
+      },
+      {
+        "scene": "08",
+        "req": "REQ-080",
+        "ac": "AC-080",
+        "role": "primary",
+        "evidence": [
+          "E-002"
+        ]
+      },
+      {
+        "scene": "08",
+        "req": "REQ-081",
+        "ac": "AC-081",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-002",
+          "E-006",
+          "E-007"
+        ]
+      },
+      {
+        "scene": "08",
+        "req": "REQ-082",
+        "ac": "AC-082",
+        "role": "primary",
+        "evidence": [
+          "E-002",
+          "E-007"
+        ]
+      },
+      {
+        "scene": "08",
+        "req": "REQ-083",
+        "ac": "AC-083",
+        "role": "primary",
+        "evidence": [
+          "E-005",
+          "E-007"
+        ]
+      },
+      {
+        "scene": "08",
+        "req": "REQ-084",
+        "ac": "AC-084",
+        "role": "primary",
+        "evidence": [
+          "E-003",
+          "E-006",
+          "E-007"
+        ]
+      },
+      {
+        "scene": "08",
+        "req": "REQ-085",
+        "ac": "AC-085",
+        "role": "primary",
+        "evidence": [
+          "E-003",
+          "E-005",
+          "E-006",
+          "E-007"
+        ]
+      },
+      {
+        "scene": "14",
+        "req": "REQ-126",
+        "ac": "AC-126",
+        "role": "support",
+        "evidence": [
+          "E-001"
+        ]
+      },
+      {
+        "scene": "14",
+        "req": "REQ-127",
+        "ac": "AC-127",
+        "role": "support",
+        "evidence": [
+          "E-001"
+        ]
+      },
+      {
+        "scene": "14",
+        "req": "REQ-128",
+        "ac": "AC-128",
+        "role": "support",
+        "evidence": [
+          "E-001"
+        ]
+      },
+      {
+        "scene": "14",
+        "req": "REQ-129",
+        "ac": "AC-129",
+        "role": "support",
+        "evidence": [
+          "E-001"
+        ]
+      },
+      {
+        "scene": "14",
+        "req": "REQ-130",
+        "ac": "AC-130",
+        "role": "support",
+        "evidence": [
+          "E-001"
+        ]
+      },
+      {
+        "scene": "14",
+        "req": "REQ-131",
+        "ac": "AC-131",
+        "role": "support",
+        "evidence": [
+          "E-001"
+        ]
+      },
+      {
+        "scene": "14",
+        "req": "REQ-132",
+        "ac": "AC-132",
+        "role": "support",
+        "evidence": [
+          "E-001"
+        ]
+      },
+      {
+        "scene": "14",
+        "req": "REQ-133",
+        "ac": "AC-133",
+        "role": "support",
+        "evidence": [
+          "E-001"
+        ]
+      },
+      {
+        "scene": "14",
+        "req": "REQ-134",
+        "ac": "AC-134",
+        "role": "support",
+        "evidence": [
+          "E-001"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-135",
+        "ac": "AC-135",
+        "role": "support",
+        "evidence": [
+          "E-001",
+          "E-002"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-136",
+        "ac": "AC-136",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-137",
+        "ac": "AC-137",
+        "role": "support",
+        "evidence": [
+          "E-001"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-138",
+        "ac": "AC-138",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-139",
+        "ac": "AC-139",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-140",
+        "ac": "AC-140",
+        "role": "support",
+        "evidence": [
+          "E-001",
+          "E-003"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-141",
+        "ac": "AC-141",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-142",
+        "ac": "AC-142",
+        "role": "support",
+        "evidence": [
+          "E-002"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-143",
+        "ac": "AC-143",
+        "role": "support",
+        "evidence": [
+          "E-008"
+        ]
+      },
+      {
+        "scene": "16",
+        "req": "REQ-152",
+        "ac": "AC-152",
+        "role": "support",
+        "evidence": [
+          "E-004",
+          "E-005",
+          "E-007"
+        ]
+      },
+      {
+        "scene": "17",
+        "req": "REQ-157",
+        "ac": "AC-157",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "17",
+        "req": "REQ-158",
+        "ac": "AC-158",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "17",
+        "req": "REQ-162",
+        "ac": "AC-162",
+        "role": "scope",
+        "evidence": [
+          "E-008"
+        ]
+      }
+    ],
+    "scope": "T04 受控关系数据验证及范围核对",
+    "exclusions": [
+      "EX-001",
+      "EX-002",
+      "EX-003",
+      "EX-004",
+      "EX-005",
+      "EX-006",
+      "EX-007",
+      "EX-008"
+    ],
+    "exclusion_evidence": "E-008",
+    "not_verified": [
+      "正式关系材料",
+      "图谱与推荐界面、排序和跳转",
+      "T19 联验",
+      "T20 三平台终验"
+    ]
   },
   "evidence": {
     "index_file": "handoff/T04/T04-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T04/evidence/check.cjs",
+      "handoff/T04/evidence/results.txt"
+    ]
   },
   "known_issues": [],
   "downstream_tasks": [
@@ -29,5 +487,37 @@
     "T17",
     "T13",
     "T16"
-  ]
+  ],
+  "task_version": "T04 v1",
+  "branch": "task/T04",
+  "input_commit": "59c8db0994a48428ad143252be3ca928870439b4",
+  "input_files": [
+    "execution/00-基线索引.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/cards/T04.md",
+    "execution/excerpts/T04-01-需求依据.md",
+    "execution/excerpts/T04-03-技术依据.md",
+    "handoff/T03/T03-交接摘要.md",
+    "handoff/T03/T03-交接清单.json",
+    "runtime/assets/data/identity.js",
+    "baseline/01-需求规格书-冻结版.md",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md",
+    "runtime/assets/js/boot.js",
+    "runtime/assets/js/manifest.js",
+    "handoff/T04/T04-交接摘要.md",
+    "handoff/T04/T04-交接清单.json",
+    "handoff/T04/T04-证据索引.md"
+  ],
+  "dependency_versions": {
+    "T03": "v1 @ 01051eaf06b0293a1b50b42704e189ded963ed23 (PR #4)"
+  },
+  "sha256": {
+    "runtime/assets/data/relations.js": "757f19e361c4dec6c100ec1b9b9d06aa4f523e4a72c69ce61a5443709d56b819",
+    "handoff/T04/T04-交接摘要.md": "90d68528e7f2654b67090f84a811efaa3f331682a14d824369b4de23861bdf96",
+    "handoff/T04/T04-证据索引.md": "725349ea0b37ca1e330e681c7f08c553bd216d34d38013c7dfb6a323122b01b3",
+    "handoff/T04/evidence/check.cjs": "94926bcaaee623cf32f4e0175b688b2fb6572b208a05e3debc7191c9dd82ac7e",
+    "handoff/T04/evidence/results.txt": "40077d7c0b549db3bd5028402e151b19e3f5335127bc098b01f99dddfb84baa4"
+  }
 }
