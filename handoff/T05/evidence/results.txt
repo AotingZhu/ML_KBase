@@ -1,0 +1,134 @@
+E-001 | 冻结表权重 25+20+20+15+15+5 = 100%
+基础性 1 非前置知识 = 非前置知识 | 无后项依赖 null
+关联性 1 基本独立 = 基本独立 | 无关联边 null
+普适性 1 仅适用特定场景 = 仅适用特定场景 | 限场景 X null
+实用性 1 极少使用 = 极少使用 | 仅罕见例外使用 null
+理论价值 1 补充性知识 = 补充性知识 | 只补充背景 null
+学习难度 1 容易理解 = 容易理解 | 无需提示 null
+基础性 2 辅助理解 = 辅助理解 | 旁注帮助理解后项 null
+关联性 2 少量关联 = 少量关联 | 仅一处相邻 null
+普适性 2 适用少数场景 = 适用少数场景 | 仅 X 和 Y 可用 null
+实用性 2 偶尔使用 = 偶尔使用 | 偶发任务使用 null
+理论价值 2 辅助理论 = 辅助理论 | 提供辅助论证 null
+学习难度 2 需要辅助解释 = 需要辅助解释 | 一次提示后理解 null
+基础性 3 部分内容的基础 = 部分内容的基础 | 子集 P 以此为起点 null
+关联性 3 模块内部多处关联 = 模块内部多处关联 | 同模块内多处相连 null
+普适性 3 适用一类方法 = 适用一类方法 | 同族方法均可用 null
+实用性 3 常规使用 = 常规使用 | 例行任务使用 null
+理论价值 3 解释局部原理 = 解释局部原理 | 解释局部步骤 P null
+学习难度 3 理解困难但不阻碍后续学习 = 理解困难但不阻碍后续学习 | 多次讲解后可独立继续 null
+基础性 4 多项内容的重要基础 = 多项内容的重要基础 | 多项主线推导依赖此步 null
+关联性 4 跨模块广泛关联 = 跨模块广泛关联 | 跨多个模块有多条边 null
+普适性 4 适用多类方法 = 适用多类方法 | 多族方法可用 null
+实用性 4 高频使用 = 高频使用 | 每轮多次使用 null
+理论价值 4 解释多项核心原理 = 解释多项核心原理 | 解释多个核心结论 null
+学习难度 4 构成局部关键障碍 = 构成局部关键障碍 | 局部后项无法继续 {"content":"后续步骤 P","scope":"仅分支 X","cause":"未掌握前一步，无法建立下一步的必要输入"}
+基础性 5 整体体系的必要基础 = 整体体系的必要基础 | 全部主线均需此基础 null
+关联性 5 多模块的核心连接点 = 多模块的核心连接点 | 多模块之间经此枢纽相连 null
+普适性 5 跨领域普遍适用 = 跨领域普遍适用 | 各领域的典型场景均可用 null
+实用性 5 广泛且关键 = 广泛且关键 | 各类任务的关键步骤均使用 null
+理论价值 5 构成底层理论基础 = 构成底层理论基础 | 全部理论推导从此出发 null
+学习难度 5 构成系统性学习障碍 = 构成系统性学习障碍 | 各主线后项均无法继续 {"content":"P、Q 两条后续主线","scope":"全部分支","cause":"未掌握前一步，无法建立下一步的必要输入"}
+E-002 | 六项 → 期望原值/初级 = 实测整数和/原值/初级/终级
+111111 1.00 一般 = 100 1.00 一般 一般
+333332 2.95 一般 = 295 2.95 一般 一般
+333333 3.00 重要 = 300 3.00 重要 重要
+444443 3.95 重要 = 395 3.95 重要 重要
+444444 4.00 核心 = 400 4.00 核心 核心
+555555 5.00 核心 = 500 5.00 核心 核心
+15625/15625 原值、整数和及两级别一致
+E-003 | 逐方向、冲突、边界、同向多项，完整审计
+无 期望 重要 实测 {"id":"K","dimensions":{"flow":"受控流程记录 P"},"factors":{"基础性":{"score":3,"band":"部分内容的基础","basis":"子集 P 以此为起点","weight":25},"关联性":{"score":3,"band":"模块内部多处关联","basis":"同模块内多处相连","weight":20},"普适性":{"score":3,"band":"适用一类方法","basis":"同族方法均可用","weight":20},"实用性":{"score":3,"band":"常规使用","basis":"例行任务使用","weight":15},"理论价值":{"score":3,"band":"解释局部原理","basis":"解释局部步骤 P","weight":15},"学习难度":{"score":3,"band":"理解困难但不阻碍后续学习","basis":"多次讲解后可独立继续","weight":5}},"weightedSum":300,"total":3,"initialLevel":"重要","adjustment":null,"finalLevel":"重要"}
+A 期望 核心 实测 {"id":"K","dimensions":{"flow":"受控流程记录 P"},"factors":{"基础性":{"score":3,"band":"部分内容的基础","basis":"子集 P 以此为起点","weight":25},"关联性":{"score":3,"band":"模块内部多处关联","basis":"同模块内多处相连","weight":20},"普适性":{"score":3,"band":"适用一类方法","basis":"同族方法均可用","weight":20},"实用性":{"score":3,"band":"常规使用","basis":"例行任务使用","weight":15},"理论价值":{"score":3,"band":"解释局部原理","basis":"解释局部步骤 P","weight":15},"学习难度":{"score":3,"band":"理解困难但不阻碍后续学习","basis":"多次讲解后可独立继续","weight":5}},"weightedSum":300,"total":3,"initialLevel":"重要","adjustment":{"regularVerified":true,"triggers":[{"code":"A","condition":"属于后续关键知识不可替代的前置条件","basis":"受控对照 A","gap":"前置数量未体现关键后项 P 没有替代入口","noDoubleCounting":true}],"reason":"前置数量未体现关键后项 P 没有替代入口"},"finalLevel":"核心"}
+D 期望 一般 实测 {"id":"K","dimensions":{"flow":"受控流程记录 P"},"factors":{"基础性":{"score":3,"band":"部分内容的基础","basis":"子集 P 以此为起点","weight":25},"关联性":{"score":3,"band":"模块内部多处关联","basis":"同模块内多处相连","weight":20},"普适性":{"score":3,"band":"适用一类方法","basis":"同族方法均可用","weight":20},"实用性":{"score":3,"band":"常规使用","basis":"例行任务使用","weight":15},"理论价值":{"score":3,"band":"解释局部原理","basis":"解释局部步骤 P","weight":15},"学习难度":{"score":3,"band":"理解困难但不阻碍后续学习","basis":"多次讲解后可独立继续","weight":5}},"weightedSum":300,"total":3,"initialLevel":"重要","adjustment":{"regularVerified":true,"triggers":[{"code":"D","condition":"实际适用范围极窄，仅服务于特定特殊场景","basis":"受控对照 D","gap":"频率集中在唯一特例 X，常规路径均不使用","noDoubleCounting":true}],"reason":"频率集中在唯一特例 X，常规路径均不使用"},"finalLevel":"一般"}
+AD 期望 重要 实测 {"id":"K","dimensions":{"flow":"受控流程记录 P"},"factors":{"基础性":{"score":3,"band":"部分内容的基础","basis":"子集 P 以此为起点","weight":25},"关联性":{"score":3,"band":"模块内部多处关联","basis":"同模块内多处相连","weight":20},"普适性":{"score":3,"band":"适用一类方法","basis":"同族方法均可用","weight":20},"实用性":{"score":3,"band":"常规使用","basis":"例行任务使用","weight":15},"理论价值":{"score":3,"band":"解释局部原理","basis":"解释局部步骤 P","weight":15},"学习难度":{"score":3,"band":"理解困难但不阻碍后续学习","basis":"多次讲解后可独立继续","weight":5}},"weightedSum":300,"total":3,"initialLevel":"重要","adjustment":{"regularVerified":true,"triggers":[{"code":"A","condition":"属于后续关键知识不可替代的前置条件","basis":"受控对照 A","gap":"前置数量未体现关键后项 P 没有替代入口","noDoubleCounting":true},{"code":"D","condition":"实际适用范围极窄，仅服务于特定特殊场景","basis":"受控对照 D","gap":"频率集中在唯一特例 X，常规路径均不使用","noDoubleCounting":true}],"conflictReason":"前置数量未体现关键后项 P 没有替代入口；频率集中在唯一特例 X，常规路径均不使用"},"finalLevel":"重要"}
+B 期望 核心 实测 {"id":"K","dimensions":{"flow":"受控流程记录 P"},"factors":{"基础性":{"score":4,"band":"多项内容的重要基础","basis":"多项主线推导依赖此步","weight":25},"关联性":{"score":4,"band":"跨模块广泛关联","basis":"跨多个模块有多条边","weight":20},"普适性":{"score":4,"band":"适用多类方法","basis":"多族方法可用","weight":20},"实用性":{"score":4,"band":"高频使用","basis":"每轮多次使用","weight":15},"理论价值":{"score":4,"band":"解释多项核心原理","basis":"解释多个核心结论","weight":15},"学习难度":{"score":4,"band":"构成局部关键障碍","basis":"局部后项无法继续","weight":5,"obstacle":{"content":"后续步骤 P","scope":"仅分支 X","cause":"未掌握前一步，无法建立下一步的必要输入"}}},"weightedSum":400,"total":4,"initialLevel":"核心","adjustment":{"regularVerified":true,"triggers":[{"code":"B","condition":"承担多个知识模块之间不可替代的连接作用","basis":"受控对照 B","gap":"关联范围未体现 X 与 Y 之间只有此桥接点","noDoubleCounting":true}],"reason":"关联范围未体现 X 与 Y 之间只有此桥接点"},"finalLevel":"核心"}
+E 期望 一般 实测 {"id":"K","dimensions":{"flow":"受控流程记录 P"},"factors":{"基础性":{"score":2,"band":"辅助理解","basis":"旁注帮助理解后项","weight":25},"关联性":{"score":2,"band":"少量关联","basis":"仅一处相邻","weight":20},"普适性":{"score":2,"band":"适用少数场景","basis":"仅 X 和 Y 可用","weight":20},"实用性":{"score":2,"band":"偶尔使用","basis":"偶发任务使用","weight":15},"理论价值":{"score":2,"band":"辅助理论","basis":"提供辅助论证","weight":15},"学习难度":{"score":2,"band":"需要辅助解释","basis":"一次提示后理解","weight":5}},"weightedSum":200,"total":2,"initialLevel":"一般","adjustment":{"regularVerified":true,"triggers":[{"code":"E","condition":"存在能够完全替代其学习价值的其他知识点","basis":"受控对照 E","gap":"原有价值可由 Q 完整替代，单点评分未作替代比较","noDoubleCounting":true}],"reason":"原有价值可由 Q 完整替代，单点评分未作替代比较"},"finalLevel":"一般"}
+ABC 期望 重要 实测 {"id":"K","dimensions":{"flow":"受控流程记录 P"},"factors":{"基础性":{"score":2,"band":"辅助理解","basis":"旁注帮助理解后项","weight":25},"关联性":{"score":2,"band":"少量关联","basis":"仅一处相邻","weight":20},"普适性":{"score":2,"band":"适用少数场景","basis":"仅 X 和 Y 可用","weight":20},"实用性":{"score":2,"band":"偶尔使用","basis":"偶发任务使用","weight":15},"理论价值":{"score":2,"band":"辅助理论","basis":"提供辅助论证","weight":15},"学习难度":{"score":2,"band":"需要辅助解释","basis":"一次提示后理解","weight":5}},"weightedSum":200,"total":2,"initialLevel":"一般","adjustment":{"regularVerified":true,"triggers":[{"code":"A","condition":"属于后续关键知识不可替代的前置条件","basis":"受控对照 A","gap":"前置数量未体现关键后项 P 没有替代入口","noDoubleCounting":true},{"code":"B","condition":"承担多个知识模块之间不可替代的连接作用","basis":"受控对照 B","gap":"关联范围未体现 X 与 Y 之间只有此桥接点","noDoubleCounting":true},{"code":"C","condition":"缺失该知识点将导致某条学习路径无法完成既定学习目标","basis":"受控对照 C","gap":"使用频率未体现路径 P 的目标必须经过 K","noDoubleCounting":true}],"reason":"前置数量未体现关键后项 P 没有替代入口；关联范围未体现 X 与 Y 之间只有此桥接点；使用频率未体现路径 P 的目标必须经过 K"},"finalLevel":"重要"}
+DEF 期望 重要 实测 {"id":"K","dimensions":{"flow":"受控流程记录 P"},"factors":{"基础性":{"score":4,"band":"多项内容的重要基础","basis":"多项主线推导依赖此步","weight":25},"关联性":{"score":4,"band":"跨模块广泛关联","basis":"跨多个模块有多条边","weight":20},"普适性":{"score":4,"band":"适用多类方法","basis":"多族方法可用","weight":20},"实用性":{"score":4,"band":"高频使用","basis":"每轮多次使用","weight":15},"理论价值":{"score":4,"band":"解释多项核心原理","basis":"解释多个核心结论","weight":15},"学习难度":{"score":4,"band":"构成局部关键障碍","basis":"局部后项无法继续","weight":5,"obstacle":{"content":"后续步骤 P","scope":"仅分支 X","cause":"未掌握前一步，无法建立下一步的必要输入"}}},"weightedSum":400,"total":4,"initialLevel":"核心","adjustment":{"regularVerified":true,"triggers":[{"code":"D","condition":"实际适用范围极窄，仅服务于特定特殊场景","basis":"受控对照 D","gap":"频率集中在唯一特例 X，常规路径均不使用","noDoubleCounting":true},{"code":"E","condition":"存在能够完全替代其学习价值的其他知识点","basis":"受控对照 E","gap":"原有价值可由 Q 完整替代，单点评分未作替代比较","noDoubleCounting":true},{"code":"F","condition":"仅具有拓展价值，不影响两条学习路径的主要学习目标","basis":"受控对照 F","gap":"原理解释仅供拓展，两条主线均不依赖此结论","noDoubleCounting":true}],"reason":"频率集中在唯一特例 X，常规路径均不使用；原有价值可由 Q 完整替代，单点评分未作替代比较；原理解释仅供拓展，两条主线均不依赖此结论"},"finalLevel":"重要"}
+3 × 64 组合、重算、逆序及重复 A 均符合预期
+E-004 | 拒收定位
+1 ratings[0] K.factors.基础性 缺失
+2 ratings[0] K.factors.基础性.basis 依据无效
+3 ratings[0] K.factors.基础性.band 与分值不符
+4 ratings[0] K.factors.基础性.score 必须为 1～5 整数
+5 ratings[0] K.factors.基础性.score 必须为 1～5 整数
+6 ratings[0] K.factors.基础性.score 必须为 1～5 整数
+7 ratings[0] K.factors.基础性.score 必须为 1～5 整数
+8 ratings[0] K.factors.基础性.score 必须为 1～5 整数
+9 ratings[0] K.factors.关联性 缺失
+10 ratings[0] K.factors.关联性.basis 依据无效
+11 ratings[0] K.factors.关联性.band 与分值不符
+12 ratings[0] K.factors.关联性.score 必须为 1～5 整数
+13 ratings[0] K.factors.关联性.score 必须为 1～5 整数
+14 ratings[0] K.factors.关联性.score 必须为 1～5 整数
+15 ratings[0] K.factors.关联性.score 必须为 1～5 整数
+16 ratings[0] K.factors.关联性.score 必须为 1～5 整数
+17 ratings[0] K.factors.普适性 缺失
+18 ratings[0] K.factors.普适性.basis 依据无效
+19 ratings[0] K.factors.普适性.band 与分值不符
+20 ratings[0] K.factors.普适性.score 必须为 1～5 整数
+21 ratings[0] K.factors.普适性.score 必须为 1～5 整数
+22 ratings[0] K.factors.普适性.score 必须为 1～5 整数
+23 ratings[0] K.factors.普适性.score 必须为 1～5 整数
+24 ratings[0] K.factors.普适性.score 必须为 1～5 整数
+25 ratings[0] K.factors.实用性 缺失
+26 ratings[0] K.factors.实用性.basis 依据无效
+27 ratings[0] K.factors.实用性.band 与分值不符
+28 ratings[0] K.factors.实用性.score 必须为 1～5 整数
+29 ratings[0] K.factors.实用性.score 必须为 1～5 整数
+30 ratings[0] K.factors.实用性.score 必须为 1～5 整数
+31 ratings[0] K.factors.实用性.score 必须为 1～5 整数
+32 ratings[0] K.factors.实用性.score 必须为 1～5 整数
+33 ratings[0] K.factors.理论价值 缺失
+34 ratings[0] K.factors.理论价值.basis 依据无效
+35 ratings[0] K.factors.理论价值.band 与分值不符
+36 ratings[0] K.factors.理论价值.score 必须为 1～5 整数
+37 ratings[0] K.factors.理论价值.score 必须为 1～5 整数
+38 ratings[0] K.factors.理论价值.score 必须为 1～5 整数
+39 ratings[0] K.factors.理论价值.score 必须为 1～5 整数
+40 ratings[0] K.factors.理论价值.score 必须为 1～5 整数
+41 ratings[0] K.factors.学习难度 缺失
+42 ratings[0] K.factors.学习难度.basis 依据无效
+43 ratings[0] K.factors.学习难度.band 与分值不符
+44 ratings[0] K.factors.学习难度.score 必须为 1～5 整数
+45 ratings[0] K.factors.学习难度.score 必须为 1～5 整数
+46 ratings[0] K.factors.学习难度.score 必须为 1～5 整数
+47 ratings[0] K.factors.学习难度.score 必须为 1～5 整数
+48 ratings[0] K.factors.学习难度.score 必须为 1～5 整数
+49 ratings[0] K.factors.学习难度.obstacle 缺失
+50 ratings[0] K.factors.学习难度.obstacle.content 依据无效
+51 ratings[0] K.factors.学习难度.obstacle.scope 依据无效
+52 ratings[0] K.factors.学习难度.obstacle.cause 依据无效
+53 ratings[0] K.factors.学习难度.obstacle 缺失
+54 ratings[0] K.factors.学习难度.obstacle.content 依据无效
+55 ratings[0] K.factors.学习难度.obstacle.scope 依据无效
+56 ratings[0] K.factors.学习难度.obstacle.cause 依据无效
+57 ratings[0] K.factors.关联性.basis 依据无效
+58 ratings[0] K.adjustment 需要常规评分复核和触发依据
+59 ratings[0] K.adjustment 需要常规评分复核和触发依据
+60 ratings[0] K.adjustment.triggers[0].code 未规定的条件
+61 ratings[0] K.adjustment.triggers[0].basis 依据无效
+62 ratings[0] K.adjustment.triggers[0].gap 依据无效
+63 ratings[0] K.adjustment.triggers[0] 未排除常规评分重复计分
+64 ratings[0] K.adjustment.triggers[0] 未排除常规评分重复计分
+65 ratings[0] K.adjustment.reason 缺失
+66 ratings[0] K.adjustment.conflictReason 依据无效
+67 ratings[0] K.adjustment.triggers[0].direction 非法字段
+68 ratings[0].total 非法字段
+69 ratings[0].weightedSum 非法字段
+70 ratings[0].initialLevel 非法字段
+71 ratings[0].finalLevel 非法字段
+72 ratings[0].id 目标不存在 U
+73 ratings[0] K.dimensions.model 非法字段
+74 缺少评分 K
+75 ratings[1] 重复评分 K
+76 ratings[0] K.dimensions.model 缺失
+77 缺少评分 R
+77 项拒收符合预期
+E-005 | 同一 ID 与关系端点共用最终等级
+REQ-058 Q 重要 P 一般
+REQ-064 Q 重要 P 一般
+REQ-059 P 一般 Q 重要
+4 ID / 7 位置，K 三处同一记录，减少引用及逆序不变，关系未改，深冻结通过 {"id":"K","dimensions":{"flow":"受控流程记录 P","model":"模型引用记录 M"},"factors":{"基础性":{"score":3,"band":"部分内容的基础","basis":"子集 P 以此为起点","weight":25},"关联性":{"score":3,"band":"模块内部多处关联","basis":"同模块内多处相连","weight":20},"普适性":{"score":3,"band":"适用一类方法","basis":"同族方法均可用","weight":20},"实用性":{"score":3,"band":"常规使用","basis":"例行任务使用","weight":15},"理论价值":{"score":3,"band":"解释局部原理","basis":"解释局部步骤 P","weight":15},"学习难度":{"score":3,"band":"理解困难但不阻碍后续学习","basis":"多次讲解后可独立继续","weight":5}},"weightedSum":300,"total":3,"initialLevel":"重要","adjustment":{"regularVerified":true,"triggers":[{"code":"C","condition":"缺失该知识点将导致某条学习路径无法完成既定学习目标","basis":"受控对照 C","gap":"使用频率未体现路径 P 的目标必须经过 K","noDoubleCounting":true}],"reason":"使用频率未体现路径 P 的目标必须经过 K"},"finalLevel":"核心"}
+E-006 | 经典脚本注册成功，隔离上下文仅注入 MLKB，未提供网络、DOM 或个人存储
