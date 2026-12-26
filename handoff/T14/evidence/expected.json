@@ -1,0 +1,27 @@
+{
+  "flow A E": [
+    "A-60-B-61-E",
+    "A-60-B-64-C-63-E",
+    "A-66-B-64-C-63-E",
+    "A-66-B-61-E",
+    "A-62-C-64-B-61-E",
+    "A-62-C-63-E"
+  ],
+  "flow E A": [
+    "E-61-B-60-A",
+    "E-61-B-66-A",
+    "E-61-B-64-C-62-A",
+    "E-63-C-62-A",
+    "E-63-C-64-B-60-A",
+    "E-63-C-64-B-66-A"
+  ],
+  "flow A Z": [],
+  "flow Z A": [],
+  "model A Z": ["A-65-X-64-Z"],
+  "model Z A": ["Z-64-X-65-A"],
+  "model B Z": ["B-60-A-65-X-64-Z", "B-66-A-65-X-64-Z"],
+  "prerequisite S N": ["S-58-P-58-M-58-N", "S-58-Q-58-M-58-N"],
+  "prerequisite N S": [],
+  "advancement M R": ["M-59-P-59-S-59-R", "M-59-Q-59-S-59-R"],
+  "advancement R M": []
+}
