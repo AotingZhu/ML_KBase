@@ -1,33 +1,185 @@
 {
   "task_id": "T07A",
-  "status": "not_started",
+  "status": "completed",
   "task_title": "详情结构、片段与逻辑锚点",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "V1.1",
+    "review": "59c8db0994a48428ad143252be3ca928870439b4",
+    "technical": "V1.3",
+    "execution": "59c8db0994a48428ad143252be3ca928870439b4",
+    "tests": "59c8db0994a48428ad143252be3ca928870439b4"
   },
   "direct_dependencies": [
     "T01",
     "T03"
   ],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "handoff/T07A/T07A-交接摘要.md",
+    "handoff/T07A/协议.md",
+    "runtime/assets/data/detail-protocol.js"
+  ],
+  "exported_files": [
+    "handoff/T07A/协议.md",
+    "runtime/assets/data/detail-protocol.js"
+  ],
+  "changed_files": [
+    "handoff/T07A/T07A-交接摘要.md",
+    "handoff/T07A/协议.md",
+    "runtime/assets/data/detail-protocol.js",
+    "handoff/T07A/T07A-交接清单.json",
+    "handoff/T07A/T07A-证据索引.md",
+    "handoff/T07A/evidence/check.cjs",
+    "handoff/T07A/evidence/results.txt"
+  ],
   "acceptance": {
-    "status": "not_verified",
-    "items": []
+    "status": "controlled_pass",
+    "scenarios": [
+      "01",
+      "02",
+      "12",
+      "13",
+      "17"
+    ],
+    "items": [
+      {
+        "req": "REQ-010",
+        "ac": "AC-010",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-018",
+        "ac": "AC-018",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-019",
+        "ac": "AC-019",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-020",
+        "ac": "AC-020",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-021",
+        "ac": "AC-021",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-022",
+        "ac": "AC-022",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-023",
+        "ac": "AC-023",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-024",
+        "ac": "AC-024",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-025",
+        "ac": "AC-025",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-026",
+        "ac": "AC-026",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-112",
+        "ac": "AC-112",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-113",
+        "ac": "AC-113",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-115",
+        "ac": "AC-115",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-116",
+        "ac": "AC-116",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-117",
+        "ac": "AC-117",
+        "role": "主责"
+      },
+      {
+        "req": "REQ-118",
+        "ac": "AC-118",
+        "role": "主责"
+      },
+      {
+        "req": "REQ-120",
+        "ac": "AC-120",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-124",
+        "ac": "AC-124",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-156",
+        "ac": "AC-156",
+        "role": "配合"
+      },
+      {
+        "req": "REQ-163",
+        "ac": "AC-163",
+        "role": "配合"
+      }
+    ]
   },
   "evidence": {
     "index_file": "handoff/T07A/T07A-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T07A/evidence/check.cjs",
+      "handoff/T07A/evidence/results.txt"
+    ]
   },
-  "known_issues": [],
+  "known_issues": [
+    "T01 浏览器复测待补，正式内容、界面及平台未核实"
+  ],
   "downstream_tasks": [
     "T07B",
     "T18A",
     "T09"
-  ]
+  ],
+  "task_version": "v1",
+  "input_commit": "59c8db0994a48428ad143252be3ca928870439b4",
+  "input_files": [
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-基线索引.md",
+    "execution/cards/T07A.md",
+    "execution/excerpts/T07A-01-需求依据.md",
+    "execution/excerpts/T07A-03-技术依据.md",
+    "handoff/T01/T01-交接清单.json",
+    "handoff/T01/T01-交接摘要.md",
+    "runtime/assets/css/entry.css",
+    "runtime/assets/js/boot.js",
+    "runtime/assets/js/manifest.js",
+    "runtime/index.html",
+    "handoff/T03/T03-交接清单.json",
+    "handoff/T03/T03-交接摘要.md",
+    "runtime/assets/data/identity.js"
+  ],
+  "dependency_versions": {
+    "T01": "r2",
+    "T03": "v1"
+  }
 }
