@@ -1,0 +1,25 @@
+{
+  "task_id": "T09",
+  "status": "not_started",
+  "baseline_versions": {
+    "requirement": "待填写",
+    "review": "待填写",
+    "technical": "待填写",
+    "execution": "待填写",
+    "tests": "待填写"
+  },
+  "direct_dependencies": [],
+  "required_files": [],
+  "exported_files": [],
+  "changed_files": [],
+  "acceptance": {
+    "status": "not_verified",
+    "items": []
+  },
+  "evidence": {
+    "index_file": "handoff/T09/T09-证据索引.md",
+    "files": []
+  },
+  "known_issues": [],
+  "downstream_tasks": []
+}
