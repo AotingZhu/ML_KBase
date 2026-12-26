@@ -1,29 +1,195 @@
 {
   "task_id": "T01",
-  "status": "not_started",
+  "status": "blocked",
   "task_title": "离线入口与加载清单",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "01 V1.1 @ 08c021cb0e388fdcb746c449f2399503b11cc4fa",
+    "review": "02 @ 08c021cb0e388fdcb746c449f2399503b11cc4fa",
+    "technical": "03 V1.3 @ 08c021cb0e388fdcb746c449f2399503b11cc4fa",
+    "execution": "04 @ 08c021cb0e388fdcb746c449f2399503b11cc4fa",
+    "tests": "05 @ 08c021cb0e388fdcb746c449f2399503b11cc4fa"
   },
   "direct_dependencies": [],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "handoff/T01/T01-交接摘要.md",
+    "runtime/assets/css/entry.css",
+    "runtime/assets/js/boot.js",
+    "runtime/assets/js/manifest.js",
+    "runtime/index.html"
+  ],
+  "exported_files": [
+    "runtime/assets/css/entry.css",
+    "runtime/assets/js/boot.js",
+    "runtime/assets/js/manifest.js",
+    "runtime/index.html"
+  ],
+  "changed_files": [
+    "runtime/assets/css/entry.css",
+    "runtime/assets/js/boot.js",
+    "runtime/assets/js/manifest.js",
+    "runtime/index.html",
+    "handoff/T01/T01-交接摘要.md",
+    "handoff/T01/T01-交接清单.json",
+    "handoff/T01/T01-证据索引.md",
+    "handoff/T01/evidence/check.cjs",
+    "handoff/T01/evidence/results.jsonl"
+  ],
   "acceptance": {
     "status": "not_verified",
-    "items": []
+    "items": [
+      {
+        "req": "REQ-001",
+        "ac": "AC-001",
+        "role": "主责",
+        "evidence": [
+          "E-001",
+          "E-002",
+          "E-009"
+        ],
+        "status": "not_verified"
+      },
+      {
+        "req": "REQ-003",
+        "ac": "AC-003",
+        "role": "主责",
+        "evidence": [
+          "E-001",
+          "E-003",
+          "E-009"
+        ],
+        "status": "not_verified"
+      },
+      {
+        "req": "REQ-105",
+        "ac": "AC-105",
+        "role": "主责",
+        "evidence": [
+          "E-002",
+          "E-009"
+        ],
+        "status": "not_verified"
+      },
+      {
+        "req": "REQ-106",
+        "ac": "AC-106",
+        "role": "主责",
+        "evidence": [
+          "E-002",
+          "E-009"
+        ],
+        "status": "not_verified"
+      },
+      {
+        "req": "REQ-107",
+        "ac": "AC-107",
+        "role": "主责",
+        "evidence": [
+          "E-002",
+          "E-009"
+        ],
+        "status": "not_verified"
+      },
+      {
+        "req": "REQ-002",
+        "ac": "AC-002",
+        "role": "配合",
+        "evidence": [
+          "E-002",
+          "E-004",
+          "E-007",
+          "E-009"
+        ],
+        "status": "not_verified"
+      },
+      {
+        "req": "REQ-102",
+        "ac": "AC-102",
+        "role": "配合",
+        "evidence": [
+          "E-003",
+          "E-009"
+        ],
+        "status": "not_verified"
+      },
+      {
+        "req": "REQ-104",
+        "ac": "AC-104",
+        "role": "配合",
+        "evidence": [
+          "E-009"
+        ],
+        "status": "not_verified"
+      },
+      {
+        "req": "REQ-153",
+        "ac": "AC-153",
+        "role": "配合",
+        "evidence": [
+          "E-004",
+          "E-005",
+          "E-006",
+          "E-007",
+          "E-009"
+        ],
+        "status": "not_verified"
+      }
+    ],
+    "scenarios": [
+      "01",
+      "11",
+      "16"
+    ],
+    "exclusions": [
+      "EX-001",
+      "EX-002",
+      "EX-003",
+      "EX-004",
+      "EX-005",
+      "EX-006",
+      "EX-007",
+      "EX-008"
+    ],
+    "scope": "REQ-162",
+    "controlled_checks": 23
   },
   "evidence": {
     "index_file": "handoff/T01/T01-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T01/evidence/check.cjs",
+      "handoff/T01/evidence/results.jsonl"
+    ],
+    "sha256": {
+      "runtime/assets/css/entry.css": "1d36a5fcd00e1dbf36f62db9081f2de7ee47d78aba1fbb19c5413a60a0a581ea",
+      "runtime/assets/js/boot.js": "11f369bbd054d68cb1a900f19903c72cd373493d2226fae800eb7eb3527fe584",
+      "runtime/assets/js/manifest.js": "050af43783cc2f32796aae16d1b75dcaab72f026ab1e2577643757c77b9e7c3a",
+      "runtime/index.html": "44dadbd1db286db6274a3b13b1c9e4e2b30c8d7db3888c248a9a94f793a3e23f",
+      "handoff/T01/evidence/check.cjs": "12a819b37e458f91df2ae60483c99aea5b0e4f3088f2feae6ab7a3fa32960540",
+      "handoff/T01/evidence/results.jsonl": "ddf8d192f8c060eeb3c88d037c938d488d9c14a17ff8864ce4f064e828fd245a"
+    }
   },
-  "known_issues": [],
+  "known_issues": [
+    "T01 场景 01、11、16 缺少默认 Chrome 断网双击、迁移及异常复测，T02A、T07A 前置未解除。",
+    "CSS 缺项已修正并通过 DOM 复测，浏览器复测未核实。"
+  ],
   "downstream_tasks": [
     "T02A",
     "T07A"
+  ],
+  "task_version": "T01-r1",
+  "branch": "task/T01",
+  "input_commit": "08c021cb0e388fdcb746c449f2399503b11cc4fa",
+  "input_files": [
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-基线索引.md",
+    "execution/cards/T01.md",
+    "execution/excerpts/T01-01-需求依据.md",
+    "execution/excerpts/T01-03-技术依据.md",
+    "baseline/01-需求规格书-冻结版.md",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md",
+    "handoff/T01/T01-交接摘要.md",
+    "handoff/T01/T01-交接清单.json",
+    "handoff/T01/T01-证据索引.md"
   ]
 }
