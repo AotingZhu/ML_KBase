@@ -1,0 +1,119 @@
+E01 T07B model {"kind":"dimension","dimension":"model","ids":["test-a","test-b"],"view":{"scale":1,"x":0,"y":0},"expanded":["[\"model\",\"受控分支\"]"]}
+  branch {"key":"[\"model\",\"受控分支\"]","dimension":"model","branch":"受控分支","positions":[{"dimension":"model","branch":"受控分支","order":0,"role":"reference","targetId":"test-a"},{"dimension":"model","branch":"受控分支","order":1,"role":"primary","targetId":"test-b"}]}
+  coordinate {"id":"test-a","x":0,"y":0,"key":"[\"model\",\"受控分支\"]","position":{"dimension":"model","branch":"受控分支","order":0,"role":"reference","targetId":"test-a"}}
+  coordinate {"id":"test-b","x":0,"y":1,"key":"[\"model\",\"受控分支\"]","position":{"dimension":"model","branch":"受控分支","order":1,"role":"primary","targetId":"test-b"}}
+  edge {"fromId":"test-a","toId":"test-b","type":"REQ-058","fromRole":"当前知识","toRole":"必要前置","sources":[{"index":0,"derived":false,"basis":"受控关系58","reason":"测试方向58"}]}
+  edge {"fromId":"test-b","toId":"test-a","type":"REQ-059","fromRole":"当前知识","toRole":"后续进阶","sources":[{"index":1,"derived":false,"basis":"受控关系59","reason":"测试方向59"},{"index":0,"derived":true,"basis":"受控关系58","reason":"测试方向58"}]}
+  edge {"fromId":"test-a","toId":"test-b","type":"REQ-060","fromRole":"整体","toRole":"组成部分","sources":[{"index":2,"derived":false,"basis":"受控关系60","reason":"测试方向60"}]}
+  edge {"fromId":"test-a","toId":"test-b","type":"REQ-061","fromRole":"并列项","toRole":"并列项","sources":[{"index":3,"derived":false,"basis":"受控关系61","reason":"测试方向61"}]}
+  edge {"fromId":"test-a","toId":"test-b","type":"REQ-062","fromRole":"相似易混项","toRole":"相似易混项","sources":[{"index":4,"derived":false,"basis":"受控关系62","reason":"测试方向62"}]}
+  edge {"fromId":"test-a","toId":"test-b","type":"REQ-063","fromRole":"对比替代项","toRole":"对比替代项","sources":[{"index":5,"derived":false,"basis":"受控关系63","reason":"测试方向63"}]}
+  edge {"fromId":"test-a","toId":"test-b","type":"REQ-064","fromRole":"原理","toRole":"应用","sources":[{"index":6,"derived":false,"basis":"受控关系64","reason":"测试方向64"}]}
+  edge {"fromId":"test-a","toId":"test-b","type":"REQ-065","fromRole":"上游","toRole":"下游","sources":[{"index":7,"derived":false,"basis":"受控关系65","reason":"测试方向65"}]}
+  edge {"fromId":"test-a","toId":"test-b","type":"REQ-066","fromRole":"原方法","toRole":"演化方法","sources":[{"index":8,"derived":false,"basis":"受控关系66","reason":"测试方向66"}]}
+E02 flow {"kind":"dimension","dimension":"flow","ids":["R","A","B","D"],"view":{"scale":1,"x":0,"y":0},"expanded":["[\"flow\",\"同名\"]","[\"flow\",\"末\"]"]}
+  branch {"key":"[\"flow\",\"同名\"]","dimension":"flow","branch":"同名","positions":[{"dimension":"flow","branch":"同名","order":0,"role":"primary","targetId":"R"},{"dimension":"flow","branch":"同名","order":1,"role":"reference","targetId":"A"},{"dimension":"flow","branch":"同名","order":2,"role":"reference","targetId":"B"}]}
+  branch {"key":"[\"flow\",\"末\"]","dimension":"flow","branch":"末","positions":[{"dimension":"flow","branch":"末","order":5,"role":"primary","targetId":"A"},{"dimension":"flow","branch":"末","order":6,"role":"primary","targetId":"D"},{"dimension":"flow","branch":"末","order":7,"role":"reference","targetId":"B"}]}
+  coordinate {"id":"R","x":0,"y":0,"key":"[\"flow\",\"同名\"]","position":{"dimension":"flow","branch":"同名","order":0,"role":"primary","targetId":"R"}}
+  coordinate {"id":"B","x":0,"y":1,"key":"[\"flow\",\"同名\"]","position":{"dimension":"flow","branch":"同名","order":2,"role":"reference","targetId":"B"}}
+  coordinate {"id":"A","x":1,"y":0,"key":"[\"flow\",\"末\"]","position":{"dimension":"flow","branch":"末","order":5,"role":"primary","targetId":"A"}}
+  coordinate {"id":"D","x":1,"y":1,"key":"[\"flow\",\"末\"]","position":{"dimension":"flow","branch":"末","order":6,"role":"primary","targetId":"D"}}
+  edge {"fromId":"R","toId":"B","type":"REQ-058","fromRole":"当前知识","toRole":"必要前置","sources":[{"index":0,"derived":false,"basis":"受控 RB058","reason":"方向核对"}]}
+  edge {"fromId":"R","toId":"A","type":"REQ-058","fromRole":"当前知识","toRole":"必要前置","sources":[{"index":1,"derived":false,"basis":"受控 RA058","reason":"方向核对"}]}
+  edge {"fromId":"A","toId":"B","type":"REQ-060","fromRole":"整体","toRole":"组成部分","sources":[{"index":6,"derived":false,"basis":"受控 AB060","reason":"方向核对"},{"index":8,"derived":false,"basis":"受控 AB060","reason":"方向核对"}]}
+  edge {"fromId":"A","toId":"B","type":"REQ-066","fromRole":"原方法","toRole":"演化方法","sources":[{"index":7,"derived":false,"basis":"受控 AB066","reason":"方向核对"}]}
+  edge {"fromId":"A","toId":"R","type":"REQ-059","fromRole":"当前知识","toRole":"后续进阶","sources":[{"index":9,"derived":false,"basis":"受控 AR059","reason":"方向核对"},{"index":1,"derived":true,"basis":"受控 RA058","reason":"方向核对"}]}
+  edge {"fromId":"B","toId":"D","type":"REQ-065","fromRole":"上游","toRole":"下游","sources":[{"index":10,"derived":false,"basis":"受控 BD065","reason":"方向核对"}]}
+  edge {"fromId":"B","toId":"R","type":"REQ-059","fromRole":"当前知识","toRole":"后续进阶","sources":[{"index":0,"derived":true,"basis":"受控 RB058","reason":"方向核对"}]}
+E02 model {"kind":"dimension","dimension":"model","ids":["B","C","Z","A"],"view":{"scale":1,"x":0,"y":0},"expanded":["[\"model\",\"同名\"]","[\"model\",\"另\"]"]}
+  branch {"key":"[\"model\",\"同名\"]","dimension":"model","branch":"同名","positions":[{"dimension":"model","branch":"同名","order":0,"role":"primary","targetId":"B"},{"dimension":"model","branch":"同名","order":1,"role":"primary","targetId":"C"}]}
+  branch {"key":"[\"model\",\"另\"]","dimension":"model","branch":"另","positions":[{"dimension":"model","branch":"另","order":0,"role":"primary","targetId":"Z"},{"dimension":"model","branch":"另","order":1,"role":"reference","targetId":"A"}]}
+  coordinate {"id":"B","x":0,"y":0,"key":"[\"model\",\"同名\"]","position":{"dimension":"model","branch":"同名","order":0,"role":"primary","targetId":"B"}}
+  coordinate {"id":"C","x":0,"y":1,"key":"[\"model\",\"同名\"]","position":{"dimension":"model","branch":"同名","order":1,"role":"primary","targetId":"C"}}
+  coordinate {"id":"Z","x":1,"y":0,"key":"[\"model\",\"另\"]","position":{"dimension":"model","branch":"另","order":0,"role":"primary","targetId":"Z"}}
+  coordinate {"id":"A","x":1,"y":1,"key":"[\"model\",\"另\"]","position":{"dimension":"model","branch":"另","order":1,"role":"reference","targetId":"A"}}
+  edge {"fromId":"B","toId":"C","type":"REQ-058","fromRole":"当前知识","toRole":"必要前置","sources":[{"index":2,"derived":false,"basis":"受控 BC058","reason":"方向核对"}]}
+  edge {"fromId":"A","toId":"C","type":"REQ-058","fromRole":"当前知识","toRole":"必要前置","sources":[{"index":3,"derived":false,"basis":"受控 AC058","reason":"方向核对"}]}
+  edge {"fromId":"A","toId":"B","type":"REQ-060","fromRole":"整体","toRole":"组成部分","sources":[{"index":6,"derived":false,"basis":"受控 AB060","reason":"方向核对"},{"index":8,"derived":false,"basis":"受控 AB060","reason":"方向核对"}]}
+  edge {"fromId":"A","toId":"B","type":"REQ-066","fromRole":"原方法","toRole":"演化方法","sources":[{"index":7,"derived":false,"basis":"受控 AB066","reason":"方向核对"}]}
+  edge {"fromId":"C","toId":"B","type":"REQ-059","fromRole":"当前知识","toRole":"后续进阶","sources":[{"index":2,"derived":true,"basis":"受控 BC058","reason":"方向核对"}]}
+  edge {"fromId":"C","toId":"A","type":"REQ-059","fromRole":"当前知识","toRole":"后续进阶","sources":[{"index":3,"derived":true,"basis":"受控 AC058","reason":"方向核对"}]}
+E03 references {"kind":"references","ids":["R","A","B","D","C","Z"],"view":{"scale":1,"x":0,"y":0},"expanded":["[\"flow\",\"同名\"]","[\"flow\",\"末\"]","[\"model\",\"同名\"]","[\"model\",\"另\"]"]}
+  branch {"key":"[\"flow\",\"同名\"]","dimension":"flow","branch":"同名","positions":[{"dimension":"flow","branch":"同名","order":0,"role":"primary","targetId":"R"},{"dimension":"flow","branch":"同名","order":1,"role":"reference","targetId":"A"},{"dimension":"flow","branch":"同名","order":2,"role":"reference","targetId":"B"}]}
+  branch {"key":"[\"flow\",\"末\"]","dimension":"flow","branch":"末","positions":[{"dimension":"flow","branch":"末","order":5,"role":"primary","targetId":"A"},{"dimension":"flow","branch":"末","order":6,"role":"primary","targetId":"D"},{"dimension":"flow","branch":"末","order":7,"role":"reference","targetId":"B"}]}
+  branch {"key":"[\"model\",\"同名\"]","dimension":"model","branch":"同名","positions":[{"dimension":"model","branch":"同名","order":0,"role":"primary","targetId":"B"},{"dimension":"model","branch":"同名","order":1,"role":"primary","targetId":"C"}]}
+  branch {"key":"[\"model\",\"另\"]","dimension":"model","branch":"另","positions":[{"dimension":"model","branch":"另","order":0,"role":"primary","targetId":"Z"},{"dimension":"model","branch":"另","order":1,"role":"reference","targetId":"A"}]}
+  coordinate {"id":"R","x":0,"y":0,"key":"[\"flow\",\"同名\"]","position":{"dimension":"flow","branch":"同名","order":0,"role":"primary","targetId":"R"}}
+  coordinate {"id":"A","x":0,"y":1,"key":"[\"flow\",\"同名\"]","position":{"dimension":"flow","branch":"同名","order":1,"role":"reference","targetId":"A"}}
+  coordinate {"id":"B","x":0,"y":2,"key":"[\"flow\",\"同名\"]","position":{"dimension":"flow","branch":"同名","order":2,"role":"reference","targetId":"B"}}
+  coordinate {"id":"A","x":1,"y":0,"key":"[\"flow\",\"末\"]","position":{"dimension":"flow","branch":"末","order":5,"role":"primary","targetId":"A"}}
+  coordinate {"id":"D","x":1,"y":1,"key":"[\"flow\",\"末\"]","position":{"dimension":"flow","branch":"末","order":6,"role":"primary","targetId":"D"}}
+  coordinate {"id":"B","x":1,"y":2,"key":"[\"flow\",\"末\"]","position":{"dimension":"flow","branch":"末","order":7,"role":"reference","targetId":"B"}}
+  coordinate {"id":"B","x":2,"y":0,"key":"[\"model\",\"同名\"]","position":{"dimension":"model","branch":"同名","order":0,"role":"primary","targetId":"B"}}
+  coordinate {"id":"C","x":2,"y":1,"key":"[\"model\",\"同名\"]","position":{"dimension":"model","branch":"同名","order":1,"role":"primary","targetId":"C"}}
+  coordinate {"id":"Z","x":3,"y":0,"key":"[\"model\",\"另\"]","position":{"dimension":"model","branch":"另","order":0,"role":"primary","targetId":"Z"}}
+  coordinate {"id":"A","x":3,"y":1,"key":"[\"model\",\"另\"]","position":{"dimension":"model","branch":"另","order":1,"role":"reference","targetId":"A"}}
+E04 prerequisite {"kind":"prerequisite","root":"R","ids":["R","A","B","C","D"],"view":{"scale":1,"x":0,"y":0},"expanded":["[\"R\",\"B\"]","[\"R\",\"A\"]"]}
+  branch {"key":"[\"R\",\"B\"]","fromId":"R","toId":"B"}
+  branch {"key":"[\"R\",\"A\"]","fromId":"R","toId":"A"}
+  branch {"key":"[\"B\",\"C\"]","fromId":"B","toId":"C"}
+  branch {"key":"[\"A\",\"C\"]","fromId":"A","toId":"C"}
+  branch {"key":"[\"C\",\"D\"]","fromId":"C","toId":"D"}
+  coordinate {"id":"R","x":0,"y":0}
+  coordinate {"id":"A","x":1,"y":0}
+  coordinate {"id":"B","x":1,"y":1}
+  coordinate {"id":"C","x":2,"y":0}
+  coordinate {"id":"D","x":3,"y":0}
+  edge {"fromId":"R","toId":"B","type":"REQ-058","fromRole":"当前知识","toRole":"必要前置","sources":[{"index":0,"derived":false,"basis":"受控 RB058","reason":"方向核对"}]}
+  edge {"fromId":"R","toId":"A","type":"REQ-058","fromRole":"当前知识","toRole":"必要前置","sources":[{"index":1,"derived":false,"basis":"受控 RA058","reason":"方向核对"}]}
+  edge {"fromId":"B","toId":"C","type":"REQ-058","fromRole":"当前知识","toRole":"必要前置","sources":[{"index":2,"derived":false,"basis":"受控 BC058","reason":"方向核对"}]}
+  edge {"fromId":"A","toId":"C","type":"REQ-058","fromRole":"当前知识","toRole":"必要前置","sources":[{"index":3,"derived":false,"basis":"受控 AC058","reason":"方向核对"}]}
+  edge {"fromId":"C","toId":"D","type":"REQ-058","fromRole":"当前知识","toRole":"必要前置","sources":[{"index":4,"derived":false,"basis":"受控 CD058","reason":"方向核对"}]}
+E04 advancement {"kind":"advancement","root":"D","ids":["D","C","A","B","R","Z"],"view":{"scale":1,"x":0,"y":0},"expanded":["[\"D\",\"C\"]"]}
+  branch {"key":"[\"D\",\"C\"]","fromId":"D","toId":"C"}
+  branch {"key":"[\"C\",\"B\"]","fromId":"C","toId":"B"}
+  branch {"key":"[\"C\",\"A\"]","fromId":"C","toId":"A"}
+  branch {"key":"[\"B\",\"R\"]","fromId":"B","toId":"R"}
+  branch {"key":"[\"A\",\"R\"]","fromId":"A","toId":"R"}
+  branch {"key":"[\"R\",\"Z\"]","fromId":"R","toId":"Z"}
+  coordinate {"id":"D","x":0,"y":0}
+  coordinate {"id":"C","x":1,"y":0}
+  coordinate {"id":"A","x":2,"y":0}
+  coordinate {"id":"B","x":2,"y":1}
+  coordinate {"id":"R","x":3,"y":0}
+  coordinate {"id":"Z","x":4,"y":0}
+  edge {"fromId":"D","toId":"C","type":"REQ-059","fromRole":"当前知识","toRole":"后续进阶","sources":[{"index":4,"derived":true,"basis":"受控 CD058","reason":"方向核对"}]}
+  edge {"fromId":"C","toId":"B","type":"REQ-059","fromRole":"当前知识","toRole":"后续进阶","sources":[{"index":2,"derived":true,"basis":"受控 BC058","reason":"方向核对"}]}
+  edge {"fromId":"C","toId":"A","type":"REQ-059","fromRole":"当前知识","toRole":"后续进阶","sources":[{"index":3,"derived":true,"basis":"受控 AC058","reason":"方向核对"}]}
+  edge {"fromId":"B","toId":"R","type":"REQ-059","fromRole":"当前知识","toRole":"后续进阶","sources":[{"index":0,"derived":true,"basis":"受控 RB058","reason":"方向核对"}]}
+  edge {"fromId":"A","toId":"R","type":"REQ-059","fromRole":"当前知识","toRole":"后续进阶","sources":[{"index":9,"derived":false,"basis":"受控 AR059","reason":"方向核对"},{"index":1,"derived":true,"basis":"受控 RA058","reason":"方向核对"}]}
+  edge {"fromId":"R","toId":"Z","type":"REQ-059","fromRole":"当前知识","toRole":"后续进阶","sources":[{"index":5,"derived":false,"basis":"受控 RZ059","reason":"方向核对"}]}
+E05 close flow ["flow","同名"] {"ids":"ABD","edges":["A/B/060","A/B/066","B/D/065"],"marks":3}
+E05 close flow ["flow","末"] {"ids":"ABR","edges":["A/B/060","A/B/066","A/R/059","B/R/059","R/A/058","R/B/058"],"marks":3}
+E05 close model ["model","同名"] {"ids":"AZ","edges":[],"marks":2}
+E05 close model ["model","另"] {"ids":"BC","edges":["B/C/058","C/B/059"],"marks":2}
+E05 close references ["flow","同名"] {"ids":"ABCDZ","edges":[],"marks":7}
+E05 close references ["flow","末"] {"ids":"ABCRZ","edges":[],"marks":7}
+E05 close references ["model","同名"] {"ids":"ABDRZ","edges":[],"marks":8}
+E05 close references ["model","另"] {"ids":"ABCDR","edges":[],"marks":8}
+E06 expand prerequisite {"ids":"ABR","edges":["R/A/058","R/B/058"],"marks":3}
+E06 expand prerequisite {"ids":"ABCR","edges":["A/C/058","B/C/058","R/A/058","R/B/058"],"marks":4}
+E06 expand prerequisite {"ids":"ABCDR","edges":["A/C/058","B/C/058","C/D/058","R/A/058","R/B/058"],"marks":5}
+E06 close A → C {"ids":"ABCDR","edges":["B/C/058","C/D/058","R/A/058","R/B/058"],"marks":5}
+E06 close B → C {"ids":"ABR","edges":["R/A/058","R/B/058"],"marks":3}
+E06 temporary prerequisite {"ids":"BCD","edges":["C/D/058"],"marks":3}
+E06 restore prerequisite {"ids":"ABR","edges":["R/A/058","R/B/058"],"marks":3}
+E06 expand advancement {"ids":"CD","edges":["D/C/059"],"marks":2}
+E06 expand advancement {"ids":"ABCD","edges":["C/A/059","C/B/059","D/C/059"],"marks":4}
+E06 expand advancement {"ids":"ABCDR","edges":["A/R/059","B/R/059","C/A/059","C/B/059","D/C/059"],"marks":5}
+E06 expand advancement {"ids":"ABCDRZ","edges":["A/R/059","B/R/059","C/A/059","C/B/059","D/C/059","R/Z/059"],"marks":6}
+E06 close A → R {"ids":"ABCDRZ","edges":["B/R/059","C/A/059","C/B/059","D/C/059","R/Z/059"],"marks":6}
+E06 close B → R {"ids":"ABCD","edges":["C/A/059","C/B/059","D/C/059"],"marks":4}
+E06 temporary advancement {"ids":"BRZ","edges":["R/Z/059"],"marks":3}
+E06 restore advancement {"ids":"CD","edges":["D/C/059"],"marks":2}
+E07 shortcut {"ids":"ACR","edges":["R/A/058","R/C/058"],"marks":3}
+E07 isolated {"dualPrimary":{"ids":"I","edges":[],"marks":2},"emptyDimension":"model"}
+E07 rejected ["dimension","root","no sources","blank basis","REQ-067","unknown endpoint"]
+E08 prerequisite {"nodes":12001,"depth":12000,"restored":["0","1"]}
+E08 advancement {"nodes":12001,"depth":12000,"restored":["12000","11999"]}
+PASS T13 controlled v24.22.3
