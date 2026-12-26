@@ -1,6 +1,6 @@
 {
   "task_id": "T01",
-  "status": "blocked",
+  "status": "completed_with_open_issues",
   "task_title": "离线入口与加载清单",
   "baseline_versions": {
     "requirement": "01 V1.1 @ 08c021cb0e388fdcb746c449f2399503b11cc4fa",
@@ -35,7 +35,7 @@
     "handoff/T01/evidence/results.jsonl"
   ],
   "acceptance": {
-    "status": "not_verified",
+    "status": "partially_verified",
     "items": [
       {
         "req": "REQ-001",
@@ -44,9 +44,10 @@
         "evidence": [
           "E-001",
           "E-002",
-          "E-009"
+          "E-009",
+          "E-010"
         ],
-        "status": "not_verified"
+        "status": "partially_verified"
       },
       {
         "req": "REQ-003",
@@ -55,9 +56,10 @@
         "evidence": [
           "E-001",
           "E-003",
-          "E-009"
+          "E-009",
+          "E-010"
         ],
-        "status": "not_verified"
+        "status": "partially_verified"
       },
       {
         "req": "REQ-105",
@@ -97,9 +99,10 @@
           "E-002",
           "E-004",
           "E-007",
-          "E-009"
+          "E-009",
+          "E-010"
         ],
-        "status": "not_verified"
+        "status": "partially_verified"
       },
       {
         "req": "REQ-102",
@@ -116,9 +119,10 @@
         "ac": "AC-104",
         "role": "配合",
         "evidence": [
-          "E-009"
+          "E-009",
+          "E-010"
         ],
-        "status": "not_verified"
+        "status": "partially_verified"
       },
       {
         "req": "REQ-153",
@@ -165,18 +169,23 @@
       "runtime/index.html": "44dadbd1db286db6274a3b13b1c9e4e2b30c8d7db3888c248a9a94f793a3e23f",
       "handoff/T01/evidence/check.cjs": "12a819b37e458f91df2ae60483c99aea5b0e4f3088f2feae6ab7a3fa32960540",
       "handoff/T01/evidence/results.jsonl": "ddf8d192f8c060eeb3c88d037c938d488d9c14a17ff8864ce4f064e828fd245a"
+    },
+    "user_report": {
+      "id": "E-010",
+      "result": "用户独立测试确认断网点击可打开入口",
+      "scope": "仅限用户环境的入口打开操作，未确认浏览器配置或测试版本。"
     }
   },
   "known_issues": [
-    "T01 场景 01、11、16 缺少默认 Chrome 断网双击、迁移及异常复测，T02A、T07A 前置未解除。",
+    "E-010 仅确认用户断网可打开入口。默认 Chrome 首次及再次双击、迁移和异常复测仍待补证（E-009），不阻塞下游开发。",
     "CSS 缺项已修正并通过 DOM 复测，浏览器复测未核实。"
   ],
   "downstream_tasks": [
     "T02A",
     "T07A"
   ],
-  "task_version": "T01-r1",
-  "branch": "task/T01",
+  "task_version": "T01-r2",
+  "branch": "task/T01-handoff",
   "input_commit": "08c021cb0e388fdcb746c449f2399503b11cc4fa",
   "input_files": [
     "execution/00-A轮执行契约.md",
@@ -191,5 +200,16 @@
     "handoff/T01/T01-交接摘要.md",
     "handoff/T01/T01-交接清单.json",
     "handoff/T01/T01-证据索引.md"
-  ]
+  ],
+  "handoff_update": {
+    "base_commit": "6221650588a6d8e8f711c320f8bd6960cd339136",
+    "implementation_pr": 2,
+    "changed_files": [
+      "handoff/T01/T01-交接摘要.md",
+      "handoff/T01/T01-交接清单.json",
+      "handoff/T01/T01-证据索引.md"
+    ]
+  },
+  "downstream_ready": true,
+  "downstream_note": "按用户指示解除 T01 对 T02A、T07A 的开发阻塞。其他直接前置及正式验收要求不变。"
 }
