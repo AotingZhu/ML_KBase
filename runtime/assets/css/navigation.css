@@ -1,0 +1,53 @@
+.mlkb-paths {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
+  gap: 1rem;
+  margin-block: 1rem 2rem;
+  align-items: start;
+  overflow-wrap: anywhere;
+}
+.mlkb-paths details {
+  background: white;
+  border: 1px solid #adbfca;
+  border-radius: .5rem;
+  padding: .75rem 1rem;
+}
+.mlkb-paths summary, .mlkb-back {
+  cursor: pointer;
+  color: #135f55;
+  font-weight: bold;
+}
+.mlkb-paths h3 {
+  font-size: 1rem;
+  margin-bottom: .25rem;
+}
+.mlkb-paths ul, .mlkb-paths ol {
+  margin-block: .25rem;
+  padding-inline-start: 1.5rem;
+}
+.mlkb-back {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 10;
+  background: white;
+  border: 1px solid #adbfca;
+  border-radius: .5rem;
+  font: inherit;
+  padding: .25rem 1rem;
+}
+.mlkb-back:disabled {
+  color: #526779;
+  cursor: default;
+}
+.mlkb-summary {
+  position: fixed;
+  z-index: 1000;
+  pointer-events: none;
+  max-width: min(25rem, 85vw);
+  padding: .45rem .8rem;
+  border-radius: .4rem;
+  background: #18324a;
+  color: #fff;
+  overflow-wrap: anywhere;
+}

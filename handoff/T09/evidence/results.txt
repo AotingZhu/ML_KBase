@@ -1,0 +1,36 @@
+linux v24.22.3 1.62.1 156.0.8078.79
+file:// ERR_BLOCKED_BY_ADMINISTRATOR; offline-replay only
+back {"hash":"","y":0,"paths":[true,true],"visible":[]}
+返回 {"hash":"#detail/test-a@2","y":630,"detail":{"pointId":"test-a","modules":["A","B","C","D","E","F","G","H","I"],"steps":[]},"paths":[false,false],"visible":[["raw",-84.03125],["changed",79.09375],["second",207.46875],["math",319.84375],["note",397.75]]}
+forward {"hash":"#detail/test-b@3","y":195,"detail":{"pointId":"test-b","modules":["A","B","C"],"steps":[]},"paths":[false,false],"visible":[["body-A",315.78125]]}
+back {"hash":"#detail/test-a@2","y":630,"detail":{"pointId":"test-a","modules":["A","B","C","D","E","F","G","H","I"],"steps":[]},"paths":[false,false],"visible":[["raw",-84.03125],["changed",79.09375],["second",207.46875],["math",319.84375],["note",397.75]]}
+E01 dual paths, first mention across styles, exclusions, hover OK
+back {"hash":"#detail/test-a/D@4","y":928,"detail":{"pointId":"test-a","modules":["B","C","D","E","F","G","H","I"],"steps":["step"]},"paths":[false,false],"visible":[["body",59.0625],["why",145.4375],["visual",323.375]]}
+返回 {"hash":"#detail/test-a/D@4","y":928,"detail":{"pointId":"test-a","modules":["B","C","D","E","F","G","H","I"],"steps":["step"]},"paths":[false,false],"visible":[["body",59.0625],["why",145.4375],["visual",323.375]]}
+E02 directory, independent modules, derivation, formula and theorem OK
+返回 {"hash":"#detail/test-a@8","y":678,"detail":{"pointId":"test-a","modules":["A","B","C","D","E","F","G","H","I"],"steps":[]},"paths":[false,false],"visible":[["raw",-132.03125],["changed",31.09375],["second",159.46875],["math",271.84375],["note",349.75]]}
+back {"hash":"#detail/test-a@7","y":321,"detail":{"pointId":"test-a","modules":["A","C","D","E","F","G","H","I"],"steps":[]},"paths":[false,false],"visible":[["raw",224.96875],["changed",388.09375]]}
+back {"hash":"#detail/test-a/D@4","y":928,"detail":{"pointId":"test-a","modules":["B","C","D","E","F","G","H","I"],"steps":["step"]},"paths":[false,false],"visible":[["body",59.0625],["why",145.4375],["visual",323.375]]}
+forward {"hash":"#detail/test-a@7","y":321,"detail":{"pointId":"test-a","modules":["A","C","D","E","F","G","H","I"],"steps":[]},"paths":[false,false],"visible":[["raw",224.96875],["changed",388.09375]]}
+forward {"hash":"#detail/test-a@8","y":678,"detail":{"pointId":"test-a","modules":["A","B","C","D","E","F","G","H","I"],"steps":[]},"paths":[false,false],"visible":[["raw",-132.03125],["changed",31.09375],["second",159.46875],["math",271.84375],["note",349.75]]}
+back {"hash":"#detail/test-a@7","y":321,"detail":{"pointId":"test-a","modules":["A","C","D","E","F","G","H","I"],"steps":[]},"paths":[false,false],"visible":[["raw",224.96875],["changed",388.09375]]}
+back {"hash":"#detail/test-a@7","y":321,"detail":{"pointId":"test-a","modules":["A","C","D","E","F","G","H","I"],"steps":[]},"paths":[false,false],"visible":[["raw",224.96875],["changed",388.09375]]}
+forward {"hash":"#detail/test-a///why@10","y":1237,"detail":{"pointId":"test-a","modules":["A","C","D","E","F","G","H","I"],"steps":["step"]},"paths":[false,false],"visible":[["why",-0.4375],["visual",177.5]]}
+E03 repeated targets, native + app, fork, inferred parents OK
+back {"hash":"#detail/test-a///why@10","y":1237,"detail":{"pointId":"test-a","modules":["A","C","D","E","F","G","H","I"],"steps":["step"]},"paths":[false,false],"visible":[["why",-0.4375],["visual",177.5]]}
+E04 invalid ID, mismatched parent, malformed hash rejected; field location OK
+back {"hash":"#detail/test-a@11","y":0,"detail":{"pointId":"test-a","modules":["A","B","C","D","E","F","G","H","I"],"steps":[]},"paths":[false,false],"visible":[]}
+native tab request https://mlkb.invalid/index.html#detail/test-b/B replaying from disk
+back {"hash":"#detail/test-b/B","y":437,"detail":{"pointId":"test-b","modules":["A","B","C"],"steps":[]},"paths":[false,false],"visible":[["body-A",73.78125],["body-B",202.15625],["body-C",330.53125]]}
+back {"hash":"#detail/test-a@11","y":0,"detail":{"pointId":"test-a","modules":["A","B","C","D","E","F","G","H","I"],"steps":[]},"paths":[false,false],"visible":[]}
+E05 independent svg a {"modifiers":["Control"]}
+native tab request https://mlkb.invalid/index.html#detail/test-b/B replaying from disk
+back {"hash":"#detail/test-b/B","y":437,"detail":{"pointId":"test-b","modules":["A","B","C"],"steps":[]},"paths":[false,false],"visible":[["body-A",73.78125],["body-B",202.15625],["body-C",330.53125]]}
+back {"hash":"#detail/test-a@11","y":0,"detail":{"pointId":"test-a","modules":["A","B","C","D","E","F","G","H","I"],"steps":[]},"paths":[false,false],"visible":[]}
+E05 independent svg a {"button":"middle"}
+back {"hash":"#detail/test-b","y":195,"detail":{"pointId":"test-b","modules":["A","B","C"],"steps":[]},"paths":[false,false],"visible":[["body-A",315.78125]]}
+back {"hash":"#detail/test-a/D@15","y":1192,"detail":{"pointId":"test-a","modules":["A","B","C","D","E","F","G","H","I"],"steps":["step"]},"paths":[false,false],"visible":[["body",96.640625],["why",183.015625],["visual",360.953125]]}
+E05 independent a[target=_blank] {}
+E06 fresh {"hash":"#detail/test-a/D","y":1113,"detail":{"pointId":"test-a","modules":["A","B","C","D","E","F","G","H","I"],"steps":[]},"paths":[false,false],"visible":[["visual",161.875]]}
+E06 fresh {"hash":"#detail/test-a/D","y":1113,"detail":{"pointId":"test-a","modules":["A","B","C","D","E","F","G","H","I"],"steps":[]},"paths":[false,false],"visible":[["visual",161.875]]}
+E06 reload, close/reopen, empty stores, no observed writes or page errors OK
