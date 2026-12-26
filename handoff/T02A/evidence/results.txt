@@ -1,0 +1,23 @@
+{"Linux Chromium": "156.0.8078.79", "offline": true}
+["native", "copyCode", {"ok": true, "path": "writeText"}, ["copyCode", 60, 1, 0, 4, 1]]
+"  # 路径  \nif ready:\n\tpath = r\"a\\b\"  \n\n\t    # end\n" 一致 "  # 路径  \nif ready:\n\tpath = r\"a\\b\"  \n\n\t    # end\n"
+["native", "copyLatex", {"ok": true, "path": "writeText"}, ["copyLatex", 60, 1, 0, 4, 1]]
+" \\begin{aligned}\n\tx &= \\frac{α}{2} \\\\  \n\n  y &= x^2\n\\end{aligned}\n" 一致 " \\begin{aligned}\n\tx &= \\frac{α}{2} \\\\  \n\n  y &= x^2\n\\end{aligned}\n"
+["missing", "copyCode", {"ok": true, "path": "execCommand", "reason": "unavailable"}, ["copyCode", 60, 1, 1, 4, 1]]
+"  # 路径  \nif ready:\n\tpath = r\"a\\b\"  \n\n\t    # end\n" 一致 "  # 路径  \nif ready:\n\tpath = r\"a\\b\"  \n\n\t    # end\n"
+["missing", "copyLatex", {"ok": true, "path": "execCommand", "reason": "unavailable"}, ["copyLatex", 60, 1, 1, 4, 1]]
+" \\begin{aligned}\n\tx &= \\frac{α}{2} \\\\  \n\n  y &= x^2\n\\end{aligned}\n" 一致 " \\begin{aligned}\n\tx &= \\frac{α}{2} \\\\  \n\n  y &= x^2\n\\end{aligned}\n"
+["throw", "copyCode", {"ok": true, "path": "execCommand", "reason": "sync-error"}, ["copyCode", 60, 1, 1, 4, 1]]
+"  # 路径  \nif ready:\n\tpath = r\"a\\b\"  \n\n\t    # end\n" 一致 "  # 路径  \nif ready:\n\tpath = r\"a\\b\"  \n\n\t    # end\n"
+["throw", "copyLatex", {"ok": true, "path": "execCommand", "reason": "sync-error"}, ["copyLatex", 60, 1, 1, 4, 1]]
+" \\begin{aligned}\n\tx &= \\frac{α}{2} \\\\  \n\n  y &= x^2\n\\end{aligned}\n" 一致 " \\begin{aligned}\n\tx &= \\frac{α}{2} \\\\  \n\n  y &= x^2\n\\end{aligned}\n"
+["active", "copyCode", {"ok": true, "path": "execCommand", "reason": "rejected"}, ["copyCode", 60, 1, 1, 4, 1]]
+"  # 路径  \nif ready:\n\tpath = r\"a\\b\"  \n\n\t    # end\n" 一致 "  # 路径  \nif ready:\n\tpath = r\"a\\b\"  \n\n\t    # end\n"
+["active", "copyLatex", {"ok": true, "path": "execCommand", "reason": "rejected"}, ["copyLatex", 60, 1, 1, 4, 1]]
+" \\begin{aligned}\n\tx &= \\frac{α}{2} \\\\  \n\n  y &= x^2\n\\end{aligned}\n" 一致 " \\begin{aligned}\n\tx &= \\frac{α}{2} \\\\  \n\n  y &= x^2\n\\end{aligned}\n"
+["expired", "copyCode", {"ok": false, "path": "writeText", "reason": "rejected"}, ["copyCode", 60, 1, 0, 4, 1]]
+["expired", "copyLatex", {"ok": false, "path": "writeText", "reason": "rejected"}, ["copyLatex", 60, 1, 0, 4, 1]]
+["both", "copyCode", {"ok": false, "path": "execCommand", "reason": "sync-error"}, ["copyCode", 60, 1, 1, 4, 1]]
+["both", "copyLatex", {"ok": false, "path": "execCommand", "reason": "sync-error"}, ["copyLatex", 60, 1, 1, 4, 1]]
+["exception", "copyCode", {"ok": false, "path": "execCommand", "reason": "unavailable"}, ["copyCode", 60, 1, 1, 4, 1]]
+["exception", "copyLatex", {"ok": false, "path": "execCommand", "reason": "unavailable"}, ["copyLatex", 60, 1, 1, 4, 1]]

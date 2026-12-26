@@ -1,32 +1,148 @@
 {
   "task_id": "T02A",
-  "status": "not_started",
+  "status": "completed_with_open_issues",
   "task_title": "复制接口与原文保真",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "01 V1.1 @ 59c8db0994a48428ad143252be3ca928870439b4",
+    "review": "02 @ 59c8db0994a48428ad143252be3ca928870439b4",
+    "technical": "03 V1.3 @ 59c8db0994a48428ad143252be3ca928870439b4",
+    "execution": "04 @ 59c8db0994a48428ad143252be3ca928870439b4",
+    "tests": "05 @ 59c8db0994a48428ad143252be3ca928870439b4"
   },
   "direct_dependencies": [
     "T01"
   ],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "runtime/assets/js/copy.js",
+    "handoff/T02A/evidence/cases.html",
+    "handoff/T02A/evidence/cases.js",
+    "handoff/T02A/T02A-交接摘要.md"
+  ],
+  "exported_files": [
+    "runtime/assets/js/copy.js",
+    "handoff/T02A/evidence/cases.html",
+    "handoff/T02A/evidence/cases.js"
+  ],
+  "changed_files": [
+    "runtime/assets/js/copy.js",
+    "handoff/T02A/T02A-交接摘要.md",
+    "handoff/T02A/T02A-交接清单.json",
+    "handoff/T02A/T02A-证据索引.md",
+    "handoff/T02A/evidence/cases.html",
+    "handoff/T02A/evidence/cases.js",
+    "handoff/T02A/evidence/check.py",
+    "handoff/T02A/evidence/results.txt"
+  ],
   "acceptance": {
-    "status": "not_verified",
-    "items": []
+    "status": "partially_verified",
+    "items": [
+      {
+        "req": "REQ-112",
+        "ac": "AC-112",
+        "role": "主责",
+        "status": "partially_verified",
+        "evidence": [
+          "E-001",
+          "E-002",
+          "E-003",
+          "E-004",
+          "E-006"
+        ]
+      },
+      {
+        "req": "REQ-113",
+        "ac": "AC-113",
+        "role": "主责",
+        "status": "partially_verified",
+        "evidence": [
+          "E-001",
+          "E-002",
+          "E-003",
+          "E-004",
+          "E-006"
+        ]
+      },
+      {
+        "req": "REQ-023",
+        "ac": "AC-023",
+        "role": "配合",
+        "status": "partially_verified",
+        "evidence": [
+          "E-005"
+        ]
+      },
+      {
+        "req": "REQ-103",
+        "ac": "AC-103",
+        "role": "配合",
+        "status": "not_verified",
+        "evidence": [
+          "E-006"
+        ]
+      },
+      {
+        "req": "REQ-104",
+        "ac": "AC-104",
+        "role": "配合",
+        "status": "not_verified",
+        "evidence": [
+          "E-006"
+        ]
+      },
+      {
+        "req": "REQ-108",
+        "ac": "AC-108",
+        "role": "配合",
+        "status": "not_verified",
+        "evidence": [
+          "E-006"
+        ]
+      },
+      {
+        "ex": "EX-003",
+        "role": "配合",
+        "status": "partially_verified",
+        "evidence": [
+          "E-005"
+        ]
+      }
+    ]
   },
   "evidence": {
     "index_file": "handoff/T02A/T02A-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T02A/evidence/cases.html",
+      "handoff/T02A/evidence/cases.js",
+      "handoff/T02A/evidence/check.py",
+      "handoff/T02A/evidence/results.txt"
+    ]
   },
-  "known_issues": [],
+  "known_issues": [
+    "file:// 受环境策略限制，三平台 Chrome 及换行差异未核实，详情接入和整包联验待下游核对。"
+  ],
   "downstream_tasks": [
     "T02B",
     "T08",
     "T19"
+  ],
+  "task_version": "T02A-r1",
+  "branch": "task/T02A",
+  "input_commit": "59c8db0994a48428ad143252be3ca928870439b4",
+  "input_files": [
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-基线索引.md",
+    "execution/cards/T02A.md",
+    "execution/excerpts/T02A-01-需求依据.md",
+    "execution/excerpts/T02A-03-技术依据.md",
+    "handoff/T01/T01-交接清单.json",
+    "handoff/T01/T01-交接摘要.md",
+    "runtime/assets/css/entry.css",
+    "runtime/assets/js/boot.js",
+    "runtime/assets/js/manifest.js",
+    "runtime/index.html",
+    "baseline/01-需求规格书-冻结版.md",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md"
   ]
 }

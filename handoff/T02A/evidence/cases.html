@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>T02A 复制保真</title>
+<h1>原文与粘贴对照</h1>
+<p>单击一种复制按钮，再向下方框粘贴。期望与实测均以 JSON 字符串显示，保留空白差异。</p>
+<button id="copyCode">复制代码</button>
+<button id="copyLatex">复制 LaTeX</button>
+<pre id="expected"></pre>
+<p role="status"></p>
+<textarea aria-label="粘贴区" rows="6" cols="55"></textarea>
+<pre id="actual"></pre>
+<script src="cases.js"></script>
+<script src="../../../runtime/assets/js/copy.js"></script>
+</html>
