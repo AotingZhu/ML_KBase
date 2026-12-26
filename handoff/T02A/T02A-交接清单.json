@@ -46,7 +46,8 @@
           "E-002",
           "E-003",
           "E-004",
-          "E-006"
+          "E-006",
+          "E-007"
         ]
       },
       {
@@ -59,7 +60,8 @@
           "E-002",
           "E-003",
           "E-004",
-          "E-006"
+          "E-006",
+          "E-007"
         ]
       },
       {
@@ -106,7 +108,15 @@
           "E-005"
         ]
       }
-    ]
+    ],
+    "user_acceptance": {
+      "browser": "Chrome",
+      "status": "passed",
+      "scope": "T02A 用户自行验收，未分项说明",
+      "evidence": [
+        "E-007"
+      ]
+    }
   },
   "evidence": {
     "index_file": "handoff/T02A/T02A-证据索引.md",
@@ -118,14 +128,14 @@
     ]
   },
   "known_issues": [
-    "file:// 受环境策略限制，三平台 Chrome 及换行差异未核实，详情接入和整包联验待下游核对。"
+    "用户已确认 Chrome 验收通过，未提供平台和版本明细。自动化环境的 file:// 导航受限，三平台首次点击及换行差异待核实，详情接入和整包联验待下游核对。"
   ],
   "downstream_tasks": [
     "T02B",
     "T08",
     "T19"
   ],
-  "task_version": "T02A-r1",
+  "task_version": "T02A-r2",
   "branch": "task/T02A",
   "input_commit": "59c8db0994a48428ad143252be3ca928870439b4",
   "input_files": [
