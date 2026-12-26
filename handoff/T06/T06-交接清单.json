@@ -1,27 +1,169 @@
 {
   "task_id": "T06",
-  "status": "not_started",
+  "status": "completed",
   "task_title": "讲解覆盖与交互适用性",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "01 V1.1 @ b3b70063e01bd88ef94025b114741599a2c17754",
+    "review": "02 @ b3b70063e01bd88ef94025b114741599a2c17754",
+    "technical": "03 V1.3 @ b3b70063e01bd88ef94025b114741599a2c17754",
+    "execution": "04 @ b3b70063e01bd88ef94025b114741599a2c17754",
+    "tests": "05 测试用例及审核报告 @ b3b70063e01bd88ef94025b114741599a2c17754"
   },
   "direct_dependencies": [
     "T05"
   ],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "handoff/T06/T06-交接摘要.md",
+    "runtime/assets/data/coverage.js"
+  ],
+  "exported_files": [
+    "handoff/T06/T06-交接摘要.md",
+    "runtime/assets/data/coverage.js",
+    "handoff/T06/T06-交接清单.json",
+    "handoff/T06/T06-证据索引.md",
+    "handoff/T06/evidence/check.cjs",
+    "handoff/T06/evidence/results.txt"
+  ],
+  "changed_files": [
+    "handoff/T06/T06-交接摘要.md",
+    "runtime/assets/data/coverage.js",
+    "handoff/T06/T06-交接清单.json",
+    "handoff/T06/T06-证据索引.md",
+    "handoff/T06/evidence/check.cjs",
+    "handoff/T06/evidence/results.txt"
+  ],
   "acceptance": {
-    "status": "not_verified",
-    "items": []
+    "status": "passed",
+    "items": [
+      {
+        "scene": "02",
+        "req": "REQ-027",
+        "ac": "AC-027",
+        "role": "primary",
+        "evidence": [
+          "E-001"
+        ]
+      },
+      {
+        "scene": "02",
+        "req": "REQ-028",
+        "ac": "AC-028",
+        "role": "primary",
+        "evidence": [
+          "E-001"
+        ]
+      },
+      {
+        "scene": "02",
+        "req": "REQ-029",
+        "ac": "AC-029",
+        "role": "primary",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "05",
+        "req": "REQ-042",
+        "ac": "AC-042",
+        "role": "primary",
+        "evidence": [
+          "E-001"
+        ]
+      },
+      {
+        "scene": "05",
+        "req": "REQ-043",
+        "ac": "AC-043",
+        "role": "primary",
+        "evidence": [
+          "E-002"
+        ]
+      },
+      {
+        "scene": "05",
+        "req": "REQ-044",
+        "ac": "AC-044",
+        "role": "primary",
+        "evidence": [
+          "E-002"
+        ]
+      },
+      {
+        "scene": "06",
+        "req": "REQ-045",
+        "ac": "AC-045",
+        "role": "primary",
+        "evidence": [
+          "E-004",
+          "E-005"
+        ]
+      },
+      {
+        "scene": "06",
+        "req": "REQ-046",
+        "ac": "AC-046",
+        "role": "primary",
+        "evidence": [
+          "E-004",
+          "E-005"
+        ]
+      },
+      {
+        "scene": "06",
+        "req": "REQ-053",
+        "ac": "AC-053",
+        "role": "primary",
+        "evidence": [
+          "E-004",
+          "E-005"
+        ]
+      },
+      {
+        "scene": "16",
+        "req": "REQ-151",
+        "ac": "AC-151",
+        "role": "support",
+        "evidence": [
+          "E-002",
+          "E-003"
+        ]
+      },
+      {
+        "scene": "17",
+        "req": "REQ-162",
+        "ac": "AC-162",
+        "role": "scope",
+        "evidence": [
+          "E-006"
+        ]
+      }
+    ],
+    "scope": "T06 覆盖规则、适用性清单和受控验证",
+    "exclusions": [
+      "EX-001",
+      "EX-002",
+      "EX-003",
+      "EX-004",
+      "EX-005",
+      "EX-006",
+      "EX-007",
+      "EX-008"
+    ],
+    "exclusion_evidence": "E-006",
+    "not_verified": [
+      "正式内容、材料和依据审核",
+      "实际参数反馈、演示控制与推导阅读",
+      "T19 联验",
+      "T20 三平台终验"
+    ]
   },
   "evidence": {
     "index_file": "handoff/T06/T06-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T06/evidence/check.cjs",
+      "handoff/T06/evidence/results.txt"
+    ]
   },
   "known_issues": [],
   "downstream_tasks": [
@@ -29,5 +171,37 @@
     "T18A",
     "T11A",
     "T12A"
-  ]
+  ],
+  "task_version": "T06 v1",
+  "branch": "task/T06",
+  "input_commit": "b3b70063e01bd88ef94025b114741599a2c17754",
+  "input_files": [
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-基线索引.md",
+    "execution/cards/T06.md",
+    "execution/excerpts/T06-01-需求依据.md",
+    "execution/excerpts/T06-03-技术依据.md",
+    "baseline/01-需求规格书-冻结版.md",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md",
+    "runtime/assets/js/boot.js",
+    "runtime/assets/js/manifest.js",
+    "handoff/T05/T05-交接清单.json",
+    "handoff/T06/T06-交接摘要.md",
+    "handoff/T06/T06-交接清单.json",
+    "handoff/T06/T06-证据索引.md",
+    "handoff/T05/T05-交接摘要.md",
+    "runtime/assets/data/ratings.js"
+  ],
+  "dependency_versions": {
+    "T05": "v1 @ 36f9700cf33cf06499a60038db2ad68d3cdef76c (PR #9)"
+  },
+  "sha256": {
+    "handoff/T06/T06-交接摘要.md": "6eb7e1436d83e142fb54f6b14c435a2d0f9c8062b3d3c431c7c60f607f098f80",
+    "runtime/assets/data/coverage.js": "75d4f6ce7ce11bd7f7b4fe6e4f3af51f79dedc4e862abe0437122539bd149ca5",
+    "handoff/T06/T06-证据索引.md": "88503cfd4276eb4ca0fb276d3db905a3b4d864c19daa652296d4693cf2c82d86",
+    "handoff/T06/evidence/check.cjs": "2a35ed421b31cf74e21994d1cb085e40d39e4cbf2cf6364211561c0c3dbb3c07",
+    "handoff/T06/evidence/results.txt": "108a8261cd30f63f0c16e189ec7bbcb96f44a55c7a1834c0f0bf54a108caa4a5"
+  }
 }
