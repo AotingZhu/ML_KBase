@@ -1,0 +1,42 @@
+Linux Chromium 156.0.8078.79 offline in-memory DOM (file:// 未核实)
+E-001 flow test-a 2→4, 3→9
+E-001 model test-a 2→4, 3→9
+E-001 test-b 无参数插槽，无挂接
+E-002 一般 adjustable false 无控件，调用 0
+E-002 一般 observable false 无控件，调用 0
+E-002 一般 explanationInsufficient false 无控件，调用 0
+E-002 一般 单选 甲→乙→甲，无数值、联合及预设
+E-003 raw {'x': '-0.05', 'y': '2'} applied {'x': '-0.05', 'y': '2'} result -0.05/2 calls 4 events 4
+E-003 raw {'x': '-0.35', 'y': '2'} applied {'x': '-0.35', 'y': '2'} result -0.35/2 calls 5 events 5
+E-003 raw {'x': '0.35', 'y': '2'} applied {'x': '0.35', 'y': '2'} result 0.35/2 calls 6 events 6
+E-003 raw {'x': '0.15', 'y': '2'} applied {'x': '0.15', 'y': '2'} result 0.15/2 calls 7 events 7
+E-003 raw {'x': '0.15', 'y': '9'} applied {'x': '0.15', 'y': '9'} result 0.15/9 calls 8 events 8
+E-003 raw {'x': '0.25', 'y': '7'} applied {'x': '0.25', 'y': '7'} result 0.25/7 calls 9 events 9
+E-004 raw {'x': '', 'y': '7'} applied {'x': '0.25', 'y': '7'} result 0.25/7 calls 9 events 9
+E-004 raw {'x': ' ', 'y': '7'} applied {'x': '0.25', 'y': '7'} result 0.25/7 calls 9 events 9
+E-004 raw {'x': 'abc', 'y': '7'} applied {'x': '0.25', 'y': '7'} result 0.25/7 calls 9 events 9
+E-004 raw {'x': '1e-1', 'y': '7'} applied {'x': '0.25', 'y': '7'} result 0.25/7 calls 9 events 9
+E-004 raw {'x': '0.', 'y': '7'} applied {'x': '0.25', 'y': '7'} result 0.25/7 calls 9 events 9
+E-004 raw {'x': '0.250', 'y': '7'} applied {'x': '0.25', 'y': '7'} result 0.25/7 calls 9 events 9
+E-004 raw {'x': '0.45', 'y': '7'} applied {'x': '0.25', 'y': '7'} result 0.25/7 calls 9 events 9
+E-004 raw {'x': '-0.45', 'y': '7'} applied {'x': '0.25', 'y': '7'} result 0.25/7 calls 9 events 9
+E-004 raw {'x': '0.26', 'y': '7'} applied {'x': '0.25', 'y': '7'} result 0.25/7 calls 9 events 9
+E-004 raw {'x': '0.26', 'y': '4'} applied {'x': '0.25', 'y': '7'} result 0.25/7 calls 9 events 9
+E-003 复位 raw {'x': '-0.05', 'y': '2'} applied {'x': '-0.05', 'y': '2'} result -0.05/2 calls 10 events 10
+E-005 新 raw {'x': '0.15', 'y': '2'} applied {'x': '0.15', 'y': '2'} result 0.15/2 calls 12 events 11
+E-005 旧晚到 raw {'x': '0.15', 'y': '2'} applied {'x': '0.15', 'y': '2'} result 0.15/2 calls 12 events 11
+E-005 无效后晚到 raw {'x': '', 'y': '2'} applied {'x': '0.15', 'y': '2'} result 0.15/2 calls 13 events 11
+E-005 计算失败 raw {'x': '0.35', 'y': '2'} applied {'x': '0.15', 'y': '2'} result 0.15/2 calls 14 events 11
+E-005 卸载后晚到无提交
+E-006 raw {'z': '9007199254740992.03'} applied {'z': '9007199254740992.03'} result 9007199254740992.03 calls 17 events 13
+E-006 raw {'z': '9007199254740992.04'} applied {'z': '9007199254740992.03'} result 9007199254740992.03 calls 17 events 13
+E-006 零边界 raw {'y': '0'} applied {'y': '0'} result 0 calls 19 events 15
+E-007 拒绝 定义值无效 x
+E-007 拒绝 需要完整参数组
+E-007 拒绝 重复参数
+E-007 拒绝 参数能力不符
+E-007 拒绝 范围或步长错误 y
+E-007 拒绝 数值定义错误
+E-007 拒绝 缺少唯一参数定义或计算 test-a
+E-007 拒绝 缺少唯一参数定义或计算 test-a
+E-008 非本地请求 0，页面错误 0。受控检查通过。
