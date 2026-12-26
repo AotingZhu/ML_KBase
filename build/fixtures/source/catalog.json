@@ -1,0 +1,193 @@
+{
+  "points": [
+    {
+      "id": "test-a",
+      "name": "样本甲",
+      "detailTitle": "受控详情甲",
+      "summary": "仅供构建核验甲",
+      "detailId": "page-甲"
+    },
+    {
+      "id": "test-b",
+      "name": "样本乙",
+      "detailTitle": "受控详情乙",
+      "summary": "仅供构建核验乙",
+      "detailId": "page-乙"
+    }
+  ],
+  "positions": [
+    {
+      "dimension": "flow",
+      "branch": "受控分支",
+      "order": 0,
+      "role": "primary",
+      "targetId": "test-a"
+    },
+    {
+      "dimension": "model",
+      "branch": "受控分支",
+      "order": 0,
+      "role": "reference",
+      "targetId": "test-a"
+    },
+    {
+      "dimension": "model",
+      "branch": "受控分支",
+      "order": 1,
+      "role": "primary",
+      "targetId": "test-b"
+    }
+  ],
+  "relations": [
+    {
+      "fromId": "test-a",
+      "toId": "test-b",
+      "type": "REQ-058",
+      "basis": "受控关系58",
+      "reason": "测试方向58"
+    },
+    {
+      "fromId": "test-b",
+      "toId": "test-a",
+      "type": "REQ-059",
+      "basis": "受控关系59",
+      "reason": "测试方向59"
+    },
+    {
+      "fromId": "test-a",
+      "toId": "test-b",
+      "type": "REQ-060",
+      "basis": "受控关系60",
+      "reason": "测试方向60"
+    },
+    {
+      "fromId": "test-a",
+      "toId": "test-b",
+      "type": "REQ-061",
+      "basis": "受控关系61",
+      "reason": "测试方向61"
+    },
+    {
+      "fromId": "test-a",
+      "toId": "test-b",
+      "type": "REQ-062",
+      "basis": "受控关系62",
+      "reason": "测试方向62"
+    },
+    {
+      "fromId": "test-a",
+      "toId": "test-b",
+      "type": "REQ-063",
+      "basis": "受控关系63",
+      "reason": "测试方向63"
+    },
+    {
+      "fromId": "test-a",
+      "toId": "test-b",
+      "type": "REQ-064",
+      "basis": "受控关系64",
+      "reason": "测试方向64"
+    },
+    {
+      "fromId": "test-a",
+      "toId": "test-b",
+      "type": "REQ-065",
+      "basis": "受控关系65",
+      "reason": "测试方向65"
+    },
+    {
+      "fromId": "test-a",
+      "toId": "test-b",
+      "type": "REQ-066",
+      "basis": "受控关系66",
+      "reason": "测试方向66"
+    }
+  ],
+  "ratings": [
+    {
+      "id": "test-a",
+      "dimensions": {
+        "flow": "受控位置flow",
+        "model": "受控位置model"
+      },
+      "factors": {
+        "基础性": {
+          "score": 5,
+          "band": "整体体系的必要基础",
+          "basis": "受控评分档位基础性"
+        },
+        "关联性": {
+          "score": 4,
+          "band": "跨模块广泛关联",
+          "basis": "受控评分档位关联性"
+        },
+        "普适性": {
+          "score": 4,
+          "band": "适用多类方法",
+          "basis": "受控评分档位普适性"
+        },
+        "实用性": {
+          "score": 4,
+          "band": "高频使用",
+          "basis": "受控评分档位实用性"
+        },
+        "理论价值": {
+          "score": 4,
+          "band": "解释多项核心原理",
+          "basis": "受控评分档位理论价值"
+        },
+        "学习难度": {
+          "score": 2,
+          "band": "需要辅助解释",
+          "basis": "受控评分档位学习难度"
+        }
+      },
+      "adjustment": null
+    },
+    {
+      "id": "test-b",
+      "dimensions": {
+        "model": "受控位置model"
+      },
+      "factors": {
+        "基础性": {
+          "score": 2,
+          "band": "辅助理解",
+          "basis": "受控评分档位基础性"
+        },
+        "关联性": {
+          "score": 2,
+          "band": "少量关联",
+          "basis": "受控评分档位关联性"
+        },
+        "普适性": {
+          "score": 2,
+          "band": "适用少数场景",
+          "basis": "受控评分档位普适性"
+        },
+        "实用性": {
+          "score": 2,
+          "band": "偶尔使用",
+          "basis": "受控评分档位实用性"
+        },
+        "理论价值": {
+          "score": 2,
+          "band": "辅助理论",
+          "basis": "受控评分档位理论价值"
+        },
+        "学习难度": {
+          "score": 2,
+          "band": "需要辅助解释",
+          "basis": "受控评分档位学习难度"
+        }
+      },
+      "adjustment": null
+    }
+  ],
+  "features": [
+    {
+      "id": "copy",
+      "src": "assets/js/copy.js"
+    }
+  ]
+}

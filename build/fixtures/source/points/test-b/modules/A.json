@@ -1,0 +1,13 @@
+{
+  "id": "A",
+  "title": "受控模块A",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "body-A",
+      "source": "受控正文乙A",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

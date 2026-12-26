@@ -1,0 +1,18 @@
+{
+  "id": "F",
+  "title": "受控模块F",
+  "blocks": [
+    {
+      "kind": "code",
+      "anchor": "code",
+      "file": "example.txt"
+    },
+    {
+      "kind": "text",
+      "anchor": "explain",
+      "source": "代码说明",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

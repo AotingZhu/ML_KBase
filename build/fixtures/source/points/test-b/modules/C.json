@@ -1,0 +1,13 @@
+{
+  "id": "C",
+  "title": "受控模块C",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "body-C",
+      "source": "受控正文乙C",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}
