@@ -1,28 +1,385 @@
 {
   "task_id": "T05",
-  "status": "not_started",
+  "status": "completed",
   "task_title": "六因素评分、判级与调级",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "01 V1.1 @ edc28565e748de52a4d6b1202e4e0678f2fda6ae",
+    "review": "02 @ edc28565e748de52a4d6b1202e4e0678f2fda6ae",
+    "technical": "03 V1.3 @ edc28565e748de52a4d6b1202e4e0678f2fda6ae",
+    "execution": "04 @ edc28565e748de52a4d6b1202e4e0678f2fda6ae",
+    "tests": "05 测试用例及审核报告 @ edc28565e748de52a4d6b1202e4e0678f2fda6ae"
   },
   "direct_dependencies": [
     "T03",
     "T04"
   ],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "handoff/T05/T05-交接摘要.md",
+    "runtime/assets/data/ratings.js"
+  ],
+  "exported_files": [
+    "handoff/T05/T05-交接摘要.md",
+    "runtime/assets/data/ratings.js",
+    "handoff/T05/T05-交接清单.json",
+    "handoff/T05/T05-证据索引.md",
+    "handoff/T05/evidence/check.cjs",
+    "handoff/T05/evidence/results.txt"
+  ],
+  "changed_files": [
+    "handoff/T05/T05-交接摘要.md",
+    "runtime/assets/data/ratings.js",
+    "handoff/T05/T05-交接清单.json",
+    "handoff/T05/T05-证据索引.md",
+    "handoff/T05/evidence/check.cjs",
+    "handoff/T05/evidence/results.txt"
+  ],
   "acceptance": {
-    "status": "not_verified",
-    "items": []
+    "status": "passed",
+    "items": [
+      {
+        "scene": "03",
+        "req": "REQ-030",
+        "ac": "AC-030",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-002",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "03",
+        "req": "REQ-030-01",
+        "ac": "AC-030-01",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "03",
+        "req": "REQ-030-02",
+        "ac": "AC-030-02",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "03",
+        "req": "REQ-030-03",
+        "ac": "AC-030-03",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "03",
+        "req": "REQ-030-04",
+        "ac": "AC-030-04",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "03",
+        "req": "REQ-030-05",
+        "ac": "AC-030-05",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "03",
+        "req": "REQ-030-06",
+        "ac": "AC-030-06",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "03",
+        "req": "REQ-031",
+        "ac": "AC-031",
+        "role": "primary",
+        "evidence": [
+          "E-002",
+          "E-003"
+        ]
+      },
+      {
+        "scene": "03",
+        "req": "REQ-032",
+        "ac": "AC-032",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-002"
+        ]
+      },
+      {
+        "scene": "03",
+        "req": "REQ-033",
+        "ac": "AC-033",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "03",
+        "req": "REQ-034",
+        "ac": "AC-034",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "03",
+        "req": "REQ-035",
+        "ac": "AC-035",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "04",
+        "req": "REQ-036",
+        "ac": "AC-036",
+        "role": "primary",
+        "evidence": [
+          "E-002",
+          "E-003"
+        ]
+      },
+      {
+        "scene": "04",
+        "req": "REQ-037",
+        "ac": "AC-037",
+        "role": "primary",
+        "evidence": [
+          "E-003",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "04",
+        "req": "REQ-038",
+        "ac": "AC-038",
+        "role": "primary",
+        "evidence": [
+          "E-003",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "04",
+        "req": "REQ-039",
+        "ac": "AC-039",
+        "role": "primary",
+        "evidence": [
+          "E-003",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "04",
+        "req": "REQ-040",
+        "ac": "AC-040",
+        "role": "primary",
+        "evidence": [
+          "E-003",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "04",
+        "req": "REQ-041",
+        "ac": "AC-041",
+        "role": "primary",
+        "evidence": [
+          "E-003",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "07",
+        "req": "REQ-070",
+        "ac": "AC-070",
+        "role": "primary",
+        "evidence": [
+          "E-004",
+          "E-005"
+        ]
+      },
+      {
+        "scene": "09",
+        "req": "REQ-089",
+        "ac": "AC-089",
+        "role": "support",
+        "evidence": [
+          "E-005"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-135",
+        "ac": "AC-135",
+        "role": "support",
+        "evidence": [
+          "E-005"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-136",
+        "ac": "AC-136",
+        "role": "support",
+        "evidence": [
+          "E-005"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-137",
+        "ac": "AC-137",
+        "role": "support",
+        "evidence": [
+          "E-005"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-138",
+        "ac": "AC-138",
+        "role": "support",
+        "evidence": [
+          "E-005"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-139",
+        "ac": "AC-139",
+        "role": "support",
+        "evidence": [
+          "E-005"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-140",
+        "ac": "AC-140",
+        "role": "support",
+        "evidence": [
+          "E-005"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-141",
+        "ac": "AC-141",
+        "role": "support",
+        "evidence": [
+          "E-005"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-142",
+        "ac": "AC-142",
+        "role": "support",
+        "evidence": [
+          "E-005"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-143",
+        "ac": "AC-143",
+        "role": "support",
+        "evidence": [
+          "E-006"
+        ]
+      },
+      {
+        "scene": "17",
+        "req": "REQ-157",
+        "ac": "AC-157",
+        "role": "support",
+        "evidence": [
+          "E-005"
+        ]
+      },
+      {
+        "scene": "17",
+        "req": "REQ-158",
+        "ac": "AC-158",
+        "role": "support",
+        "evidence": [
+          "E-005"
+        ]
+      },
+      {
+        "scene": "17",
+        "req": "REQ-159",
+        "ac": "AC-159",
+        "role": "primary",
+        "evidence": [
+          "E-002",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "17",
+        "req": "REQ-162",
+        "ac": "AC-162",
+        "role": "scope",
+        "evidence": [
+          "E-006"
+        ]
+      }
+    ],
+    "scope": "T05 评分规则、审计结构与受控验证",
+    "exclusions": [
+      "EX-001",
+      "EX-002",
+      "EX-003",
+      "EX-004",
+      "EX-005",
+      "EX-006",
+      "EX-007",
+      "EX-008"
+    ],
+    "exclusion_evidence": "E-006",
+    "not_verified": [
+      "正式材料及评分",
+      "覆盖、图谱筛选和推荐行为",
+      "T19 联验",
+      "T20 三平台终验"
+    ]
   },
   "evidence": {
     "index_file": "handoff/T05/T05-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T05/evidence/check.cjs",
+      "handoff/T05/evidence/results.txt"
+    ]
   },
   "known_issues": [],
   "downstream_tasks": [
@@ -30,5 +387,41 @@
     "T17",
     "T15",
     "T16"
-  ]
+  ],
+  "task_version": "T05 v1",
+  "branch": "task/T05",
+  "input_commit": "edc28565e748de52a4d6b1202e4e0678f2fda6ae",
+  "dependency_versions": {
+    "T03": "v1 @ 01051eaf06b0293a1b50b42704e189ded963ed23 (PR #4)",
+    "T04": "v1 @ eb61841fed97eea2595e2c97324dbf82b10b1c51 (PR #7)"
+  },
+  "input_files": [
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-基线索引.md",
+    "execution/cards/T05.md",
+    "execution/excerpts/T05-01-需求依据.md",
+    "execution/excerpts/T05-03-技术依据.md",
+    "handoff/T03/T03-交接摘要.md",
+    "runtime/assets/data/identity.js",
+    "handoff/T03/T03-交接清单.json",
+    "handoff/T04/T04-交接摘要.md",
+    "runtime/assets/data/relations.js",
+    "handoff/T04/T04-交接清单.json",
+    "baseline/01-需求规格书-冻结版.md",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md",
+    "runtime/assets/js/boot.js",
+    "runtime/assets/js/manifest.js",
+    "handoff/T05/T05-交接摘要.md",
+    "handoff/T05/T05-交接清单.json",
+    "handoff/T05/T05-证据索引.md"
+  ],
+  "sha256": {
+    "handoff/T05/T05-交接摘要.md": "ec9bd60a7cb6d752ea29ed924bce7abfb190a3484147dc21edd90a449673f37a",
+    "runtime/assets/data/ratings.js": "7d2e008afecc2a0fd15b23282556e4c859f1df9d8ca5975452b27fa2b5bab38d",
+    "handoff/T05/T05-证据索引.md": "75e0a3a90eab766250feacbf0dfdf2aa66d6ebb7038441a8ae9e47101b1efc97",
+    "handoff/T05/evidence/check.cjs": "37cb4c90bda4ad1f67bbf4d7393511bc434b4947f781f10863efc8a59af9b602",
+    "handoff/T05/evidence/results.txt": "f4fd8b76e85aa3ed54d68d893b64edd2f3b0de684add36ae51f81390cec8b5fc"
+  }
 }
