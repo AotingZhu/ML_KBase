@@ -1,36 +1,222 @@
 {
   "task_id": "T13",
-  "status": "not_started",
+  "status": "completed",
   "task_title": "四类图谱范围与固定布局",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "01 V1.1 @ 311a496a3adddaf0faad3a358987b60d9651417b",
+    "review": "02 @ 311a496a3adddaf0faad3a358987b60d9651417b",
+    "technical": "03 V1.3 @ 311a496a3adddaf0faad3a358987b60d9651417b",
+    "execution": "04 @ 311a496a3adddaf0faad3a358987b60d9651417b",
+    "tests": "05 测试用例与审核报告 @ 311a496a3adddaf0faad3a358987b60d9651417b"
   },
   "direct_dependencies": [
     "T03",
     "T04",
     "T07B"
   ],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "handoff/T13/T13-交接摘要.md",
+    "runtime/assets/js/graphs.js"
+  ],
+  "exported_files": [
+    "handoff/T13/T13-交接摘要.md",
+    "handoff/T13/T13-交接清单.json",
+    "handoff/T13/T13-证据索引.md",
+    "handoff/T13/evidence/check.cjs",
+    "handoff/T13/evidence/results.txt",
+    "runtime/assets/js/graphs.js"
+  ],
+  "changed_files": [
+    "handoff/T13/T13-交接摘要.md",
+    "handoff/T13/T13-交接清单.json",
+    "handoff/T13/T13-证据索引.md",
+    "handoff/T13/evidence/check.cjs",
+    "handoff/T13/evidence/results.txt",
+    "runtime/assets/js/graphs.js"
+  ],
   "acceptance": {
-    "status": "not_verified",
-    "items": []
+    "status": "controlled_pass",
+    "scope": "仅 T13 图谱计算。正式回测、查路、界面、联验与三平台未核实",
+    "scenarios": [
+      "01",
+      "07",
+      "08",
+      "09",
+      "10",
+      "16",
+      "17",
+      "18"
+    ],
+    "support": "REQ/AC-011、058～067、067-01～067-02、084、087～090、092～100、144～146、148、160、EX-007",
+    "items": [
+      {
+        "req": "REQ-071",
+        "ac": "AC-071",
+        "status": "controlled_pass",
+        "evidence": [
+          "E01",
+          "E02",
+          "E07"
+        ]
+      },
+      {
+        "req": "REQ-072",
+        "ac": "AC-072",
+        "status": "controlled_pass",
+        "evidence": [
+          "E03",
+          "E05"
+        ]
+      },
+      {
+        "req": "REQ-073",
+        "ac": "AC-073",
+        "status": "controlled_pass",
+        "evidence": [
+          "E04",
+          "E06"
+        ]
+      },
+      {
+        "req": "REQ-074",
+        "ac": "AC-074",
+        "status": "controlled_pass",
+        "evidence": [
+          "E04",
+          "E06"
+        ]
+      },
+      {
+        "req": "REQ-075",
+        "ac": "AC-075",
+        "status": "controlled_pass",
+        "evidence": [
+          "E06",
+          "E07",
+          "E08"
+        ]
+      },
+      {
+        "req": "REQ-076",
+        "ac": "AC-076",
+        "status": "controlled_pass",
+        "evidence": [
+          "E04",
+          "E06"
+        ]
+      },
+      {
+        "req": "REQ-077",
+        "ac": "AC-077",
+        "status": "controlled_pass",
+        "evidence": [
+          "E04",
+          "E06"
+        ]
+      }
+    ]
   },
   "evidence": {
     "index_file": "handoff/T13/T13-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T13/evidence/check.cjs",
+      "handoff/T13/evidence/results.txt"
+    ]
   },
-  "known_issues": [],
+  "known_issues": [
+    "T07B 真实双击、断网、迁移及三平台待本地补证。受控输入可用，非正式签收。"
+  ],
   "downstream_tasks": [
     "T14",
     "T15",
     "T18D",
     "T18C",
     "T19"
-  ]
+  ],
+  "task_version": "T13 v1",
+  "branch": "task/T13",
+  "base_commit": "311a496a3adddaf0faad3a358987b60d9651417b",
+  "inputs": [
+    "baseline/01-需求规格书-冻结版.md",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md",
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-基线索引.md",
+    "execution/cards/T13.md",
+    "execution/excerpts/T13-01-需求依据.md",
+    "execution/excerpts/T13-03-技术依据.md",
+    "handoff/T03/T03-交接清单.json",
+    "handoff/T03/T03-交接摘要.md",
+    "runtime/assets/data/identity.js",
+    "handoff/T04/T04-交接清单.json",
+    "handoff/T04/T04-交接摘要.md",
+    "runtime/assets/data/relations.js",
+    "handoff/T07B/T07B-交接清单.json",
+    "handoff/T07B/T07B-交接摘要.md",
+    "build/README.md",
+    "build/compile.cjs",
+    "build/controlled/after.json",
+    "build/controlled/package/assets/audit/ratings.csv",
+    "build/controlled/package/assets/css/entry.css",
+    "build/controlled/package/assets/data/anchors.js",
+    "build/controlled/package/assets/data/catalog.js",
+    "build/controlled/package/assets/data/coverage.js",
+    "build/controlled/package/assets/data/detail-protocol.js",
+    "build/controlled/package/assets/data/details.js",
+    "build/controlled/package/assets/data/edges.js",
+    "build/controlled/package/assets/data/grades.js",
+    "build/controlled/package/assets/data/graphics.js",
+    "build/controlled/package/assets/data/identity.js",
+    "build/controlled/package/assets/data/inline.js",
+    "build/controlled/package/assets/data/links.js",
+    "build/controlled/package/assets/data/locations.js",
+    "build/controlled/package/assets/data/parameters.js",
+    "build/controlled/package/assets/data/ratings.js",
+    "build/controlled/package/assets/data/records.js",
+    "build/controlled/package/assets/data/relations.js",
+    "build/controlled/package/assets/data/requirements.js",
+    "build/controlled/package/assets/data/targets.js",
+    "build/controlled/package/assets/js/boot.js",
+    "build/controlled/package/assets/js/copy.js",
+    "build/controlled/package/assets/js/manifest.js",
+    "build/controlled/package/assets/points/p-d7ef9a39720870db13b85251d2f81938233b8417e9ef596c773638c5d38fd60c.js",
+    "build/controlled/package/index.html",
+    "build/graphics.py",
+    "build/verify.cjs",
+    "source/common/content.cjs",
+    "source/common/inline.js",
+    "source/common/manifest.js",
+    "source/points/README.md"
+  ],
+  "dependency_versions": {
+    "T03": {
+      "version": "T03 v1",
+      "status": "completed",
+      "merge": "59c8db0994a48428ad143252be3ca928870439b4",
+      "pr": 4,
+      "manifest": "handoff/T03/T03-交接清单.json"
+    },
+    "T04": {
+      "version": "T04 v1",
+      "status": "completed",
+      "merge": "edc28565e748de52a4d6b1202e4e0678f2fda6ae",
+      "pr": 7,
+      "manifest": "handoff/T04/T04-交接清单.json"
+    },
+    "T07B": {
+      "version": "T07B v1",
+      "status": "completed_with_open_issues",
+      "merge": "c52d68cbc91cfed38c5e9bb064b88e0e82b9f9e8",
+      "pr": 14,
+      "manifest": "handoff/T07B/T07B-交接清单.json"
+    }
+  },
+  "sha256": {
+    "handoff/T13/T13-交接摘要.md": "9272cf17ed52cab46215bc946d48e8ae066b5a5347d214d539c9bebcb795c19b",
+    "handoff/T13/T13-证据索引.md": "48952e56b169aa835bc64f68e249d7f9ef92650eaab8ba826fc5938636734133",
+    "handoff/T13/evidence/check.cjs": "45348842891254c93f3092aae473baaa26e0f62b36d4ddf528b6457dfd02befd",
+    "handoff/T13/evidence/results.txt": "3e2600440df93f9e956fa7a7ed31572d6ddf8fd92f855d3b89af78f30e334161",
+    "runtime/assets/js/graphs.js": "069f86e624f184d03f98e574521aa7480391e5188196348b00bc095076b4419c"
+  }
 }
