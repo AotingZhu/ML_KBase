@@ -1,34 +1,136 @@
 {
   "task_id": "T08",
-  "status": "not_started",
+  "status": "completed_with_open_issues",
   "task_title": "共享详情、目录与逐步阅读",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "V1.1",
+    "review": "c52d68cbc91cfed38c5e9bb064b88e0e82b9f9e8",
+    "technical": "V1.3",
+    "execution": "c52d68cbc91cfed38c5e9bb064b88e0e82b9f9e8",
+    "tests": "c52d68cbc91cfed38c5e9bb064b88e0e82b9f9e8"
   },
   "direct_dependencies": [
     "T02A",
     "T07B"
   ],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "runtime/assets/js/detail.js",
+    "runtime/assets/css/detail.css",
+    "handoff/T08/T08-交接摘要.md"
+  ],
+  "exported_files": [
+    "runtime/assets/js/detail.js",
+    "runtime/assets/css/detail.css"
+  ],
+  "changed_files": [
+    "runtime/assets/js/detail.js",
+    "runtime/assets/css/detail.css",
+    "handoff/T08/T08-交接摘要.md",
+    "handoff/T08/T08-交接清单.json",
+    "handoff/T08/T08-证据索引.md",
+    "handoff/T08/evidence/check.cjs",
+    "handoff/T08/evidence/results.txt"
+  ],
   "acceptance": {
-    "status": "not_verified",
-    "items": []
+    "status": "controlled_only",
+    "items": [
+      "REQ/AC-109",
+      "REQ/AC-110",
+      "REQ/AC-111",
+      "REQ/AC-114"
+    ],
+    "support": [
+      "REQ/AC-004",
+      "REQ/AC-009",
+      "REQ/AC-014",
+      "REQ/AC-021",
+      "REQ/AC-023",
+      "REQ/AC-112",
+      "REQ/AC-113",
+      "REQ/AC-115",
+      "REQ/AC-116",
+      "REQ/AC-121",
+      "REQ/AC-122",
+      "REQ/AC-123",
+      "REQ/AC-124",
+      "EX-003"
+    ],
+    "scenarios": [
+      "01",
+      "02",
+      "12",
+      "13",
+      "18"
+    ]
   },
   "evidence": {
     "index_file": "handoff/T08/T08-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T08/evidence/check.cjs",
+      "handoff/T08/evidence/results.txt"
+    ]
   },
-  "known_issues": [],
+  "known_issues": [
+    "正式材料、真实离线双击与三平台未核实，跨任务联验待 T19、终验待 T20"
+  ],
   "downstream_tasks": [
     "T09",
     "T11A",
     "T12A",
     "T19"
+  ],
+  "task_version": "T08 v1",
+  "input_commit": "c52d68cbc91cfed38c5e9bb064b88e0e82b9f9e8",
+  "input_files": [
+    "baseline/01-需求规格书-冻结版.md",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md",
+    "build/README.md",
+    "build/compile.cjs",
+    "build/controlled/after.json",
+    "build/controlled/package/assets/audit/ratings.csv",
+    "build/controlled/package/assets/css/entry.css",
+    "build/controlled/package/assets/data/anchors.js",
+    "build/controlled/package/assets/data/catalog.js",
+    "build/controlled/package/assets/data/coverage.js",
+    "build/controlled/package/assets/data/detail-protocol.js",
+    "build/controlled/package/assets/data/details.js",
+    "build/controlled/package/assets/data/edges.js",
+    "build/controlled/package/assets/data/grades.js",
+    "build/controlled/package/assets/data/graphics.js",
+    "build/controlled/package/assets/data/identity.js",
+    "build/controlled/package/assets/data/inline.js",
+    "build/controlled/package/assets/data/links.js",
+    "build/controlled/package/assets/data/locations.js",
+    "build/controlled/package/assets/data/parameters.js",
+    "build/controlled/package/assets/data/ratings.js",
+    "build/controlled/package/assets/data/records.js",
+    "build/controlled/package/assets/data/relations.js",
+    "build/controlled/package/assets/data/requirements.js",
+    "build/controlled/package/assets/data/targets.js",
+    "build/controlled/package/assets/js/boot.js",
+    "build/controlled/package/assets/js/copy.js",
+    "build/controlled/package/assets/js/manifest.js",
+    "build/controlled/package/assets/points/p-d7ef9a39720870db13b85251d2f81938233b8417e9ef596c773638c5d38fd60c.js",
+    "build/controlled/package/index.html",
+    "build/graphics.py",
+    "build/verify.cjs",
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-基线索引.md",
+    "execution/cards/T08.md",
+    "execution/excerpts/T08-01-需求依据.md",
+    "execution/excerpts/T08-03-技术依据.md",
+    "handoff/T02A/T02A-交接摘要.md",
+    "handoff/T02A/T02A-交接清单.json",
+    "handoff/T02A/evidence/cases.html",
+    "handoff/T02A/evidence/cases.js",
+    "handoff/T07B/T07B-交接摘要.md",
+    "handoff/T07B/T07B-交接清单.json",
+    "runtime/assets/js/copy.js",
+    "source/common/content.cjs",
+    "source/common/inline.js",
+    "source/common/manifest.js",
+    "source/points/README.md"
   ]
 }

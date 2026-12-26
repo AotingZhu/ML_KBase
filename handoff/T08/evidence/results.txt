@@ -1,0 +1,58 @@
+linux 156.0.8078.79 offline intercepted replay
+E1 {
+  pointId: 'test-a',
+  modules: [
+    'A', 'B', 'C',
+    'D', 'E', 'F',
+    'G', 'H', 'I'
+  ],
+  steps: []
+} flow=model 核心 [ 'parameters', 'dynamic' ]
+E2 independent, all, none, directory, next { pointId: 'test-a', modules: [ 'D' ], steps: [ 'step' ] }
+E3 [
+  [ '样本乙', '#detail/test-b', 'test-b' ],
+  [ '公式', '#detail/test-b/C//body-C', 'test-b' ],
+  [ '定理', '#detail/test-b/B', 'test-b' ]
+] 2 SVG
+E4 复制代码 {"expected":"\t// 样本乙\n\nthrow Error(\"教学代码不执行\");\n","actual":"\t// 样本乙\n\nthrow Error(\"教学代码不执行\");\n"}
+E4 复制 LaTeX {"expected":"\\sqrt{x+1}\n","actual":"\\sqrt{x+1}\n"}
+E5 { count: 32, omitted: 3 }
+E6 {
+  first: { pointId: 'test-a', modules: [], steps: [ 'step' ] },
+  second: {
+    pointId: 'test-a',
+    modules: [
+      'A', 'B', 'C',
+      'D', 'E', 'F',
+      'G', 'H', 'I'
+    ],
+    steps: [ 'step', 's2' ]
+  },
+  saved: { pointId: 'test-a', modules: [], steps: [ 'step' ] },
+  after: { pointId: 'test-a', modules: [ 'D' ], steps: [ 'step', 's2' ] },
+  before: { pointId: 'test-b', modules: [ 'A', 'B', 'C' ], steps: [] },
+  other: { pointId: 'test-b', modules: [ 'A', 'B', 'C' ], steps: [] },
+  exception: '样本乙\n' +
+    '\n' +
+    '受控详情乙\n' +
+    '\n' +
+    '最终等级 · 一般\n' +
+    '\n' +
+    '受控模块A\n' +
+    '受控模块B\n' +
+    '受控模块C\n' +
+    '全部展开全部折叠\n' +
+    '受控模块A\n' +
+    '\n' +
+    '受控正文乙A\n' +
+    '\n' +
+    '受控模块B\n' +
+    '\n' +
+    '受控正文乙B\n' +
+    '\n' +
+    '受控模块C\n' +
+    '\n' +
+    '不适用：受控样本无数学表达式',
+  target: '第二依据',
+  visible: 1
+}
