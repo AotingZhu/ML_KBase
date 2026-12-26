@@ -1,25 +1,264 @@
 {
   "task_id": "T03",
-  "status": "not_started",
+  "status": "completed",
   "task_title": "知识点身份、位置与双路径索引",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "01 V1.1 @ 6221650588a6d8e8f711c320f8bd6960cd339136",
+    "review": "02 @ 6221650588a6d8e8f711c320f8bd6960cd339136",
+    "technical": "03 V1.3 @ 6221650588a6d8e8f711c320f8bd6960cd339136",
+    "execution": "04 @ 6221650588a6d8e8f711c320f8bd6960cd339136",
+    "tests": "05 测试用例及审核报告 @ 6221650588a6d8e8f711c320f8bd6960cd339136"
   },
   "direct_dependencies": [],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "handoff/T03/T03-交接摘要.md",
+    "runtime/assets/data/identity.js"
+  ],
+  "exported_files": [
+    "runtime/assets/data/identity.js",
+    "handoff/T03/T03-交接摘要.md",
+    "handoff/T03/T03-交接清单.json",
+    "handoff/T03/T03-证据索引.md",
+    "handoff/T03/evidence/check.cjs",
+    "handoff/T03/evidence/results.txt"
+  ],
+  "changed_files": [
+    "runtime/assets/data/identity.js",
+    "handoff/T03/T03-交接摘要.md",
+    "handoff/T03/T03-交接清单.json",
+    "handoff/T03/T03-证据索引.md",
+    "handoff/T03/evidence/check.cjs",
+    "handoff/T03/evidence/results.txt"
+  ],
   "acceptance": {
-    "status": "not_verified",
-    "items": []
+    "status": "passed",
+    "scope": "T03 数据层受控验证及范围核对",
+    "items": [
+      {
+        "scene": "01",
+        "req": "REQ-006",
+        "ac": "AC-006",
+        "role": "support",
+        "evidence": [
+          "E-002",
+          "E-003",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "01",
+        "req": "REQ-007",
+        "ac": "AC-007",
+        "role": "primary",
+        "evidence": [
+          "E-002",
+          "E-003",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "01",
+        "req": "REQ-008",
+        "ac": "AC-008",
+        "role": "primary",
+        "evidence": [
+          "E-002",
+          "E-003",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "01",
+        "req": "REQ-009",
+        "ac": "AC-009",
+        "role": "primary",
+        "evidence": [
+          "E-002",
+          "E-003",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "07",
+        "req": "REQ-067",
+        "ac": "AC-067",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-002",
+          "E-003",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "07",
+        "req": "REQ-067-01",
+        "ac": "AC-067-01",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-002",
+          "E-003",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "07",
+        "req": "REQ-067-02",
+        "ac": "AC-067-02",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-002",
+          "E-003",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "07",
+        "req": "REQ-068",
+        "ac": "AC-068",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-002",
+          "E-003",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "07",
+        "req": "REQ-069",
+        "ac": "AC-069",
+        "role": "primary",
+        "evidence": [
+          "E-001",
+          "E-002",
+          "E-003",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "07",
+        "req": "REQ-070",
+        "ac": "AC-070",
+        "role": "support",
+        "evidence": [
+          "E-001",
+          "E-002",
+          "E-003",
+          "E-004"
+        ]
+      },
+      {
+        "scene": "08",
+        "req": "REQ-071",
+        "ac": "AC-071",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "08",
+        "req": "REQ-072",
+        "ac": "AC-072",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "09",
+        "req": "REQ-090",
+        "ac": "AC-090",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "10",
+        "req": "REQ-097",
+        "ac": "AC-097",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "15",
+        "req": "REQ-141",
+        "ac": "AC-141",
+        "role": "support",
+        "evidence": [
+          "E-003"
+        ]
+      },
+      {
+        "scene": "16",
+        "req": "REQ-152",
+        "ac": "AC-152",
+        "role": "support",
+        "evidence": [
+          "E-001",
+          "E-002"
+        ]
+      },
+      {
+        "scene": "17",
+        "req": "REQ-154",
+        "ac": "AC-154",
+        "role": "support",
+        "evidence": [
+          "E-003",
+          "E-005"
+        ]
+      },
+      {
+        "scene": "17",
+        "req": "REQ-155",
+        "ac": "AC-155",
+        "role": "support",
+        "evidence": [
+          "E-003",
+          "E-005"
+        ]
+      },
+      {
+        "scene": "17",
+        "req": "REQ-162",
+        "ac": "AC-162",
+        "role": "scope",
+        "evidence": [
+          "E-003",
+          "E-005"
+        ]
+      }
+    ],
+    "exclusions": [
+      "EX-001",
+      "EX-002",
+      "EX-003",
+      "EX-004",
+      "EX-005",
+      "EX-006",
+      "EX-007",
+      "EX-008"
+    ],
+    "exclusion_evidence": "E-005",
+    "not_verified": [
+      "正式数据与界面",
+      "跨任务联验 T19",
+      "三平台终验 T20"
+    ]
   },
   "evidence": {
     "index_file": "handoff/T03/T03-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T03/evidence/check.cjs",
+      "handoff/T03/evidence/results.txt"
+    ]
   },
   "known_issues": [],
   "downstream_tasks": [
@@ -30,5 +269,29 @@
     "T07B",
     "T13",
     "T09"
-  ]
+  ],
+  "task_version": "T03 v1",
+  "branch": "task/T03",
+  "input_commit": "6221650588a6d8e8f711c320f8bd6960cd339136",
+  "input_files": [
+    "execution/00-基线索引.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/cards/T03.md",
+    "execution/excerpts/T03-01-需求依据.md",
+    "execution/excerpts/T03-03-技术依据.md",
+    "baseline/01-需求规格书-冻结版.md",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md",
+    "runtime/assets/js/boot.js",
+    "runtime/assets/js/manifest.js",
+    "handoff/T03/T03-交接摘要.md",
+    "handoff/T03/T03-交接清单.json",
+    "handoff/T03/T03-证据索引.md"
+  ],
+  "sha256": {
+    "runtime/assets/data/identity.js": "713765c3e7b65fe5217cc68e5bb24d76618d7c51fe0c5330414ed5429b216991",
+    "handoff/T03/evidence/check.cjs": "f7629a0cb5aa80787f8e83dc28b89fb044e1f86f92bde1dc5f35207f3c4f301f",
+    "handoff/T03/evidence/results.txt": "48b855361655e0f1f61892af9525d885ba9c43e4603d97df1a55b8554a1de4b6"
+  }
 }

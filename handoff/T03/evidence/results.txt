@@ -1,0 +1,46 @@
+受控验证 v24.22.3 MLKB.data / identity
+E-001 流程 / 模型
+primary / primary 允许 2 个位置
+primary / primary 允许 2 个位置
+primary / reference 允许 2 个位置
+reference / primary 允许 2 个位置
+primary / 无 允许 1 个位置
+无 / primary 允许 1 个位置
+reference / reference 拒收 points[0] K 无主要归属
+reference / reference 拒收 points[0] K 无主要归属
+reference / 无 拒收 points[0] K 无主要归属
+无 / reference 拒收 points[0] K 无主要归属
+无 / 无 拒收 points[0] K 无主要归属
+无 / 无 拒收 points[0] K 无主要归属
+E-002 非法输入及定位
+flow 拒收 positions[1] flow/B → K 同维多主，首次位于 positions[0] flow/A → K
+model 拒收 positions[1] model/B → K 同维多主，首次位于 positions[0] model/A → K
+悬空引用 拒收 positions[1] model/M → X 目标不存在
+无效标识编码 拒收 points[0].id 无法编码
+重复身份 拒收 points[1] 重复 ID K，首次位于 points[0]
+同点两详情 拒收 points[1] 重复 ID K，首次位于 points[0]
+多值详情 拒收 points[0].detailId 缺失或无效
+详情被复用 拒收 points[1] 重复详情 D-K，首次位于 points[0]
+位置覆盖详情 拒收 positions[1].detailId 非法字段
+位置覆盖等级 拒收 positions[0].level 非法字段
+独立无主 拒收 points[1] B 无主要归属
+错误维度 拒收 positions[0] other/F → K 维度无效
+错误归属 拒收 positions[0] flow/F → K 归属类型无效
+无效次序 拒收 positions[0].order 缺失或无效
+空分支 拒收 positions[0].branch 缺失或无效
+缺少 id 拒收 points[0].id 缺失或无效
+缺少 name 拒收 points[0].name 缺失或无效
+缺少 detailTitle 拒收 points[0].detailTitle 缺失或无效
+缺少 summary 拒收 points[0].summary 缺失或无效
+缺少 detailId 拒收 points[0].detailId 缺失或无效
+E-003 双路径、实际来源、共享目标
+flow [{"dimension":"flow","branch":"F1","order":1,"role":"primary","targetId":"C"},{"dimension":"flow","branch":"F2","order":2,"role":"primary","targetId":"K"},{"dimension":"flow","branch":"F2","order":3,"role":"reference","targetId":"K"},{"dimension":"flow","branch":"F3","order":10,"role":"reference","targetId":"K"}]
+M1 [{"dimension":"model","branch":"M1","order":2,"role":"reference","targetId":"K"}]
+M2 [{"dimension":"model","branch":"M2","order":1,"role":"primary","targetId":"B"},{"dimension":"model","branch":"M2","order":3,"role":"reference","targetId":"K"},{"dimension":"model","branch":"M2","order":10,"role":"reference","targetId":"K"}]
+K 反查 [{"dimension":"model","branch":"M2","order":10,"role":"reference","targetId":"K"},{"dimension":"flow","branch":"F3","order":10,"role":"reference","targetId":"K"},{"dimension":"model","branch":"M1","order":2,"role":"reference","targetId":"K"},{"dimension":"flow","branch":"F2","order":2,"role":"primary","targetId":"K"},{"dimension":"model","branch":"M2","order":3,"role":"reference","targetId":"K"},{"dimension":"flow","branch":"F2","order":3,"role":"reference","targetId":"K"}]
+B 反查 [{"dimension":"model","branch":"M2","order":1,"role":"primary","targetId":"B"}]
+C 反查 [{"dimension":"flow","branch":"F1","order":1,"role":"primary","targetId":"C"}]
+K 6 处共用 D-K {"score":"S","finalLevel":"L","coverage":"C"}
+E-004 稳定性与隔离
+未知目标无回落，输入修改不影响索引，特殊标识原样解析
+PASS
