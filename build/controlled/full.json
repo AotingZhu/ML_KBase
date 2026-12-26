@@ -1,0 +1,211 @@
+{
+  "scope": "T07B 构建校验，未经整包签收",
+  "replaced": null,
+  "affected": [
+    "test-a",
+    "test-b"
+  ],
+  "inputs": {
+    "build/compile.cjs": "fabf79e282e79096d3a2d2655022fd51c7d9154b103cdf3b1040d1c7957ab74a",
+    "build/graphics.py": "7286e05710644beade495c6d2430606b905fee0571fcaca8d8f65b515896ea08",
+    "build/verify.cjs": "d81e3fabd8fdc8525741f83bc7a7f290783299278faf026b8d5adba4ab8400f1",
+    "source/common/content.cjs": "1dce6169275da72e094804f9dff5c51b1b3cb47abc7445142471a56b7f7852bd",
+    "source/catalog.json": "88d67e9ed5697903ace341999af7acdfae264545eac3d2717692b7a393106c39",
+    "runtime/assets/data/identity.js": "713765c3e7b65fe5217cc68e5bb24d76618d7c51fe0c5330414ed5429b216991",
+    "runtime/assets/data/relations.js": "757f19e361c4dec6c100ec1b9b9d06aa4f523e4a72c69ce61a5443709d56b819",
+    "runtime/assets/data/ratings.js": "7d2e008afecc2a0fd15b23282556e4c859f1df9d8ca5975452b27fa2b5bab38d",
+    "runtime/assets/data/coverage.js": "75d4f6ce7ce11bd7f7b4fe6e4f3af51f79dedc4e862abe0437122539bd149ca5",
+    "runtime/assets/data/detail-protocol.js": "c8a913a2431acb02f2d3df01b4bb5faa9a82434cae5499870d5731bfd61ab874",
+    "source/points/test-a/coverage.json": "59934533633e9df1a17a2e49396dc9df63d90a5127013ca21787a3f056af8043",
+    "source/points/test-b/coverage.json": "ba53f4a69c23a3ec5b12b459014e4de6b854003c76f493451557cbc3c1d98de4",
+    "source/points/test-a/modules/A.json": "dd6aa81769797ff030a960064808c69f2d2d382965d4162cbe959aa718cf9d25",
+    "source/points/test-a/code/example.txt": "ccdc0d354f8752234faffe7d73f25e0f34012ee346a62d410639dd1a609e8b6a",
+    "source/points/test-a/modules/B.json": "11c27562bab57d19ec3f735565791c8cea9690dcef0f6ca95fe383c521ebb158",
+    "source/points/test-a/modules/C.json": "b4e1867d06738a908fbca5b4448ecb9f06a84bb6296dd36cd11808e839e5cadc",
+    "source/points/test-a/latex/math.tex": "35e766be6f3950ef05cce7206b0e0147c5147295f513c56e31791c8bd0280b3b",
+    "source/points/test-a/modules/D.json": "5222741f3219749decfa8ddf39d8921556c765acc5fa22456536fe7f81d4c845",
+    "source/points/test-a/modules/E.json": "1ea34a13281333eaa07de451eb26f12892a2ec040dd7e370bb8f76f7eb4faab5",
+    "source/points/test-a/resources/chart.svg": "ff629aea16fc8a45013c1df3b0504f2ddcc43529130ad71c7be38d186d58afec",
+    "source/points/test-a/modules/F.json": "ceab5b242fc25ee2852c1b42e916fe7a8c714df33c5b8e66e14345f51ba3aa05",
+    "source/points/test-a/modules/G.json": "e7575f675030626736d12db8ca4bf9d2e6f1431de6a2b18480ac428673dd0f38",
+    "source/points/test-a/modules/H.json": "1b2fa7b8c15e3faeb65f279234f715d6b0f4b0ee00b3ac8433a5d036277231d3",
+    "source/points/test-a/modules/I.json": "d20f69fe9f7c7fcf3e4b6a580044cbe3f98f257e4237ecdfc07dff54382cecf1",
+    "source/points/test-a/registration.json": "41e189d7907a926bc9db0eccb15497c611638963e94b847daf42ad915bc3114c",
+    "source/points/test-a/parameters.json": "02740ca170cee76bad845c67ae8685d12bb6c29330d99bb2bb8305fad57622bf",
+    "source/points/test-a/compute.js": "f3eb5137897e7f5c1c13ba2328eb05f44abc9020c4dfe685609cf1e53b9b0cb1",
+    "source/points/test-a/demo.js": "4cca57723b9428c2f77ecdf845aee2ec22fc83ff5a755ae6ba94c4ddf2d99ba3",
+    "source/points/test-b/modules/A.json": "b0d6e47a55c954b8d08db130249ef5b7e2b3b33c671c8b0cd70030d8e8d3c629",
+    "source/points/test-b/modules/B.json": "f417cedadacf73026aaf7076d656e4dac6eb2302366d8bc3a50b6b4dcc317da5",
+    "source/points/test-b/modules/C.json": "77e6bca603a2866347c62e16e8523cb94b8f86c04d47ef638b106670b9c5498b",
+    "source/points/test-b/registration.json": "28c9651f3cd5d536188c2a78746fb0776ffbede462db48a2cdb9166e390d0698",
+    "source/common/inline.js": "e14a09652da927a11f6de306eab625918e6cad4d1df64b8acb2f8cd63d8fc881",
+    "runtime/assets/js/copy.js": "eb7b8877c55bad87474414890daa1f88979ad618af2c9a9e241010440596fd31",
+    "runtime/index.html": "44dadbd1db286db6274a3b13b1c9e4e2b30c8d7db3888c248a9a94f793a3e23f",
+    "runtime/assets/js/boot.js": "11f369bbd054d68cb1a900f19903c72cd373493d2226fae800eb7eb3527fe584",
+    "runtime/assets/css/entry.css": "1d36a5fcd00e1dbf36f62db9081f2de7ee47d78aba1fbb19c5413a60a0a581ea",
+    "source/common/manifest.js": "474ed831765a2cc03b58326f9ba1e86a83dd5ceade246a579aa9c3a98240aa3b"
+  },
+  "resources": {
+    "assets/data/identity.js": "713765c3e7b65fe5217cc68e5bb24d76618d7c51fe0c5330414ed5429b216991",
+    "assets/data/relations.js": "757f19e361c4dec6c100ec1b9b9d06aa4f523e4a72c69ce61a5443709d56b819",
+    "assets/data/ratings.js": "7d2e008afecc2a0fd15b23282556e4c859f1df9d8ca5975452b27fa2b5bab38d",
+    "assets/data/coverage.js": "75d4f6ce7ce11bd7f7b4fe6e4f3af51f79dedc4e862abe0437122539bd149ca5",
+    "assets/data/detail-protocol.js": "c8a913a2431acb02f2d3df01b4bb5faa9a82434cae5499870d5731bfd61ab874",
+    "assets/data/catalog.js": "3e618f752fb945aee05d1dee8fce8cb68436ce53b254ab05ebe22d1194bc50d0",
+    "assets/data/locations.js": "09e5cb2a706673b894b46a29ff9a7f789fbfd14561e84a51e445166343d68591",
+    "assets/data/edges.js": "36955d24c231b2d6d8b273f557fa7fa9eddd21c46db9159a08d896200094cc91",
+    "assets/data/grades.js": "a228bc763d4616a35bb3eab9fb3fda1978111138842f4248f79dc647d95bb724",
+    "assets/audit/ratings.csv": "9570bcac864f28efb30c1243c03446abd678a61e6e62245cce86d677b62b09c4",
+    "assets/data/requirements.js": "d23e11d123b3783992e24df0ec772f854722b86a6942494eebcf9e41240ead87",
+    "assets/points/p-d7ef9a39720870db13b85251d2f81938233b8417e9ef596c773638c5d38fd60c.js": "6b0af81691eaa2a8104ca3d2792add6fa3c1e97a4958d03ebce1a78e30fa3f45",
+    "assets/data/inline.js": "e14a09652da927a11f6de306eab625918e6cad4d1df64b8acb2f8cd63d8fc881",
+    "assets/data/details.js": "19b0fc22ad0f90592cff8d5420b9db2488b0f88e079aba732c9a5747ace4faed",
+    "assets/data/parameters.js": "fa3dcf5bcb46f48781d1ea73bffe82292d472d10e13b848a44617b80c8f3cce8",
+    "assets/data/graphics.js": "8d0482051dc01e10ac470086f499b16ebf89d949a75bb68c2e8ad2e1ecc52a2b",
+    "assets/data/targets.js": "09ba3f4d2f0da4c74f69e64137cc9edd1bc5459e6ede18cda56b53486795f025",
+    "assets/data/records.js": "af849898e93933e1975d68dc29cc27c1b4e5acb38405cc502d2d6bdb5334ee1a",
+    "assets/data/anchors.js": "1969acf977a0b68216143ed0a0792cfb2a683bf584883d34a83fd693ebdc9b73",
+    "assets/data/links.js": "a9f1c6a53a1e59051a9f955e2e5268b34805687dfe177cf617e11bc180773b76",
+    "assets/js/copy.js": "eb7b8877c55bad87474414890daa1f88979ad618af2c9a9e241010440596fd31",
+    "index.html": "44dadbd1db286db6274a3b13b1c9e4e2b30c8d7db3888c248a9a94f793a3e23f",
+    "assets/js/boot.js": "11f369bbd054d68cb1a900f19903c72cd373493d2226fae800eb7eb3527fe584",
+    "assets/css/entry.css": "1d36a5fcd00e1dbf36f62db9081f2de7ee47d78aba1fbb19c5413a60a0a581ea",
+    "assets/js/manifest.js": "d1e38dc5e9773fc179adedb0ce1cf6bdf28cc5cfd5ec6ef835b4748d30e8935c"
+  },
+  "stages": [
+    [
+      "identity",
+      [
+        {
+          "id": "identity",
+          "src": "assets/data/identity.js"
+        },
+        {
+          "id": "catalog",
+          "src": "assets/data/catalog.js"
+        },
+        {
+          "id": "locations",
+          "src": "assets/data/locations.js"
+        }
+      ]
+    ],
+    [
+      "relations",
+      [
+        {
+          "id": "relations",
+          "src": "assets/data/relations.js"
+        },
+        {
+          "id": "ratings",
+          "src": "assets/data/ratings.js"
+        },
+        {
+          "id": "coverage",
+          "src": "assets/data/coverage.js"
+        },
+        {
+          "id": "edges",
+          "src": "assets/data/edges.js"
+        },
+        {
+          "id": "grades",
+          "src": "assets/data/grades.js"
+        },
+        {
+          "id": "requirements",
+          "src": "assets/data/requirements.js"
+        }
+      ]
+    ],
+    [
+      "details",
+      [
+        {
+          "id": "detail-protocol",
+          "src": "assets/data/detail-protocol.js"
+        },
+        {
+          "id": "inline",
+          "src": "assets/data/inline.js"
+        },
+        {
+          "id": "details",
+          "src": "assets/data/details.js"
+        },
+        {
+          "id": "parameters",
+          "src": "assets/data/parameters.js"
+        },
+        {
+          "id": "graphics",
+          "src": "assets/data/graphics.js"
+        },
+        {
+          "id": "targets",
+          "src": "assets/data/targets.js"
+        }
+      ]
+    ],
+    [
+      "text",
+      [
+        {
+          "id": "records",
+          "src": "assets/data/records.js"
+        },
+        {
+          "id": "anchors",
+          "src": "assets/data/anchors.js"
+        },
+        {
+          "id": "links",
+          "src": "assets/data/links.js"
+        }
+      ]
+    ],
+    [
+      "features",
+      [
+        {
+          "id": "copy",
+          "src": "assets/js/copy.js"
+        }
+      ]
+    ],
+    [
+      "points",
+      [
+        {
+          "id": "test-a",
+          "src": "assets/points/p-d7ef9a39720870db13b85251d2f81938233b8417e9ef596c773638c5d38fd60c.js"
+        }
+      ]
+    ]
+  ],
+  "checks": {
+    "edges": 9,
+    "levels": 2,
+    "coverage": true,
+    "records": 32,
+    "anchors": 32,
+    "links": 3,
+    "graphics": 2,
+    "embeddedIds": 12,
+    "registrations": [
+      {
+        "id": "test-a",
+        "capabilities": [
+          "compute",
+          "demo"
+        ]
+      }
+    ],
+    "browser": "156.0.8078.79",
+    "offline": true,
+    "fileError": "ERR_BLOCKED_BY_ADMINISTRATOR",
+    "transport": "offline-replay",
+    "requests": 24
+  }
+}

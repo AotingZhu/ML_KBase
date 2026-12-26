@@ -1,0 +1,14 @@
+{
+  "id": "E",
+  "title": "受控模块E",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "visual",
+      "source": "受控图形",
+      "marks": []
+    }
+  ],
+  "derivation": [],
+  "graphic": "chart.svg"
+}

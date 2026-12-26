@@ -1,0 +1,28 @@
+{
+  "id": "B",
+  "title": "受控模块B",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "second",
+      "source": "新值样本乙",
+      "marks": [
+        {
+          "start": 0,
+          "end": 3,
+          "type": "style"
+        },
+        {
+          "start": 2,
+          "end": 5,
+          "type": "mention",
+          "target": [
+            "detail",
+            "test-b"
+          ]
+        }
+      ]
+    }
+  ],
+  "derivation": []
+}

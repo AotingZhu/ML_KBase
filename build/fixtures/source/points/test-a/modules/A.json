@@ -1,0 +1,28 @@
+{
+  "id": "A",
+  "title": "受控模块A",
+  "blocks": [
+    {
+      "kind": "code",
+      "anchor": "raw",
+      "file": "example.txt"
+    },
+    {
+      "kind": "text",
+      "anchor": "first",
+      "source": "旧值样本乙",
+      "marks": [
+        {
+          "start": 2,
+          "end": 5,
+          "type": "mention",
+          "target": [
+            "detail",
+            "test-b"
+          ]
+        }
+      ]
+    }
+  ],
+  "derivation": []
+}

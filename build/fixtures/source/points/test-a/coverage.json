@@ -1,0 +1,82 @@
+{
+  "id": "test-a",
+  "items": {
+    "A": {
+      "applicable": true,
+      "basis": "受控核验A"
+    },
+    "B": {
+      "applicable": true,
+      "basis": "受控核验B"
+    },
+    "C": {
+      "applicable": true,
+      "basis": "受控核验C"
+    },
+    "D": {
+      "applicable": true,
+      "basis": "受控核验D"
+    },
+    "E": {
+      "applicable": true,
+      "basis": "受控核验E"
+    },
+    "F": {
+      "applicable": true,
+      "basis": "受控核验F"
+    },
+    "G": {
+      "applicable": true,
+      "basis": "受控核验G"
+    },
+    "H": {
+      "applicable": true,
+      "basis": "受控核验H"
+    },
+    "I": {
+      "applicable": true,
+      "basis": "受控核验I"
+    }
+  },
+  "materials": {
+    "A": "modules/A.json",
+    "B": "modules/B.json",
+    "C": "modules/C.json",
+    "D": "modules/D.json",
+    "E": "modules/E.json",
+    "F": "modules/F.json",
+    "G": "modules/G.json",
+    "H": "modules/H.json",
+    "I": "modules/I.json"
+  },
+  "facts": {
+    "adjustable": {
+      "value": true,
+      "basis": "受控条件adjustable"
+    },
+    "observable": {
+      "value": true,
+      "basis": "受控条件observable"
+    },
+    "staticInsufficient": {
+      "value": true,
+      "basis": "受控条件staticInsufficient"
+    },
+    "joint": {
+      "value": false,
+      "basis": "受控条件joint"
+    },
+    "numeric": {
+      "value": true,
+      "basis": "受控条件numeric"
+    },
+    "representative": {
+      "value": false,
+      "basis": "受控条件representative"
+    }
+  },
+  "demo": {
+    "type": "manual",
+    "basis": "受控参数驱动"
+  }
+}

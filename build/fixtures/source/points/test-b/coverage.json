@@ -1,0 +1,63 @@
+{
+  "id": "test-b",
+  "items": {
+    "A": {
+      "applicable": true,
+      "basis": "受控核验A"
+    },
+    "B": {
+      "applicable": true,
+      "basis": "受控核验B"
+    },
+    "C": {
+      "applicable": true,
+      "basis": "受控核验C"
+    },
+    "D": {
+      "basis": "受控未触发D",
+      "sourceUnclear": false
+    },
+    "E": {
+      "basis": "受控未触发E",
+      "visualRelation": false
+    },
+    "F": {
+      "basis": "受控未触发F",
+      "reproducible": false,
+      "codeHelps": false
+    },
+    "G": {
+      "basis": "受控未触发G",
+      "clearScenario": false,
+      "independentValue": false
+    },
+    "H": {
+      "basis": "受控未触发H",
+      "confusable": false,
+      "similar": false,
+      "alternative": false
+    },
+    "I": {
+      "basis": "受控未触发I",
+      "motivation": false,
+      "limits": false,
+      "improvement": false
+    }
+  },
+  "materials": {
+    "A": "modules/A.json",
+    "B": "modules/B.json",
+    "C": "modules/C.json"
+  },
+  "facts": {
+    "adjustable": {
+      "value": false,
+      "basis": "受控条件adjustable"
+    },
+    "observable": {
+      "value": false,
+      "basis": "受控条件observable"
+    }
+  },
+  "demo": null
+}

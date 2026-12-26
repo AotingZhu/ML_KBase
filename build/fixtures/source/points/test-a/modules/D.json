@@ -1,0 +1,59 @@
+{
+  "id": "D",
+  "title": "受控模块D",
+  "blocks": [],
+  "derivation": [
+    {
+      "id": "step",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "body",
+          "source": "推导样本乙",
+          "marks": [
+            {
+              "start": 2,
+              "end": 5,
+              "type": "mention",
+              "target": [
+                "detail",
+                "test-b"
+              ]
+            }
+          ]
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "why",
+          "source": "公式、定理",
+          "marks": [
+            {
+              "start": 0,
+              "end": 2,
+              "type": "formula",
+              "target": [
+                "detail",
+                "test-b",
+                "C",
+                "",
+                "body-C"
+              ]
+            },
+            {
+              "start": 3,
+              "end": 5,
+              "type": "theorem",
+              "target": [
+                "detail",
+                "test-b",
+                "B"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

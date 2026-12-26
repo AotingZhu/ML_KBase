@@ -1,0 +1,19 @@
+{
+  "id": "C",
+  "title": "受控模块C",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "math",
+      "file": "math.tex",
+      "display": "formula"
+    },
+    {
+      "kind": "text",
+      "anchor": "note",
+      "source": "公式说明",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

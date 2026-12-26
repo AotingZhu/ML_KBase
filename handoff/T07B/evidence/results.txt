@@ -1,0 +1,25 @@
+before PASS {"edges":9,"levels":2,"coverage":true,"records":32,"anchors":32,"links":3,"graphics":2,"embeddedIds":10,"registrations":[{"id":"test-a","capabilities":["compute","demo"]}],"browser":"156.0.8078.79","offline":true,"fileError":"ERR_BLOCKED_BY_ADMINISTRATOR","transport":"offline-replay","requests":24}
+replace PASS {"edges":9,"levels":2,"coverage":true,"records":32,"anchors":32,"links":3,"graphics":2,"embeddedIds":12,"registrations":[{"id":"test-a","capabilities":["compute","demo"]}],"browser":"156.0.8078.79","offline":true,"fileError":"ERR_BLOCKED_BY_ADMINISTRATOR","transport":"offline-replay","requests":24}
+full PASS {"edges":9,"levels":2,"coverage":true,"records":32,"anchors":32,"links":3,"graphics":2,"embeddedIds":12,"registrations":[{"id":"test-a","capabilities":["compute","demo"]}],"browser":"156.0.8078.79","offline":true,"fileError":"ERR_BLOCKED_BY_ADMINISTRATOR","transport":"offline-replay","requests":24}
+PASS 全量与替换逐文件相同，前后变化 assets/data/anchors.js, assets/data/details.js, assets/data/graphics.js, assets/data/links.js, assets/data/records.js
+PASS 九类关系、双来源进阶、六种全文字段回查、原文保真、首链 A→B、两条推导引用
+迁移 PASS {"graphics":2,"embeddedIds":12,"registrations":[{"id":"test-a","capabilities":["compute","demo"]}],"browser":"156.0.8078.79","offline":true,"fileError":"ERR_BLOCKED_BY_ADMINISTRATOR","transport":"offline-replay","requests":24}
+缺依赖 PASS 无输出 拒收 [公共资源] ENOENT: no such file or directory, lstat '/workspace/ML_KBase/runtime/assets/js/missing.js'
+归属 PASS 无输出 拒收 [归属 catalog.json] points[0] test-a 无主要归属
+关系 PASS 无输出 拒收 [关系与无环 catalog.json] relations[0] 无效类型 REQ-067
+前置环 PASS 无输出 拒收 [关系与无环 catalog.json] 必要前置成环：test-a → test-b (REQ-058 显式relations[0])，test-b → test-a (REQ-058 显式relations[1])
+进阶环 PASS 无输出 拒收 [关系与无环 catalog.json] 后续进阶成环：test-a → test-b (REQ-059 显式relations[8])，test-b → test-a (REQ-059 推导自relations[0])
+覆盖 PASS 无输出 拒收 [覆盖与原文 test-a] test-a 覆盖缺口 F
+锚点 PASS 无输出 拒收 [锚点与首链 detail-protocol.js] test-a 标识无效或重复 raw
+引用 PASS 无输出 拒收 [锚点与首链 detail-protocol.js] test-a 未知或错属目标 ["detail","test-b","C","","bad"]
+标注 PASS 无输出 拒收 [锚点与首链 detail-protocol.js] test-a/second 标注区间错误
+注册 PASS 无输出 拒收 [能力注册 test-a] 能力缺失、重复或错属 {"id":"test-a","capabilities":["compute","demo","demo"]}
+伪实现 PASS 无输出 拒收 [离线加载、注册及嵌套资源] page.evaluate: Error: test-a 注册错误 demo
+禁用接口 PASS 无输出 拒收 [能力注册 test-a] test-a/compute 禁用的脚本依赖或资源
+越界 PASS 无输出 拒收 [覆盖与原文 test-a] test-a 非本点文件或缺依赖 code/../../test-b/example.txt
+公式 PASS 无输出 拒收 [图形与公式 graphics.py] graphics.py test-a/formula: 非法数学片段或不支持的命令 ['input']
+路径 PASS 无输出 拒收 [覆盖与原文 test-a] test-a 局部图形路径错误 Chart.svg
+嵌套外链 PASS 无输出 拒收 [离线加载、注册及嵌套资源] page.evaluate: Error: test-a/chart.svg 禁止嵌套资源 url(https://example.invalid/a)
+跨文件 PASS 无输出 拒收 [离线加载、注册及嵌套资源] page.evaluate: Error: test-a/chart.svg 禁止跨文件图元 other.svg#dot
+缺图元 PASS 无输出 拒收 [离线加载、注册及嵌套资源] page.evaluate: Error: test-a/chart.svg 图元不存在 none
+外部对象 PASS 无输出 拒收 [离线加载、注册及嵌套资源] page.evaluate: Error: test-a/chart.svg 禁止图元 foreignObject
