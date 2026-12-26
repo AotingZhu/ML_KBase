@@ -249,7 +249,7 @@
       },
       {
         "evidence": "E-004",
-        "result": "迁移离线回放通过，file 未核实"
+        "result": "Cloud 受控迁移与模拟离线回放通过。真实 file:// 双击、断网、迁移及三平台验收待本地补证。"
       },
       {
         "evidence": "E-005",
@@ -259,7 +259,13 @@
         "evidence": "E-006",
         "result": "排除项与范围已核"
       }
-    ]
+    ],
+    "local_evidence": {
+      "真实 file:// 双击": "待本地补证",
+      "真实断网": "待本地补证",
+      "整包迁移": "待本地补证",
+      "Windows、macOS、Linux 三平台 Chrome 验收": "待本地补证"
+    }
   },
   "evidence": {
     "index_file": "handoff/T07B/T07B-证据索引.md",
@@ -273,7 +279,7 @@
   },
   "known_issues": [
     "受管 Chromium 拒绝 file://，ERR_BLOCKED_BY_ADMINISTRATOR。仅核实离线回放。T07B 待在允许本地双击的环境复测，T19 联验、T20 终验。",
-    "正式材料、交互语义与三平台未核实。"
+    "正式材料与交互语义未核实。真实 file:// 双击、断网、迁移及三平台验收均待本地补证。"
   ],
   "downstream_tasks": [
     "T08",
@@ -404,8 +410,8 @@
     "build/fixtures/source/points/test-b/registration.json": "28c9651f3cd5d536188c2a78746fb0776ffbede462db48a2cdb9166e390d0698",
     "build/graphics.py": "7286e05710644beade495c6d2430606b905fee0571fcaca8d8f65b515896ea08",
     "build/verify.cjs": "d81e3fabd8fdc8525741f83bc7a7f290783299278faf026b8d5adba4ab8400f1",
-    "handoff/T07B/T07B-交接摘要.md": "c6cc703f2a6076e1d12d59760f67c527e093ddfb0e26abd2216cea94813155e9",
-    "handoff/T07B/T07B-证据索引.md": "db554ca5daf804a4e3dfa90525e5baadbc039389b3c9a9bc9ea6bc8d5310f1bb",
+    "handoff/T07B/T07B-交接摘要.md": "b5f011c4542e5d85c8928f1d6d24e29fe24ab4da0ecdc8aaac0125a1b44d6d52",
+    "handoff/T07B/T07B-证据索引.md": "feaa93f1dd941377a7e59715594417bf8194aaa7cc63da808fa433d5c207aba2",
     "handoff/T07B/evidence/results.txt": "33306a12d29fa0a16a8b91169f8c73ee8171fe7f73f15876345cac1a0940b932",
     "source/common/content.cjs": "1dce6169275da72e094804f9dff5c51b1b3cb47abc7445142471a56b7f7852bd",
     "source/common/inline.js": "e14a09652da927a11f6de306eab625918e6cad4d1df64b8acb2f8cd63d8fc881",
