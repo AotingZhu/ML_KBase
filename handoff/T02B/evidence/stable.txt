@@ -1,0 +1,128 @@
+Sat Dec 26 15:43:52 UTC 2026
+https://versionhistory.googleapis.com/v1/chrome/platforms/win/channels/stable/versions?pageSize=1
+HTTP/1.1 200 OK
+date: Sat, 26 Dec 2026 15:43:52 GMT
+HTTP/2 200
+date: Sat, 26 Dec 2026 15:43:53 GMT
+      "name": "chrome/platforms/win/channels/stable/versions/160.0.8195.45",
+      "version": "160.0.8195.45"
+Sat Dec 26 15:43:53 UTC 2026
+https://versionhistory.googleapis.com/v1/chrome/platforms/mac/channels/stable/versions?pageSize=1
+HTTP/1.1 200 OK
+date: Sat, 26 Dec 2026 15:43:52 GMT
+HTTP/2 200
+date: Sat, 26 Dec 2026 15:43:53 GMT
+      "name": "chrome/platforms/mac/channels/stable/versions/160.0.8195.45",
+      "version": "160.0.8195.45"
+Sat Dec 26 15:43:53 UTC 2026
+https://versionhistory.googleapis.com/v1/chrome/platforms/linux/channels/stable/versions?pageSize=1
+HTTP/1.1 200 OK
+date: Sat, 26 Dec 2026 15:43:53 GMT
+HTTP/2 200
+date: Sat, 26 Dec 2026 15:43:53 GMT
+      "name": "chrome/platforms/linux/channels/stable/versions/159.0.8154.112",
+      "version": "159.0.8154.112"
+Sat Dec 26 15:44:12 UTC 2026
+https://versionhistory.googleapis.com/v1/chrome/platforms/win/channels/stable/versions/all/releases?pageSize=1
+{
+  "releases": [
+    {
+      "name": "chrome/platforms/win/channels/stable/versions/159.0.8154.113/releases/1797878539",
+      "serving": {
+        "startTime": "2026-12-21T18:42:19.454611Z"
+      },
+      "fraction": 0.99,
+      "version": "159.0.8154.113",
+      "fractionGroup": "156",
+      "pinnable": false,
+      "rolloutData": []
+    }
+  ],
+  "nextPageToken": "1656588053"
+}
+Sat Dec 26 15:44:12 UTC 2026
+https://versionhistory.googleapis.com/v1/chrome/platforms/mac/channels/stable/versions/all/releases?pageSize=1
+{
+  "releases": [
+    {
+      "name": "chrome/platforms/mac/channels/stable/versions/159.0.8154.113/releases/1797878536",
+      "serving": {
+        "startTime": "2026-12-21T18:42:16.865836Z"
+      },
+      "fraction": 0.99,
+      "version": "159.0.8154.113",
+      "fractionGroup": "200",
+      "pinnable": false,
+      "rolloutData": []
+    }
+  ],
+  "nextPageToken": "462487500"
+}
+Sat Dec 26 15:44:12 UTC 2026
+https://versionhistory.googleapis.com/v1/chrome/platforms/linux/channels/stable/versions/all/releases?pageSize=1
+{
+  "releases": [
+    {
+      "name": "chrome/platforms/linux/channels/stable/versions/159.0.8154.112/releases/1797536254",
+      "serving": {
+        "startTime": "2026-12-17T19:37:34.705021Z"
+      },
+      "fraction": 1,
+      "version": "159.0.8154.112",
+      "fractionGroup": "1",
+      "pinnable": true,
+      "rolloutData": []
+    }
+  ],
+  "nextPageToken": "433509556"
+}
+Sat Dec 26 15:45:45 UTC 2026
+https://versionhistory.googleapis.com/v1/chrome/platforms/win/channels/stable/versions/160.0.8195.45/releases?pageSize=1
+{
+  "releases": [
+    {
+      "name": "chrome/platforms/win/channels/stable/versions/160.0.8195.45/releases/1797446620",
+      "serving": {
+        "startTime": "2026-12-16T18:43:40.115425Z"
+      },
+      "fraction": 0,
+      "version": "160.0.8195.45",
+      "fractionGroup": "156",
+      "pinnable": false,
+      "rolloutData": [
+        {
+          "rolloutName": "160.0.8195.19 Rollout",
+          "tag": [
+            "rollout"
+          ]
+        }
+      ]
+    }
+  ],
+  "nextPageToken": ""
+}
+Sat Dec 26 15:45:45 UTC 2026
+https://versionhistory.googleapis.com/v1/chrome/platforms/mac/channels/stable/versions/160.0.8195.45/releases?pageSize=1
+{
+  "releases": [
+    {
+      "name": "chrome/platforms/mac/channels/stable/versions/160.0.8195.45/releases/1797446676",
+      "serving": {
+        "startTime": "2026-12-16T18:44:36.569729Z"
+      },
+      "fraction": 0,
+      "version": "160.0.8195.45",
+      "fractionGroup": "200",
+      "pinnable": false,
+      "rolloutData": [
+        {
+          "rolloutName": "160.0.8195.19 Rollout",
+          "tag": [
+            "rollout"
+          ]
+        }
+      ]
+    }
+  ],
+  "nextPageToken": ""
+}
