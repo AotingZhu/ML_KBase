@@ -1,0 +1,71 @@
+.mlkb-search {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: .5rem;
+  margin-block: 1rem;
+}
+.mlkb-search label {
+  display: grid;
+  gap: .25rem;
+  font-weight: bold;
+}
+.mlkb-search textarea, .mlkb-search button {
+  font: 1rem/1.5 system-ui, sans-serif;
+  border: 1px solid #8099aa;
+  border-radius: .45rem;
+  padding: .5rem .85rem;
+  color: inherit;
+  background: white;
+}
+.mlkb-search textarea {
+  min-width: 0;
+  resize: vertical;
+  white-space: pre-wrap;
+}
+.mlkb-search button {
+  cursor: pointer;
+}
+.mlkb-search button[type="submit"] {
+  background: #135f55;
+  border-color: #135f55;
+  color: white;
+}
+.mlkb-search output, .mlkb-search ol {
+  grid-column: 1 / -1;
+}
+.mlkb-search output:empty, .mlkb-search ol:empty {
+  display: none;
+}
+.mlkb-search ol {
+  max-height: 40vh;
+  overflow: auto;
+  list-style: none;
+  margin: 0;
+  padding: .25rem;
+}
+.mlkb-search li + li {
+  margin-top: .5rem;
+}
+.mlkb-search li button {
+  width: 100%;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.mlkb-search li button:hover, .mlkb-search li button:focus-visible {
+  background: #edf8f6;
+  border-color: #135f55;
+}
+.mlkb-search small {
+  display: block;
+  color: #135f55;
+  margin-bottom: .2rem;
+}
+.mlkb-search span {
+  white-space: pre-wrap;
+  tab-size: 4;
+}
+.mlkb-search mark {
+  color: #382700;
+  background: #ffe080;
+}
