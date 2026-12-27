@@ -1,33 +1,221 @@
 {
   "task_id": "T16",
-  "status": "not_started",
+  "status": "completed_with_open_issues",
   "task_title": "关联推荐、去重与排序",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "01 V1.1 @ bf314eec91690ed44686a7a0c820ffac6524e237",
+    "review": "02 @ bf314eec91690ed44686a7a0c820ffac6524e237",
+    "technical": "03 V1.3 @ bf314eec91690ed44686a7a0c820ffac6524e237",
+    "execution": "04 @ bf314eec91690ed44686a7a0c820ffac6524e237",
+    "tests": "05 测试用例及审核报告 @ bf314eec91690ed44686a7a0c820ffac6524e237"
   },
   "direct_dependencies": [
     "T04",
     "T05",
     "T09"
   ],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "handoff/T16/T16-交接摘要.md",
+    "runtime/assets/js/recommendations.js",
+    "runtime/assets/css/recommendations.css"
+  ],
+  "exported_files": [
+    "runtime/assets/js/recommendations.js",
+    "runtime/assets/css/recommendations.css"
+  ],
+  "changed_files": [
+    "handoff/T16/T16-交接摘要.md",
+    "runtime/assets/js/recommendations.js",
+    "runtime/assets/css/recommendations.css",
+    "handoff/T16/T16-交接清单.json",
+    "handoff/T16/T16-证据索引.md",
+    "handoff/T16/evidence/check.cjs",
+    "handoff/T16/evidence/results.txt"
+  ],
   "acceptance": {
-    "status": "not_verified",
-    "items": []
+    "status": "controlled_passed",
+    "scenarios": [
+      "01",
+      "02",
+      "07",
+      "13",
+      "14",
+      "15",
+      "17",
+      "18"
+    ],
+    "primary": [
+      "REQ/AC-012",
+      "REQ/AC-119",
+      "REQ/AC-126～143",
+      "REQ/AC-157～158"
+    ],
+    "support": [
+      "REQ/AC-004",
+      "REQ/AC-015",
+      "REQ/AC-058～066",
+      "EX-007"
+    ],
+    "items": [
+      {
+        "id": "E-001",
+        "scope": "01、02、13 · 004、012、015、119",
+        "operation": "从两路径三处打开中，悬浮、点击全部推荐并逐次后退",
+        "expected": "同一详情和等级，简释、目标及返回正确",
+        "actual": "三处内容一致，21 次简释、点击、标题及返回 ID 核对通过",
+        "evidence": "3～26",
+        "status": "受控通过"
+      },
+      {
+        "id": "E-002",
+        "scope": "07、14 · 058～059、126～127",
+        "operation": "查看甲、基、进，反查两条前置来源",
+        "expected": "前置可反推进阶，单独进阶不补前置",
+        "actual": "甲→基 A，甲→进 B，基→甲 B 保留两条推导来源，进为空",
+        "evidence": "3～4、14～15",
+        "status": "受控通过"
+      },
+      {
+        "id": "E-003",
+        "scope": "07、14 · 060～063、128～131",
+        "operation": "两端查看整体与部分、并列、易混、替代",
+        "expected": "C 区分角色，D～F 可核对两端",
+        "actual": "甲为整体，部为组成部分，D～F 标签和理由与原记录一致",
+        "evidence": "5～10、16～21",
+        "status": "受控通过"
+      },
+      {
+        "id": "E-004",
+        "scope": "07、14、18 · 064～066、132～134、EX-007",
+        "operation": "从甲和用、后、新分别查看 G～I",
+        "expected": "角色随观察端切换，流程不产生依赖，保留演化推荐",
+        "actual": "原理与应用、上下游、原方法与演化方法均匹配，后只有 H，组件只生成推荐列表",
+        "evidence": "11～13、22～24、recommendations.js",
+        "status": "受控通过"
+      },
+      {
+        "id": "E-005",
+        "scope": "15 · 135、136、140～142",
+        "operation": "查同支共引、重复引用、仅流程维度的甲和仅模型维度的乙，逐条对照来源",
+        "expected": "不推荐自身，无关联留空，跨维度可达，理由可追溯",
+        "actual": "13 点共 21 项，零自荐，空与进无候选，特殊字符 ID 双向可达，重复事实只呈现一次",
+        "evidence": "3～25",
+        "status": "受控通过"
+      },
+      {
+        "id": "E-006",
+        "scope": "15、17 · 137、139、157",
+        "operation": "先输入 I、E 再输入双向 D，检查同一目标",
+        "expected": "按 A～I 首组归入，保留所有类型",
+        "actual": "甲与乙互荐均只在 D 展示一次，含并列、相似与易混淆、改进与演化三标签",
+        "evidence": "6、17",
+        "status": "受控通过"
+      },
+      {
+        "id": "E-007",
+        "scope": "15、17 · 138、158",
+        "operation": "D 组三点同初判，按低、中、乙输入，核调级后顺序",
+        "expected": "核心、重要、一般，同级无次序要求",
+        "actual": "乙核心、中重要、低一般",
+        "evidence": "6～8",
+        "status": "受控通过"
+      },
+      {
+        "id": "E-008",
+        "scope": "15、17、18 · 143、162、EX-001～008",
+        "operation": "新浏览器上下文从断网开始，检查请求、存储及实现边界",
+        "expected": "无个人记录可用，无额外资源或排除项",
+        "actual": "Chromium 156.0.8078.79 内存回放 19 项，零额外请求和页面错误，前后 storageState 为空。组件只读公共数据，输出本地推荐和链接",
+        "evidence": "1～2、26、推荐脚本和样式",
+        "status": "受控通过"
+      },
+      {
+        "id": "E-009",
+        "scope": "13、15 · 119、143",
+        "operation": "直接打开临时目录 file 入口",
+        "expected": "本地断网可用",
+        "actual": "浏览器策略返回 ERR_BLOCKED_BY_ADMINISTRATOR",
+        "evidence": "1",
+        "status": "本地直开未核实"
+      }
+    ]
   },
   "evidence": {
     "index_file": "handoff/T16/T16-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T16/evidence/check.cjs",
+      "handoff/T16/evidence/results.txt"
+    ]
   },
-  "known_issues": [],
+  "known_issues": [
+    "当前环境禁止 file:// 直开，REQ/AC-119、143 仅完成受控离线回放。",
+    "正式全库数据、整包迁移、原生新页签与三平台 Chrome 未核实，影响 T18C、T19 及后续 T20。"
+  ],
   "downstream_tasks": [
     "T18C",
     "T19"
-  ]
+  ],
+  "task_version": "T16 v1",
+  "branch": "task/T16",
+  "input_commit": "bf314eec91690ed44686a7a0c820ffac6524e237",
+  "dependency_versions": {
+    "T04": {
+      "task_version": "T04 v1",
+      "status": "completed",
+      "pr": 7,
+      "merge_commit": "edc28565e748de52a4d6b1202e4e0678f2fda6ae"
+    },
+    "T05": {
+      "task_version": "T05 v1",
+      "status": "completed",
+      "pr": 9,
+      "merge_commit": "b3b70063e01bd88ef94025b114741599a2c17754"
+    },
+    "T09": {
+      "task_version": "T09 v1",
+      "status": "completed_with_open_issues",
+      "pr": 23,
+      "merge_commit": "21aedea4f407c1134f891ac1081c42398bb09d80"
+    }
+  },
+  "input_files": [
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-基线索引.md",
+    "execution/cards/T16.md",
+    "execution/excerpts/T16-01-需求依据.md",
+    "execution/excerpts/T16-03-技术依据.md",
+    "baseline/01-需求规格书-冻结版.md",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md",
+    "handoff/T04/T04-交接清单.json",
+    "handoff/T04/T04-交接摘要.md",
+    "runtime/assets/data/relations.js",
+    "handoff/T05/T05-交接清单.json",
+    "handoff/T05/T05-交接摘要.md",
+    "runtime/assets/data/ratings.js",
+    "handoff/T09/T09-交接清单.json",
+    "handoff/T09/T09-交接摘要.md",
+    "runtime/assets/js/navigation.js",
+    "runtime/assets/css/navigation.css",
+    "runtime/index.html",
+    "runtime/assets/js/boot.js",
+    "runtime/assets/js/manifest.js",
+    "runtime/assets/js/detail.js",
+    "runtime/assets/js/copy.js",
+    "runtime/assets/css/detail.css",
+    "runtime/assets/css/entry.css",
+    "runtime/assets/data/identity.js",
+    "runtime/assets/data/detail-protocol.js",
+    "build/compile.cjs",
+    "build/verify.cjs"
+  ],
+  "sha256": {
+    "handoff/T16/T16-交接摘要.md": "3d7af6bc687cb81729c77b3e9288e3807e6008f877115ac1fc6a6677ae15ab18",
+    "runtime/assets/js/recommendations.js": "31c6cbf18849e3cde703ee12ee769ed605df0903902c872fded0e2d773fb8e48",
+    "runtime/assets/css/recommendations.css": "98d94a84d5ba0f3db81ed2789a48a61f89beade37823924f30cb07f7fa2ab68e",
+    "handoff/T16/T16-证据索引.md": "0f881fd6244b2d76af81d707db86abd9d2f7ecf6ae2fe4864905e626ab1a1cc9",
+    "handoff/T16/evidence/check.cjs": "3c930459172131fd695d0b9a15f6b80a4e08f14792a4d8ae5ab8f319a58b0067",
+    "handoff/T16/evidence/results.txt": "8bcfb9454abb69b1c6df70238135bcab2dbaff2d008b4ab421184c70b3594d59"
+  }
 }

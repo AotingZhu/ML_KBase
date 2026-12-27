@@ -1,0 +1,36 @@
+.mlkb-recommendations {
+  margin-block-start: 2rem;
+  border-top: 2px solid #147565;
+}
+.mlkb-recommendations h4 {
+  margin: 1.25rem 0 .25rem;
+  color: #135f55;
+}
+.mlkb-recommendations ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.mlkb-recommendations li {
+  padding-block: .75rem;
+  border-bottom: 1px solid #cedbe2;
+}
+.mlkb-recommendations a {
+  font-weight: bold;
+  color: #14538b;
+  text-underline-offset: .2em;
+}
+.mlkb-recommendations strong, .mlkb-recommendations span {
+  display: inline-block;
+  margin-inline-start: .6rem;
+  font-size: .875rem;
+}
+.mlkb-recommendations span {
+  background: #dcefe9;
+  color: #135f55;
+  border-radius: .3rem;
+  padding-inline: .4rem;
+}
+.mlkb-recommendations p {
+  margin: .35rem 0 0;
+}
