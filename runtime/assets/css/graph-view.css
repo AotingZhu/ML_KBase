@@ -1,0 +1,11 @@
+.mlkb-graph { color: #193c40; margin-block: 1rem; }
+.mlkb-graph > div, .mlkb-graph fieldset {
+  display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1rem;
+  margin: .5rem 0; min-width: 0;
+}
+.mlkb-graph fieldset { border: 1px solid #aabdbd; border-radius: .4rem; }
+.mlkb-graph select, .mlkb-graph input { max-width: 100%; }
+.mlkb-graph output { display: block; overflow-wrap: anywhere; }
+.mlkb-graph > svg { border: 1px solid #aabdbd; box-sizing: border-box; touch-action: none; cursor: grab; }
+.mlkb-graph a { cursor: pointer; }
+.mlkb-graph a:focus-visible rect { stroke: #19456e; stroke-width: 3px; }
