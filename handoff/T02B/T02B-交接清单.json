@@ -1,6 +1,6 @@
 {
   "task_id": "T02B",
-  "status": "blocked",
+  "status": "completed_with_open_issues",
   "task_title": "三平台复制风险实测",
   "baseline_versions": {
     "requirement": "01 V1.1 @ edc28565e748de52a4d6b1202e4e0678f2fda6ae",
@@ -32,7 +32,7 @@
     "handoff/T02B/evidence/stable.txt"
   ],
   "acceptance": {
-    "status": "not_verified",
+    "status": "partially_verified",
     "items": [
       {
         "req": "REQ-103",
@@ -88,7 +88,7 @@
           11,
           12
         ],
-        "status": "not_verified",
+        "status": "partially_verified",
         "evidence": [
           "E-001",
           "E-002",
@@ -110,7 +110,7 @@
           11,
           12
         ],
-        "status": "not_verified",
+        "status": "partially_verified",
         "evidence": [
           "E-001",
           "E-002",
@@ -126,9 +126,11 @@
     ],
     "user_feedback": {
       "evidence": [
-        "E-001"
+        "E-001",
+        "E-010"
       ],
-      "scope": "用户要求默认按已接入、测试通过记录，未附分项数据"
+      "scope": "用户确认自行测试通过，明确授权解除 T02B 对后续任务的阻塞。未提供逐平台明细，T20 仍独立终验。",
+      "status": "passed"
     },
     "controlled": {
       "environment": "Debian 13.7 / Chromium 156.0.8078.79 / Playwright 1.62.0",
@@ -148,12 +150,12 @@
   },
   "known_issues": [
     "Windows、macOS 无可用主机。Linux 未找到 Google Chrome，受管 Chromium 拦截 file://。三平台当期版本与实装对照、默认首次点击及粘贴、换行差异和分平台失败边界待核实。",
-    "不阻断 T08，须在 T19 启动前补齐。默认失败退回 T02A，改版后重验场景 11、12。T20 另行终验。"
+    "上述证据缺口按用户确认作为非阻塞遗留项，不阻塞 T19 或 T20 启动。默认首次复制失败退回 T02A，改版后重验场景 11、12。T20 另行终验。"
   ],
   "downstream_tasks": [
     "T20"
   ],
-  "task_version": "T02B-r1",
+  "task_version": "T02B-r2",
   "branch": "task/T02B",
   "input_commit": "edc28565e748de52a4d6b1202e4e0678f2fda6ae",
   "dependency_version": {
@@ -176,5 +178,6 @@
     "handoff/T02A/evidence/cases.js",
     "handoff/T02A/evidence/check.py",
     "runtime/assets/js/copy.js"
-  ]
+  ],
+  "blocks_downstream": false
 }
