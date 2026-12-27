@@ -1,0 +1,33 @@
+linux Chromium 156.0.8078.79 offline 960x600 T07B SHA-256 OK 25
+file:// ERR_BLOCKED_BY_ADMINISTRATOR，离线清单回放
+T07B records=32
+model test-b name "样本甲" [0,3) #detail/test-a mark=1/1 steps=0 visibleY=289
+model test-b detailTitle "详情甲" [2,5) #detail/test-a mark=1/1 steps=0 visibleY=284
+model test-a moduleTitle "模块I" [2,5) #detail/test-a/I mark=1/1 steps=0 visibleY=430
+model test-a text "替换正文" [0,4) #detail/test-a/A//changed mark=1/1 steps=0 visibleY=289
+model test-a text "值样本" [1,4) #detail/test-a/B//second mark=1/1 steps=0 visibleY=289
+model test-a text "公式说明" [0,4) #detail/test-a/C//note mark=1/1 steps=0 visibleY=289
+model test-a text "推导样" [0,3) #detail/test-a/D/step/body mark=1/1 steps=1 visibleY=289
+model test-a text "式、定" [1,4) #detail/test-a/D/step/why mark=1/1 steps=1 visibleY=289
+model test-a text "控图形" [1,4) #detail/test-a/E//visual mark=1/1 steps=0 visibleY=289
+model test-a text "代码说明" [0,4) #detail/test-a/F//explain mark=1/1 steps=0 visibleY=289
+model test-a text "甲G" [4,6) #detail/test-a/G//body-G mark=1/1 steps=0 visibleY=335
+model test-a text "甲H" [4,6) #detail/test-a/H//body-H mark=1/1 steps=0 visibleY=404
+model test-a text "甲I" [4,6) #detail/test-a/I//body-I mark=1/1 steps=0 visibleY=473
+model test-a code "throw Error(\"" [9,22) #detail/test-a/A//raw mark=1/2 steps=0 visibleY=290
+model test-a code "throw Error(\"" [9,22) #detail/test-a/F//code mark=2/2 steps=0 visibleY=290
+model test-a latex "\\sqrt{x+1}\n" [0,11) #detail/test-a/C//math mark=1/1 steps=0 visibleY=294
+model test-a latex "x+1}" [6,10) #detail/test-a/C//math mark=1/1 steps=0 visibleY=294
+flow test-a text "正文乙C" [2,6) #detail/test-b/C//body-C mark=1/1 steps=0 visibleY=473
+"throw  Error" results=0 "未找到匹配内容"
+"throw.*Error" results=0 "未找到匹配内容"
+"THROW" results=0 "未找到匹配内容"
+"不存在的关键词" results=0 "未找到匹配内容"
+"" results=0 ""
+额外受控样本：第二步、长代码、重叠匹配
+file:// ERR_BLOCKED_BY_ADMINISTRATOR，离线清单回放
+model test-a code "89\n [a.*](x)\\<b> " [1320,1337) #detail/test-a/D/later/long mark=1/1 steps=2 visibleY=291
+model test-a code " [a.*](x)\\<b> " [1323,1337) #detail/test-a/D/later/long mark=1/2 steps=2 visibleY=290
+model test-a code " [a.*](x)\\<b> " [1407,1421) #detail/test-a/D/later/long mark=2/2 steps=2 visibleY=290
+model test-a text "aaa" [3,6) #detail/test-a/D/later/overlap mark=2/2 steps=2 visibleY=289
+PASS

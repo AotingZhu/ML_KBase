@@ -1,32 +1,166 @@
 {
   "task_id": "T10",
-  "status": "not_started",
+  "status": "completed_with_open_issues",
   "task_title": "跨维度全文检索与命中定位",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "01 V1.1 @ bf314eec91690ed44686a7a0c820ffac6524e237",
+    "review": "02 @ bf314eec91690ed44686a7a0c820ffac6524e237",
+    "technical": "03 V1.3 @ bf314eec91690ed44686a7a0c820ffac6524e237",
+    "execution": "04 @ bf314eec91690ed44686a7a0c820ffac6524e237",
+    "tests": "05 测试用例及审核报告 @ bf314eec91690ed44686a7a0c820ffac6524e237"
   },
   "direct_dependencies": [
     "T07B",
     "T09"
   ],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "handoff/T10/T10-交接摘要.md",
+    "runtime/assets/js/search.js",
+    "runtime/assets/css/search.css"
+  ],
+  "exported_files": [
+    "runtime/assets/js/search.js",
+    "runtime/assets/css/search.css"
+  ],
+  "changed_files": [
+    "handoff/T10/T10-交接摘要.md",
+    "runtime/assets/js/search.js",
+    "runtime/assets/css/search.css",
+    "handoff/T10/T10-交接清单.json",
+    "handoff/T10/T10-证据索引.md",
+    "handoff/T10/evidence/check.cjs",
+    "handoff/T10/evidence/results.txt"
+  ],
   "acceptance": {
-    "status": "not_verified",
-    "items": []
+    "status": "controlled_passed",
+    "formal_status": "not_verified",
+    "items": [
+      {
+        "req": "REQ-115",
+        "ac": "AC-115",
+        "role": "主责",
+        "scenario": "12",
+        "evidence": [
+          "E-001",
+          "E-002",
+          "E-003",
+          "E-005"
+        ],
+        "status": "controlled_passed"
+      },
+      {
+        "req": "REQ-116",
+        "ac": "AC-116",
+        "role": "主责",
+        "scenario": "12",
+        "evidence": [
+          "E-001",
+          "E-002",
+          "E-003",
+          "E-005"
+        ],
+        "status": "controlled_passed"
+      },
+      {
+        "req": "REQ-149",
+        "ac": "AC-149",
+        "role": "配合，仅全文检索",
+        "scenario": "16",
+        "evidence": [
+          "E-004"
+        ],
+        "status": "controlled_passed"
+      }
+    ]
   },
   "evidence": {
     "index_file": "handoff/T10/T10-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T10/evidence/check.cjs",
+      "handoff/T10/evidence/results.txt"
+    ]
   },
-  "known_issues": [],
+  "known_issues": [
+    "file:// 受策略阻止。仅完成受控离线清单回放。",
+    "正式全库、入口与样式装配、AC-149 联验、三平台 Chrome 尚未核实。涉及 T18C、T19 和后续 T20。"
+  ],
   "downstream_tasks": [
     "T18C",
     "T19"
+  ],
+  "task_version": "v1",
+  "round": "A",
+  "branch": "task/T10",
+  "base_commit": "bf314eec91690ed44686a7a0c820ffac6524e237",
+  "dependency_versions": {
+    "T07B": {
+      "version": "v1",
+      "status": "completed_with_open_issues",
+      "pr": 14,
+      "commit": "833c80cd50eab7652c7e125476d97e8ba93cce41"
+    },
+    "T09": {
+      "version": "v1",
+      "status": "completed_with_open_issues",
+      "pr": 23,
+      "commit": "f6b08912554f68e3018426be1fcfd8982882e251"
+    }
+  },
+  "input_files": [
+    "execution/00-基线索引.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/cards/T10.md",
+    "execution/excerpts/T10-01-需求依据.md",
+    "execution/excerpts/T10-03-技术依据.md",
+    "handoff/T07B/T07B-交接清单.json",
+    "handoff/T07B/T07B-交接摘要.md",
+    "build/README.md",
+    "build/compile.cjs",
+    "build/controlled/after.json",
+    "build/controlled/package/assets/audit/ratings.csv",
+    "build/controlled/package/assets/css/entry.css",
+    "build/controlled/package/assets/data/anchors.js",
+    "build/controlled/package/assets/data/catalog.js",
+    "build/controlled/package/assets/data/coverage.js",
+    "build/controlled/package/assets/data/detail-protocol.js",
+    "build/controlled/package/assets/data/details.js",
+    "build/controlled/package/assets/data/edges.js",
+    "build/controlled/package/assets/data/grades.js",
+    "build/controlled/package/assets/data/graphics.js",
+    "build/controlled/package/assets/data/identity.js",
+    "build/controlled/package/assets/data/inline.js",
+    "build/controlled/package/assets/data/links.js",
+    "build/controlled/package/assets/data/locations.js",
+    "build/controlled/package/assets/data/parameters.js",
+    "build/controlled/package/assets/data/ratings.js",
+    "build/controlled/package/assets/data/records.js",
+    "build/controlled/package/assets/data/relations.js",
+    "build/controlled/package/assets/data/requirements.js",
+    "build/controlled/package/assets/data/targets.js",
+    "build/controlled/package/assets/js/boot.js",
+    "build/controlled/package/assets/js/copy.js",
+    "build/controlled/package/assets/js/manifest.js",
+    "build/controlled/package/assets/points/p-d7ef9a39720870db13b85251d2f81938233b8417e9ef596c773638c5d38fd60c.js",
+    "build/controlled/package/index.html",
+    "build/graphics.py",
+    "build/verify.cjs",
+    "source/common/content.cjs",
+    "source/common/inline.js",
+    "source/common/manifest.js",
+    "source/points/README.md",
+    "handoff/T09/T09-交接清单.json",
+    "handoff/T09/T09-交接摘要.md",
+    "runtime/assets/js/navigation.js",
+    "runtime/assets/css/navigation.css",
+    "runtime/assets/js/detail.js",
+    "runtime/assets/css/detail.css",
+    "baseline/01-需求规格书-冻结版.md",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md"
+  ],
+  "basis": [
+    "01 §8.2～8.3、§10.1、REQ-162、EX-001～008、场景 12、16",
+    "03 §2.4、§3、§4.3、§5、§6"
   ]
 }
