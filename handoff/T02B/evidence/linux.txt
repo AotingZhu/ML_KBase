@@ -1,0 +1,18 @@
+T02B-r1 / Linux 环境检查
+Sat Dec 26 15:45:18 UTC 2026
+Linux 6.18.64 x86_64
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+google-chrome not found in PATH
+google-chrome-stable not found in PATH
+/usr/bin/chromium
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+Playwright 1.62.0
+edc28565e748de52a4d6b1202e4e0678f2fda6ae
+81d2ddce7ef8c846f538d64fd9a1bc75d6e0aa268327c402da1c767e05ffd571  handoff/T02A/evidence/cases.html
+775ee240b80868f91fdf02239e465b57f2f18e755a4dafb4c6432390807ed388  handoff/T02A/evidence/cases.js
+eb7b8877c55bad87474414890daa1f88979ad618af2c9a9e241010440596fd31  runtime/assets/js/copy.js
+2026-12-26T15:45:18.930128+00:00 /workspace/ML_KBase /tmp/T02B 离线迁移
+156.0.8078.79 False
+Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///tmp/T02B%20%E7%A6%BB%E7%BA%BF%E8%BF%81%E7%A7%BB/handoff/T02A/evidence/cases.html
+Call log:
+  - navigating to "file:///tmp/T02B%20%E7%A6%BB%E7%BA%BF%E8%BF%81%E7%A7%BB/handoff/T02A/evidence/cases.html", waiting until "load"
