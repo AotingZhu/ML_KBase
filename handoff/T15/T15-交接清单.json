@@ -1,13 +1,13 @@
 {
   "task_id": "T15",
-  "status": "not_started",
+  "status": "completed_with_open_issues",
   "task_title": "四图交互与恢复",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "01 V1.1 @ bf314eec91690ed44686a7a0c820ffac6524e237",
+    "review": "02 @ bf314eec91690ed44686a7a0c820ffac6524e237",
+    "technical": "03 V1.3 @ bf314eec91690ed44686a7a0c820ffac6524e237",
+    "execution": "04 @ bf314eec91690ed44686a7a0c820ffac6524e237",
+    "tests": "05 @ bf314eec91690ed44686a7a0c820ffac6524e237"
   },
   "direct_dependencies": [
     "T05",
@@ -15,19 +15,87 @@
     "T13",
     "T14"
   ],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "handoff/T15/T15-交接摘要.md",
+    "runtime/assets/js/graph-view.js",
+    "runtime/assets/css/graph-view.css"
+  ],
+  "exported_files": [
+    "handoff/T15/T15-交接摘要.md",
+    "handoff/T15/T15-交接清单.json",
+    "handoff/T15/T15-证据索引.md",
+    "handoff/T15/evidence/check.py",
+    "handoff/T15/evidence/results.txt",
+    "runtime/assets/css/graph-view.css",
+    "runtime/assets/js/graph-view.js"
+  ],
+  "changed_files": [
+    "handoff/T15/T15-交接摘要.md",
+    "handoff/T15/T15-交接清单.json",
+    "handoff/T15/T15-证据索引.md",
+    "handoff/T15/evidence/check.py",
+    "handoff/T15/evidence/results.txt",
+    "runtime/assets/css/graph-view.css",
+    "runtime/assets/js/graph-view.js"
+  ],
   "acceptance": {
-    "status": "not_verified",
-    "items": []
+    "status": "controlled_pass",
+    "scenarios": [
+      "01",
+      "02",
+      "08",
+      "09",
+      "10",
+      "16",
+      "17",
+      "18"
+    ],
+    "items": [
+      "AC-011",
+      "AC-086～093",
+      "AC-101",
+      "AC-144～146",
+      "AC-148",
+      "AC-160"
+    ],
+    "matrix_file": "handoff/T15/T15-证据索引.md"
   },
   "evidence": {
     "index_file": "handoff/T15/T15-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T15/evidence/check.py",
+      "handoff/T15/evidence/results.txt"
+    ]
   },
-  "known_issues": [],
+  "known_issues": [
+    "file:// 受环境策略阻止。Ctrl/中键新页签核实实际目标后回放。正式数据、整包、三平台仍待 T19/T20。"
+  ],
   "downstream_tasks": [
     "T19"
+  ],
+  "task_version": "v1",
+  "base_commit": "bf314eec91690ed44686a7a0c820ffac6524e237",
+  "branch": "task/T15",
+  "input_files": [
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-基线索引.md",
+    "execution/cards/T15.md",
+    "execution/excerpts/T15-03-技术依据.md",
+    "execution/excerpts/T15-01-需求依据.md",
+    "handoff/T05/T05-交接清单.json",
+    "handoff/T05/T05-交接摘要.md",
+    "runtime/assets/data/ratings.js",
+    "handoff/T09/T09-交接清单.json",
+    "handoff/T09/T09-交接摘要.md",
+    "runtime/assets/js/navigation.js",
+    "runtime/assets/css/navigation.css",
+    "handoff/T13/T13-交接清单.json",
+    "handoff/T13/T13-交接摘要.md",
+    "runtime/assets/js/graphs.js",
+    "handoff/T14/T14-交接清单.json",
+    "handoff/T14/T14-交接摘要.md",
+    "runtime/assets/js/paths.js"
   ]
 }
