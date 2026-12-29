@@ -1,0 +1,676 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-goal",
+      "source": "输入变了，中间量却可能原地不动。此时怎样证明两层的变化率仍可相乘？先从两层各自的可导条件出发，构造一个即使中间增量为零也能使用的差商表达式。再看多条路径为什么相加，以及再次求导时平方项从哪里来。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "derive-inner",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-inner-setup",
+          "source": "固定实数 x，令 u=g(x)、y=f(u)。设 g 在 x 处可导，f 在 u 处可导，两者都在各自求值点的邻域内有定义。记 h=Δx。把内层的局部线性展开除以非零的 h，记所得差商为 q(h)。",
+          "marks": [
+            {
+              "start": 73,
+              "end": 79,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "C",
+                "",
+                "c-local-linear"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-inner-quotient",
+          "file": "d-inner-quotient.tex",
+          "display": "d-inner-quotient"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-inner-basis",
+          "source": "按导数定义，内层差商趋于有限值，所以在零附近有界。把它乘回 h 就得到趋于零的中间增量。因此 h 足够小时，外层的两个求值点都在定义域内。",
+          "marks": [
+            {
+              "start": 1,
+              "end": 5,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-derivative"
+              ]
+            },
+            {
+              "start": 6,
+              "end": 10,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-inner",
+                "d-inner-quotient"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derive-outer",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-outer-setup",
+          "source": "暂用 t 表示外层输入的任意小增量。把外层局部线性展开中的余项记为 r_f(t)。在 t 非零时取余项与增量之比，在零点把这个比值函数补定义为零。",
+          "marks": [
+            {
+              "start": 19,
+              "end": 27,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "C",
+                "",
+                "c-local-linear"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-outer-error",
+          "file": "d-outer-error.tex",
+          "display": "d-outer-error"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-outer-basis",
+          "source": "当非零的 t 趋于零时，外层可导保证余项与 t 的比值趋于零。当 t 为零时，函数增量和线性项都为零，故余项也为零。这样最后一行对两种情况都成立，无须计算零除以零。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "derive-compose",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-compose-action",
+          "source": "在外层增量等式中代入 t=Δu，记输出增量为 Δy。将等式两端除以 h，再用内层差商替换 Δu/h。",
+          "marks": [
+            {
+              "start": 1,
+              "end": 7,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-outer",
+                "d-outer-error"
+              ]
+            },
+            {
+              "start": 38,
+              "end": 42,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-inner",
+                "d-inner-quotient"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-compose-quotient",
+          "file": "d-compose-quotient.tex",
+          "display": "d-compose-quotient"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-compose-basis",
+          "source": "内层增量正好把 u 变成 g(x+h)。即使某个非零 h 使 Δu 为零，等式两边也同时为零。这里仅要求 h 非零。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "derive-scalar",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-scalar-action",
+          "source": "对复合差商取极限。第一因子趋于外层在 u 处的导数，第二因子趋于内层在 x 处的导数，得到标量一阶公式。",
+          "marks": [
+            {
+              "start": 1,
+              "end": 5,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-compose",
+                "d-compose-quotient"
+              ]
+            },
+            {
+              "start": 45,
+              "end": 51,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "C",
+                "",
+                "c-scalar"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-scalar-limit",
+          "file": "d-scalar-limit.tex",
+          "display": "d-scalar-limit"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-scalar-check",
+          "source": "若 g 在 x 处的导数为零，整个乘积就为零。例如取 g(x)=x²、f(u)=3u，在 x=0 处直接算得输出增量为 3h²，差商为 3h，确实趋于零。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-scalar-basis",
+          "source": "由外层误差函数的定义，Δu 趋于零时误差系数也趋于零，包括 Δu 反复取零的情形。两因子都有有限极限，故可将极限相乘。左端按导数定义就是 y 对 x 的导数。",
+          "marks": [
+            {
+              "start": 1,
+              "end": 10,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-outer",
+                "d-outer-error"
+              ]
+            },
+            {
+              "start": 62,
+              "end": 66,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-derivative"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derive-components",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-components-setup",
+          "source": "现在让同一个实数 x 经过 m 条路径，m 为正整数。令 u 为各个 g_i(x) 组成的向量，y=f(u)。假设每个 g_i 在 x 处可导，f 在 u 处可微。仍取非零的 h，沿用内层差商的写法，逐个分量计算，再用欧氏范数衡量整个增量的大小。",
+          "marks": [
+            {
+              "start": 45,
+              "end": 47,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-vector"
+              ]
+            },
+            {
+              "start": 92,
+              "end": 96,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-inner",
+                "d-inner-quotient"
+              ]
+            },
+            {
+              "start": 109,
+              "end": 113,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-norm"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-components-size",
+          "file": "d-components-size.tex",
+          "display": "d-components-size"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-components-basis",
+          "source": "欧氏范数的定义说明第二行要先对各分量平方求和，再开平方。分量个数有限，各差商都有有限极限，开方在零处也连续。因此第二行的比值有界，乘回 |h| 可知整个增量趋于零。",
+          "marks": [
+            {
+              "start": 0,
+              "end": 7,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-norm"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derive-linear",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-linear-action",
+          "source": "把外层输出增量分成线性部分与余项 R。线性部分是各分量增量的加权和，用 a_i 记第 i 个系数。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-linear-part",
+          "file": "d-linear-part.tex",
+          "display": "d-linear-part"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-linear-basis",
+          "source": "可微保证存在这样一个线性近似，且余项相对于整个增量的长度趋于零。只让第 i 个分量改变 t，其余分量不动，增量长度就是 |t|。此时把输出增量除以非零的 t，再令 t 趋于零，余项贡献消失，剩下的系数正是该偏导数。仅有各偏导数存在，无法保证沿所有趋近路径都满足这个余项条件。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "derive-remainder",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-remainder-action",
+          "source": "要对 x 求导，还须把外层余项与 |h| 比较。对非零的中间增量，借助它的长度把比值拆成两个因子。",
+          "marks": [
+            {
+              "start": 11,
+              "end": 15,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-linear",
+                "d-linear-part"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-remainder-bound",
+          "file": "d-remainder-bound.tex",
+          "display": "d-remainder-bound"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-remainder-basis",
+          "source": "当中间增量非零时，第一因子由可微性趋于零，第二因子由分量差商估计保持有界。当中间增量为零时，余项本身就是零，左端直接等于零。两种情况合起来，余项除以 h 也趋于零。",
+          "marks": [
+            {
+              "start": 26,
+              "end": 32,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-components",
+                "d-components-size"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derive-paths",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-paths-action",
+          "source": "将多元增量等式除以 h，再逐项取极限。线性部分的每一项保留一条路径的贡献，余项消失，得到多路径求和公式。",
+          "marks": [
+            {
+              "start": 1,
+              "end": 7,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-linear",
+                "d-linear-part"
+              ]
+            },
+            {
+              "start": 44,
+              "end": 51,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "C",
+                "",
+                "c-branch-sum"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-paths-limit",
+          "file": "d-paths-limit.tex",
+          "display": "d-paths-limit"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-paths-check",
+          "source": "例如 u₁=x²、u₂=x、y=u₁+u₂。在 x=0 处，两条路径分别贡献 0 和 1。直接用输出增量 h²+h 除以 h，极限同样为 1。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-paths-basis",
+          "source": "各系数都在同一个固定的 u 处求值。有限和可以逐项取极限，而余项估计保证最后一项趋于零。这里输入与输出都是标量，m 个中间分量各给出一个标量乘积，求和后仍是标量。",
+          "marks": [
+            {
+              "start": 30,
+              "end": 34,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-remainder",
+                "d-remainder-bound"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derive-factors",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-factors-setup",
+          "source": "回到标量情形。设 g 和 f 分别在 x 和 u=g(x) 的邻域内可导，并在各自的求值点二阶可导。用 s 表示 x 附近的输入，把标量一阶公式写成两个随 s 变化的因子。",
+          "marks": [
+            {
+              "start": 66,
+              "end": 72,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "C",
+                "",
+                "c-scalar"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-two-factors",
+          "file": "d-two-factors.tex",
+          "display": "d-two-factors"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-factors-action",
+          "source": "求 A 的导数时，把外层函数换成 f′，应用刚证明的一阶链式法则。求 B 的导数时，直接用二阶导数的定义。",
+          "marks": [
+            {
+              "start": 26,
+              "end": 32,
+              "type": "theorem",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-scalar",
+                "d-scalar-limit"
+              ]
+            },
+            {
+              "start": 45,
+              "end": 52,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-derivative"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-factor-rates",
+          "file": "d-factor-rates.tex",
+          "display": "d-factor-rates"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-factors-basis",
+          "source": "g 在 x 处可导，因而连续。取 s 足够接近 x，g(s) 就落在 f 可导的邻域内，所以乘积表示在 x 附近成立。又因 f′ 在 u 处可导，g′ 在 x 处可导，两个因子在 x 处都能求导。",
+          "marks": [
+            {
+              "start": 46,
+              "end": 50,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-factors",
+                "d-two-factors"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derive-product",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-product-action",
+          "source": "利用乘积表示写出一阶导数的差商。在分子中减去再加上 A(x)B(x+h)，把两个因子的变化分开。",
+          "marks": [
+            {
+              "start": 2,
+              "end": 6,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-factors",
+                "d-two-factors"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-product-split",
+          "file": "d-product-split.tex",
+          "display": "d-product-split"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-product-limit-note",
+          "source": "令 h 趋于零，两项分别给出一个因子变化时对结果的贡献。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-product-limit",
+          "file": "d-product-limit.tex",
+          "display": "d-product-limit"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-product-basis",
+          "source": "加减同一项保持等式不变。两个差商按导数定义分别趋于 A′(x) 和 B′(x)。另外，B 在 x 处可导，所以 B(x+h) 趋于 B(x)。这就解释了为什么两项都要保留。",
+          "marks": [
+            {
+              "start": 17,
+              "end": 21,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-derivative"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derive-second",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-second-action",
+          "source": "将两个因子的值和各自的导数代入乘积法则，合并相同因子，得到标量二阶公式。",
+          "marks": [
+            {
+              "start": 1,
+              "end": 7,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-factors",
+                "d-two-factors"
+              ]
+            },
+            {
+              "start": 8,
+              "end": 13,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-factors",
+                "d-factor-rates"
+              ]
+            },
+            {
+              "start": 15,
+              "end": 19,
+              "type": "theorem",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "D",
+                "derive-product",
+                "d-product-limit"
+              ]
+            },
+            {
+              "start": 29,
+              "end": 35,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-chain-rule",
+                "C",
+                "",
+                "c-second"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-second-result",
+          "file": "d-second-result.tex",
+          "display": "d-second-result"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-second-check",
+          "source": "再看 g(x)=x²、f(u)=3u。在 x=0 处，第一项为零，第二项为 3×2=6。直接对 y=3x² 连求两次导数也得到 6。可见内层一阶导数为零时，复合函数的二阶导数仍可能非零。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-second-basis",
+          "source": "第一项中，一个 g′(x) 来自对 A 求导，另一个来自保留的 B(x)，所以出现平方。第二项保留 A(x)，只对 B 求导，因此乘上的是 g″(x)。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}
