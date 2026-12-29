@@ -56,6 +56,15 @@
             "detail",
             "math-eigenvalue"
           ]
+        },
+        {
+          "start": 113,
+          "end": 116,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-psd-matrix"
+          ]
         }
       ]
     },

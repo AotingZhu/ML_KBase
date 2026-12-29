@@ -64,7 +64,17 @@
       "kind": "text",
       "anchor": "c-induced-norm-note",
       "source": "诱导矩阵范数把矩阵对任意非零输入向量 v∈R^n 的伸缩比写成最大值。因为把 v 乘以非零标量不会改变 ||Av||/||v||，任意 v 都可以归一化为单位向量，所以这个最大伸缩比也等于在 ||v||=1 的向量上取最大值。改变向量范数就可能改变矩阵范数和条件数的数值，因此比较不同报告时必须先核对范数选择。",
-      "marks": []
+      "marks": [
+        {
+          "start": 73,
+          "end": 76,
+          "type": "mention",
+          "target": [
+            "detail",
+            "ml-normalization"
+          ]
+        }
+      ]
     }
   ],
   "derivation": []
