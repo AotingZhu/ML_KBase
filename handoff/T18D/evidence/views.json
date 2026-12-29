@@ -1,0 +1,993 @@
+[
+  {
+    "graph": "prerequisite",
+    "root": "model-normal-equation",
+    "a": "model-normal-equation",
+    "b": "math-vector",
+    "expected": "E138 E133|E139 E010 E004|E139 E011 E009 E005|E139 E011 E008 E004|E138 E135 E001|E138 E134 E004",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 4,
+        "hiddenOnFirst": 1,
+        "paths": 6,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 1,
+        "hiddenOnFirst": 2,
+        "paths": 6,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 5,
+        "hiddenOnFirst": 1,
+        "paths": 6,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 6,
+        "hiddenOnFirst": 3,
+        "paths": 6,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 1,
+        "hiddenOnFirst": 2,
+        "paths": 6,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "advancement",
+    "root": "math-vector",
+    "a": "math-vector",
+    "b": "model-normal-equation",
+    "expected": "E580 E585|E453 E582 E585|E456 E460 E462 E586|E455 E461 E586|E455 E459 E462 E586|E455 E581 E585",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 8,
+        "hiddenOnFirst": 1,
+        "paths": 6,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 1,
+        "hiddenOnFirst": 2,
+        "paths": 6,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 5,
+        "hiddenOnFirst": 1,
+        "paths": 6,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 25,
+        "hiddenOnFirst": 3,
+        "paths": 6,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 18,
+        "hiddenOnFirst": 2,
+        "paths": 6,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "flow",
+    "a": "ml-basis-expansion",
+    "b": "ml-feature-representation",
+    "expected": "E080|-E528",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 131,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 13,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 93,
+        "hiddenOnFirst": 1,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 25,
+        "hiddenOnFirst": 1,
+        "paths": 2,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "flow",
+    "a": "ml-hinge-loss",
+    "b": "ml-loss-function",
+    "expected": "E095|-E542|-E239",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 131,
+        "hiddenOnFirst": 0,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 13,
+        "hiddenOnFirst": 1,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 93,
+        "hiddenOnFirst": 1,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 25,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "flow",
+    "a": "model-boosting",
+    "b": "model-ensemble-learning",
+    "expected": "E180|-E625|-E247",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 131,
+        "hiddenOnFirst": 0,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 13,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 93,
+        "hiddenOnFirst": 0,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 25,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "flow",
+    "a": "model-decision-tree",
+    "b": "model-random-forest",
+    "expected": "-E186|E631|E353",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 131,
+        "hiddenOnFirst": 0,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 13,
+        "hiddenOnFirst": 1,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 93,
+        "hiddenOnFirst": 1,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 25,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "flow",
+    "a": "opt-convex-function",
+    "b": "opt-convex-set",
+    "expected": "E105|-E552",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 131,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 13,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 93,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 25,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "flow",
+    "a": "opt-gradient-descent",
+    "b": "opt-momentum",
+    "expected": "-E124|E571",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 131,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 13,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 93,
+        "hiddenOnFirst": 1,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 25,
+        "hiddenOnFirst": 1,
+        "paths": 2,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "flow",
+    "a": "opt-gradient-descent",
+    "b": "opt-stochastic-gradient",
+    "expected": "-E122|E569",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 131,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 13,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 93,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 25,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "flow",
+    "a": "opt-mini-batch",
+    "b": "opt-stochastic-gradient",
+    "expected": "E123|-E570",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 131,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 13,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 93,
+        "hiddenOnFirst": 1,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 25,
+        "hiddenOnFirst": 1,
+        "paths": 2,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "flow",
+    "a": "opt-regularization",
+    "b": "opt-regularization-path",
+    "expected": "-E119|E566",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 131,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 13,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 93,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 25,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "flow",
+    "a": "stat-expectation",
+    "b": "stat-random-variable",
+    "expected": "E035|-E485",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 131,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 13,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 93,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 25,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "flow",
+    "a": "stat-laplace-smoothing",
+    "b": "stat-probability-density-mass",
+    "expected": "E074|-E522",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 131,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 13,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 93,
+        "hiddenOnFirst": 1,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 25,
+        "hiddenOnFirst": 1,
+        "paths": 2,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "model",
+    "a": "math-basis",
+    "b": "math-vector",
+    "expected": "E006|-E457",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 130,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 11,
+        "hiddenOnFirst": 1,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 77,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 42,
+        "hiddenOnFirst": 1,
+        "paths": 2,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "model",
+    "a": "ml-feature-representation",
+    "b": "ml-feature-selection",
+    "expected": "-E084|E532",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 130,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 11,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 77,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 42,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "model",
+    "a": "ml-hinge-loss",
+    "b": "model-soft-margin-svm",
+    "expected": "-E162|E607|E331",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 130,
+        "hiddenOnFirst": 0,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 11,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 77,
+        "hiddenOnFirst": 0,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 42,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "model",
+    "a": "model-boosting-shrinkage",
+    "b": "model-gradient-boosting",
+    "expected": "E184|-E629|-E250",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 130,
+        "hiddenOnFirst": 0,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 11,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 77,
+        "hiddenOnFirst": 1,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 42,
+        "hiddenOnFirst": 1,
+        "paths": 3,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "model",
+    "a": "model-decision-tree",
+    "b": "model-feature-importance",
+    "expected": "-E177|E622|E344",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 130,
+        "hiddenOnFirst": 0,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 11,
+        "hiddenOnFirst": 1,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 77,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 42,
+        "hiddenOnFirst": 1,
+        "paths": 3,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "model",
+    "a": "model-em-algorithm",
+    "b": "model-em-local-optimum",
+    "expected": "-E229|E674",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 130,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 11,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 77,
+        "hiddenOnFirst": 1,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 42,
+        "hiddenOnFirst": 1,
+        "paths": 2,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "model",
+    "a": "model-em-algorithm",
+    "b": "model-em-monotonicity",
+    "expected": "-E228|E673",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 130,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 11,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 77,
+        "hiddenOnFirst": 1,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 42,
+        "hiddenOnFirst": 1,
+        "paths": 2,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "model",
+    "a": "model-kmeans",
+    "b": "model-kmeans-initialization",
+    "expected": "-E211|E656|E265",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 130,
+        "hiddenOnFirst": 0,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 11,
+        "hiddenOnFirst": 2,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 77,
+        "hiddenOnFirst": 1,
+        "paths": 3,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 42,
+        "hiddenOnFirst": 1,
+        "paths": 3,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "model",
+    "a": "opt-gradient-descent",
+    "b": "opt-stochastic-gradient",
+    "expected": "-E122|E569",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 130,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 11,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 77,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 42,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      }
+    ]
+  },
+  {
+    "graph": "model",
+    "a": "stat-expectation",
+    "b": "stat-random-variable",
+    "expected": "E035|-E485",
+    "views": [
+      {
+        "mode": "initial",
+        "visible": 130,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "fold",
+        "visible": 0,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "核心",
+        "visible": 11,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "重要",
+        "visible": 77,
+        "hiddenOnFirst": 0,
+        "paths": 2,
+        "diff": 0
+      },
+      {
+        "mode": "一般",
+        "visible": 42,
+        "hiddenOnFirst": 2,
+        "paths": 2,
+        "diff": 0
+      }
+    ]
+  }
+]

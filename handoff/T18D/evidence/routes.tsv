@@ -1,0 +1,1323 @@
+type	from	to	expected	actual	rootCount
+058	math-basis	math-linear-independence	E007	E007	1
+058	math-basis	math-vector	E006|E007 E005	E006|E007 E005	1
+058	math-linear-independence	math-vector	E005	E005	7
+058	math-chain-rule	math-derivative	E029	E029	1
+058	math-condition-number	math-matrix	E027	E027	1
+058	math-condition-number	math-vector	E027 E004|E028 E002	E027 E004|E028 E002	1
+058	math-condition-number	math-norm	E028	E028	1
+058	math-matrix	math-vector	E004	E004	26
+058	math-norm	math-vector	E002	E002	13
+058	math-determinant	math-matrix	E014	E014	1
+058	math-determinant	math-vector	E014 E004	E014 E004	1
+058	math-eigendecomposition	math-eigenvalue	E023	E023	2
+058	math-eigendecomposition	math-matrix	E023 E022	E023 E022	2
+058	math-eigendecomposition	math-vector	E023 E022 E004	E023 E022 E004	2
+058	math-eigenvalue	math-matrix	E022	E022	3
+058	math-eigenvalue	math-vector	E022 E004	E022 E004	3
+058	math-gradient	math-derivative	E030	E030	11
+058	math-hessian	math-derivative	E032|E031 E030	E032|E031 E030	3
+058	math-hessian	math-gradient	E031	E031	3
+058	math-inner-product	math-vector	E001	E001	15
+058	math-jacobian	math-derivative	E033	E033	1
+058	math-matrix-inverse	math-matrix	E010|E011 E008	E010|E011 E008	2
+058	math-matrix-inverse	math-vector	E010 E004|E011 E009 E005|E011 E008 E004	E010 E004|E011 E009 E005|E011 E008 E004	2
+058	math-matrix-inverse	math-rank	E011	E011	2
+058	math-matrix-inverse	math-linear-independence	E011 E009	E011 E009	2
+058	math-rank	math-matrix	E008	E008	4
+058	math-rank	math-vector	E009 E005|E008 E004	E009 E005|E008 E004	4
+058	math-rank	math-linear-independence	E009	E009	4
+058	math-orthogonality	math-inner-product	E016	E016	5
+058	math-orthogonality	math-vector	E016 E001	E016 E001	5
+058	math-projection	math-inner-product	E017|E018 E016	E017|E018 E016	2
+058	math-projection	math-vector	E017 E001|E018 E016 E001	E017 E001|E018 E016 E001	2
+058	math-projection	math-orthogonality	E018	E018	2
+058	math-psd-matrix	math-quadratic-form	E021	E021	1
+058	math-psd-matrix	math-matrix	E021 E019	E021 E019	1
+058	math-psd-matrix	math-vector	E021 E020|E021 E019 E004	E021 E020|E021 E019 E004	1
+058	math-quadratic-form	math-matrix	E019	E019	2
+058	math-quadratic-form	math-vector	E020|E019 E004	E020|E019 E004	2
+058	math-pseudoinverse	math-matrix	E012|E013 E008	E012|E013 E008	1
+058	math-pseudoinverse	math-vector	E012 E004|E013 E009 E005|E013 E008 E004	E012 E004|E013 E009 E005|E013 E008 E004	1
+058	math-pseudoinverse	math-rank	E013	E013	1
+058	math-pseudoinverse	math-linear-independence	E013 E009	E013 E009	1
+058	math-svd	math-matrix	E025	E025	2
+058	math-svd	math-vector	E025 E004|E026 E016 E001	E025 E004|E026 E016 E001	2
+058	math-svd	math-orthogonality	E026	E026	2
+058	math-svd	math-inner-product	E026 E016	E026 E016	2
+058	math-taylor-expansion	math-derivative	E034	E034	3
+058	math-trace	math-matrix	E015	E015	1
+058	math-trace	math-vector	E015 E004	E015 E004	1
+058	ml-basis-expansion	ml-feature-representation	E080	E080	1
+058	ml-basis-expansion	ml-problem-formulation	E080 E077	E080 E077	1
+058	ml-feature-representation	ml-problem-formulation	E077	E077	9
+058	ml-class-imbalance	ml-supervised-learning	E085	E085	1
+058	ml-class-imbalance	ml-problem-formulation	E085 E075	E085 E075	1
+058	ml-supervised-learning	ml-problem-formulation	E075	E075	26
+058	ml-confusion-matrix	ml-supervised-learning	E357	E357	4
+058	ml-confusion-matrix	ml-problem-formulation	E357 E075	E357 E075	4
+058	ml-cross-validation	ml-train-validation-test	E089	E089	1
+058	ml-cross-validation	ml-problem-formulation	E089 E087	E089 E087	1
+058	ml-train-validation-test	ml-problem-formulation	E087	E087	6
+058	ml-curse-of-dimensionality	ml-feature-representation	E086	E086	1
+058	ml-curse-of-dimensionality	ml-problem-formulation	E086 E077	E086 E077	1
+058	ml-data-leakage	ml-train-validation-test	E088	E088	1
+058	ml-data-leakage	ml-problem-formulation	E088 E087	E088 E087	1
+058	ml-error-analysis	ml-train-validation-test	E358	E358	1
+058	ml-error-analysis	ml-problem-formulation	E358 E087	E358 E087	1
+058	ml-feature-selection	ml-feature-representation	E084	E084	1
+058	ml-feature-selection	ml-problem-formulation	E084 E077	E084 E077	1
+058	ml-generalization-error	ml-loss-function	E096	E096	5
+058	ml-generalization-error	ml-problem-formulation	E096 E091	E096 E091	5
+058	ml-generalization-error	stat-expectation	E097	E097	5
+058	ml-generalization-error	stat-random-variable	E097 E035	E097 E035	5
+058	ml-loss-function	ml-problem-formulation	E091	E091	49
+058	stat-expectation	stat-random-variable	E035	E035	31
+058	ml-hinge-loss	ml-loss-function	E095	E095	2
+058	ml-hinge-loss	ml-problem-formulation	E095 E091	E095 E091	2
+058	ml-hyperparameter-tuning	ml-train-validation-test	E090	E090	1
+058	ml-hyperparameter-tuning	ml-problem-formulation	E090 E087	E090 E087	1
+058	ml-least-squares-loss	ml-loss-function	E092	E092	8
+058	ml-least-squares-loss	ml-problem-formulation	E092 E091	E092 E091	8
+058	ml-logistic-loss	ml-loss-function	E093	E093	4
+058	ml-logistic-loss	ml-problem-formulation	E093 E091	E093 E091	4
+058	ml-missing-imputation	ml-feature-representation	E078	E078	1
+058	ml-missing-imputation	ml-problem-formulation	E078 E077	E078 E077	1
+058	ml-model-comparison	ml-train-validation-test	E101	E101	1
+058	ml-model-comparison	ml-problem-formulation	E101 E087	E101 E087	1
+058	ml-mse-mae-r2	ml-supervised-learning	E356	E356	1
+058	ml-mse-mae-r2	ml-problem-formulation	E356 E075	E356 E075	1
+058	ml-normalization	ml-feature-representation	E081	E081	1
+058	ml-normalization	ml-problem-formulation	E081 E077	E081 E077	1
+058	ml-one-hot-encoding	ml-feature-representation	E079	E079	1
+058	ml-one-hot-encoding	ml-problem-formulation	E079 E077	E079 E077	1
+058	ml-outlier-handling	ml-feature-representation	E083	E083	1
+058	ml-outlier-handling	ml-problem-formulation	E083 E077	E083 E077	1
+058	ml-overfitting-underfitting	ml-generalization-error	E100	E100	3
+058	ml-overfitting-underfitting	ml-loss-function	E100 E096	E100 E096	3
+058	ml-overfitting-underfitting	ml-problem-formulation	E100 E096 E091	E100 E096 E091	3
+058	ml-overfitting-underfitting	stat-expectation	E100 E097	E100 E097	3
+058	ml-overfitting-underfitting	stat-random-variable	E100 E097 E035	E100 E097 E035	3
+058	ml-pr-curve-ap	ml-confusion-matrix	E104	E104	1
+058	ml-pr-curve-ap	ml-supervised-learning	E104 E357	E104 E357	1
+058	ml-pr-curve-ap	ml-problem-formulation	E104 E357 E075	E104 E357 E075	1
+058	ml-precision-recall-f1	ml-confusion-matrix	E102	E102	1
+058	ml-precision-recall-f1	ml-supervised-learning	E102 E357	E102 E357	1
+058	ml-precision-recall-f1	ml-problem-formulation	E102 E357 E075	E102 E357 E075	1
+058	ml-probability-calibration	ml-supervised-learning	E359	E359	1
+058	ml-probability-calibration	ml-problem-formulation	E359 E075	E359 E075	1
+058	ml-probability-calibration	stat-conditional-probability	E360	E360	1
+058	ml-roc-auc	ml-confusion-matrix	E103	E103	1
+058	ml-roc-auc	ml-supervised-learning	E103 E357	E103 E357	1
+058	ml-roc-auc	ml-problem-formulation	E103 E357 E075	E103 E357 E075	1
+058	ml-standardization	ml-feature-representation	E082	E082	1
+058	ml-standardization	ml-problem-formulation	E082 E077	E082 E077	1
+058	ml-structural-risk-minimization	ml-generalization-error	E099	E099	1
+058	ml-structural-risk-minimization	ml-loss-function	E099 E096|E098 E066	E099 E096|E098 E066	1
+058	ml-structural-risk-minimization	ml-problem-formulation	E099 E096 E091|E098 E066 E091	E099 E096 E091|E098 E066 E091	1
+058	ml-structural-risk-minimization	stat-expectation	E099 E097|E098 E065	E099 E097|E098 E065	1
+058	ml-structural-risk-minimization	stat-random-variable	E099 E097 E035|E098 E065 E035	E099 E097 E035|E098 E065 E035	1
+058	ml-structural-risk-minimization	stat-empirical-risk	E098	E098	1
+058	stat-empirical-risk	ml-loss-function	E066	E066	2
+058	stat-empirical-risk	ml-problem-formulation	E066 E091	E066 E091	2
+058	stat-empirical-risk	stat-expectation	E065	E065	2
+058	stat-empirical-risk	stat-random-variable	E065 E035	E065 E035	2
+058	ml-unsupervised-learning	ml-problem-formulation	E076	E076	8
+058	model-adaboost	model-boosting	E181	E181	1
+058	model-adaboost	model-ensemble-learning	E181 E180	E181 E180	1
+058	model-adaboost	ml-supervised-learning	E181 E180 E178	E181 E180 E178	1
+058	model-adaboost	ml-problem-formulation	E181 E180 E178 E075	E181 E180 E178 E075	1
+058	model-boosting	model-ensemble-learning	E180	E180	4
+058	model-boosting	ml-supervised-learning	E180 E178	E180 E178	4
+058	model-boosting	ml-problem-formulation	E180 E178 E075	E180 E178 E075	4
+058	model-ensemble-learning	ml-supervised-learning	E178	E178	9
+058	model-ensemble-learning	ml-problem-formulation	E178 E075	E178 E075	9
+058	model-bagging	model-ensemble-learning	E179	E179	2
+058	model-bagging	ml-supervised-learning	E179 E178	E179 E178	2
+058	model-bagging	ml-problem-formulation	E179 E178 E075	E179 E178 E075	2
+058	model-bayes-decision	ml-loss-function	E452	E452	7
+058	model-bayes-decision	ml-problem-formulation	E452 E091	E452 E091	7
+058	model-bayes-decision	stat-bayes-theorem	E193	E193	7
+058	model-bayes-decision	stat-conditional-probability	E193 E043	E193 E043	7
+058	stat-bayes-theorem	stat-conditional-probability	E043	E043	9
+058	model-bernoulli-naive-bayes	model-naive-bayes	E196	E196	1
+058	model-bernoulli-naive-bayes	model-bayes-decision	E196 E194	E196 E194	1
+058	model-bernoulli-naive-bayes	ml-loss-function	E196 E194 E452	E196 E194 E452	1
+058	model-bernoulli-naive-bayes	ml-problem-formulation	E196 E194 E452 E091	E196 E194 E452 E091	1
+058	model-bernoulli-naive-bayes	stat-bayes-theorem	E196 E194 E193	E196 E194 E193	1
+058	model-bernoulli-naive-bayes	stat-conditional-probability	E196 E195 E040|E196 E194 E193 E043	E196 E195 E040|E196 E194 E193 E043	1
+058	model-bernoulli-naive-bayes	stat-independence	E196 E195	E196 E195	1
+058	model-bernoulli-naive-bayes	stat-bernoulli	E197	E197	1
+058	model-bernoulli-naive-bayes	stat-probability-density-mass	E197 E045	E197 E045	1
+058	model-naive-bayes	model-bayes-decision	E194	E194	4
+058	model-naive-bayes	ml-loss-function	E194 E452	E194 E452	4
+058	model-naive-bayes	ml-problem-formulation	E194 E452 E091	E194 E452 E091	4
+058	model-naive-bayes	stat-bayes-theorem	E194 E193	E194 E193	4
+058	model-naive-bayes	stat-conditional-probability	E195 E040|E194 E193 E043	E195 E040|E194 E193 E043	4
+058	model-naive-bayes	stat-independence	E195	E195	4
+058	stat-independence	stat-conditional-probability	E040	E040	8
+058	stat-bernoulli	stat-probability-density-mass	E045	E045	5
+058	model-boosting-shrinkage	model-gradient-boosting	E184	E184	1
+058	model-boosting-shrinkage	math-gradient	E184 E450	E184 E450	1
+058	model-boosting-shrinkage	math-derivative	E184 E450 E030	E184 E450 E030	1
+058	model-boosting-shrinkage	ml-loss-function	E184 E183	E184 E183	1
+058	model-boosting-shrinkage	ml-problem-formulation	E184 E183 E091|E184 E182 E180 E178 E075	E184 E183 E091|E184 E182 E180 E178 E075	1
+058	model-boosting-shrinkage	model-boosting	E184 E182	E184 E182	1
+058	model-boosting-shrinkage	model-ensemble-learning	E184 E182 E180	E184 E182 E180	1
+058	model-boosting-shrinkage	ml-supervised-learning	E184 E182 E180 E178	E184 E182 E180 E178	1
+058	model-gradient-boosting	math-gradient	E450	E450	2
+058	model-gradient-boosting	math-derivative	E450 E030	E450 E030	2
+058	model-gradient-boosting	ml-loss-function	E183	E183	2
+058	model-gradient-boosting	ml-problem-formulation	E183 E091|E182 E180 E178 E075	E183 E091|E182 E180 E178 E075	2
+058	model-gradient-boosting	model-boosting	E182	E182	2
+058	model-gradient-boosting	model-ensemble-learning	E182 E180	E182 E180	2
+058	model-gradient-boosting	ml-supervised-learning	E182 E180 E178	E182 E180 E178	2
+058	model-cluster-validation	ml-unsupervised-learning	E230	E230	1
+058	model-cluster-validation	ml-problem-formulation	E230 E076	E230 E076	1
+058	model-decision-tree	ml-supervised-learning	E170	E170	7
+058	model-decision-tree	ml-problem-formulation	E170 E075	E170 E075	7
+058	model-elastic-net	model-linear-regression	E145	E145	1
+058	model-elastic-net	math-inner-product	E145 E135	E145 E135	1
+058	model-elastic-net	math-vector	E145 E133|E145 E135 E001|E145 E134 E004|E146 E116 E002|E147 E118 E002	E145 E133|E145 E135 E001|E145 E134 E004|E146 E116 E002|E147 E118 E002	1
+058	model-elastic-net	math-matrix	E145 E134	E145 E134	1
+058	model-elastic-net	ml-least-squares-loss	E145 E136	E145 E136	1
+058	model-elastic-net	ml-loss-function	E145 E136 E092|E145 E137 E107|E146 E115 E114|E147 E117 E114	E145 E136 E092|E145 E137 E107|E146 E115 E114|E147 E117 E114	1
+058	model-elastic-net	ml-problem-formulation	E145 E136 E092 E091|E145 E137 E107 E091|E146 E115 E114 E091|E147 E117 E114 E091	E145 E136 E092 E091|E145 E137 E107 E091|E146 E115 E114 E091|E147 E117 E114 E091	1
+058	model-elastic-net	opt-objective-function	E145 E137	E145 E137	1
+058	model-elastic-net	opt-l1-regularization	E146	E146	1
+058	model-elastic-net	math-norm	E146 E116|E147 E118	E146 E116|E147 E118	1
+058	model-elastic-net	opt-regularization	E146 E115|E147 E117	E146 E115|E147 E117	1
+058	model-elastic-net	opt-l2-regularization	E147	E147	1
+058	model-linear-regression	math-inner-product	E135	E135	6
+058	model-linear-regression	math-vector	E133|E135 E001|E134 E004	E133|E135 E001|E134 E004	6
+058	model-linear-regression	math-matrix	E134	E134	6
+058	model-linear-regression	ml-least-squares-loss	E136	E136	6
+058	model-linear-regression	ml-loss-function	E136 E092|E137 E107	E136 E092|E137 E107	6
+058	model-linear-regression	ml-problem-formulation	E136 E092 E091|E137 E107 E091	E136 E092 E091|E137 E107 E091	6
+058	model-linear-regression	opt-objective-function	E137	E137	6
+058	opt-objective-function	ml-loss-function	E107	E107	22
+058	opt-objective-function	ml-problem-formulation	E107 E091	E107 E091	22
+058	opt-l1-regularization	math-vector	E116 E002	E116 E002	3
+058	opt-l1-regularization	ml-loss-function	E115 E114	E115 E114	3
+058	opt-l1-regularization	ml-problem-formulation	E115 E114 E091	E115 E114 E091	3
+058	opt-l1-regularization	math-norm	E116	E116	3
+058	opt-l1-regularization	opt-regularization	E115	E115	3
+058	opt-regularization	ml-loss-function	E114	E114	9
+058	opt-regularization	ml-problem-formulation	E114 E091	E114 E091	9
+058	opt-l2-regularization	math-vector	E118 E002	E118 E002	5
+058	opt-l2-regularization	ml-loss-function	E117 E114	E117 E114	5
+058	opt-l2-regularization	ml-problem-formulation	E117 E114 E091	E117 E114 E091	5
+058	opt-l2-regularization	math-norm	E118	E118	5
+058	opt-l2-regularization	opt-regularization	E117	E117	5
+058	model-em-algorithm	stat-expectation	E451	E451	3
+058	model-em-algorithm	stat-random-variable	E451 E035	E451 E035	3
+058	model-em-algorithm	stat-likelihood	E227	E227	3
+058	model-em-algorithm	stat-probability-density-mass	E227 E049	E227 E049	3
+058	stat-likelihood	stat-probability-density-mass	E049	E049	9
+058	model-em-local-optimum	model-em-algorithm	E229	E229	1
+058	model-em-local-optimum	stat-expectation	E229 E451	E229 E451	1
+058	model-em-local-optimum	stat-random-variable	E229 E451 E035	E229 E451 E035	1
+058	model-em-local-optimum	stat-likelihood	E229 E227	E229 E227	1
+058	model-em-local-optimum	stat-probability-density-mass	E229 E227 E049	E229 E227 E049	1
+058	model-em-monotonicity	model-em-algorithm	E228	E228	1
+058	model-em-monotonicity	stat-expectation	E228 E451	E228 E451	1
+058	model-em-monotonicity	stat-random-variable	E228 E451 E035	E228 E451 E035	1
+058	model-em-monotonicity	stat-likelihood	E228 E227	E228 E227	1
+058	model-em-monotonicity	stat-probability-density-mass	E228 E227 E049	E228 E227 E049	1
+058	model-ensemble-bias-variance	model-ensemble-learning	E189	E189	1
+058	model-ensemble-bias-variance	ml-supervised-learning	E189 E178	E189 E178	1
+058	model-ensemble-bias-variance	ml-problem-formulation	E189 E178 E075	E189 E178 E075	1
+058	model-ensemble-bias-variance	stat-bias-variance	E190	E190	1
+058	model-ensemble-bias-variance	stat-expectation	E190 E067|E190 E068 E036	E190 E067|E190 E068 E036	1
+058	model-ensemble-bias-variance	stat-random-variable	E190 E067 E035|E190 E068 E036 E035	E190 E067 E035|E190 E068 E036 E035	1
+058	model-ensemble-bias-variance	stat-variance	E190 E068	E190 E068	1
+058	stat-bias-variance	stat-expectation	E067|E068 E036	E067|E068 E036	2
+058	stat-bias-variance	stat-random-variable	E067 E035|E068 E036 E035	E067 E035|E068 E036 E035	2
+058	stat-bias-variance	stat-variance	E068	E068	2
+058	stat-variance	stat-expectation	E036	E036	6
+058	stat-variance	stat-random-variable	E036 E035	E036 E035	6
+058	model-explained-variance	model-pca	E219	E219	1
+058	model-explained-variance	stat-covariance	E219 E212	E219 E212	1
+058	model-explained-variance	stat-expectation	E220 E036|E219 E212 E037	E220 E036|E219 E212 E037	1
+058	model-explained-variance	stat-random-variable	E220 E036 E035|E219 E212 E037 E035	E220 E036 E035|E219 E212 E037 E035	1
+058	model-explained-variance	stat-variance	E220	E220	1
+058	model-pca	stat-covariance	E212	E212	5
+058	model-pca	stat-expectation	E212 E037	E212 E037	5
+058	model-pca	stat-random-variable	E212 E037 E035	E212 E037 E035	5
+058	stat-covariance	stat-expectation	E037	E037	13
+058	stat-covariance	stat-random-variable	E037 E035	E037 E035	13
+058	model-feature-importance	model-decision-tree	E177	E177	1
+058	model-feature-importance	ml-supervised-learning	E177 E170	E177 E170	1
+058	model-feature-importance	ml-problem-formulation	E177 E170 E075	E177 E170 E075	1
+058	model-gaussian-naive-bayes	model-naive-bayes	E198	E198	1
+058	model-gaussian-naive-bayes	model-bayes-decision	E198 E194	E198 E194	1
+058	model-gaussian-naive-bayes	ml-loss-function	E198 E194 E452	E198 E194 E452	1
+058	model-gaussian-naive-bayes	ml-problem-formulation	E198 E194 E452 E091	E198 E194 E452 E091	1
+058	model-gaussian-naive-bayes	stat-bayes-theorem	E198 E194 E193	E198 E194 E193	1
+058	model-gaussian-naive-bayes	stat-conditional-probability	E198 E195 E040|E198 E194 E193 E043	E198 E195 E040|E198 E194 E193 E043	1
+058	model-gaussian-naive-bayes	stat-independence	E198 E195	E198 E195	1
+058	model-gaussian-naive-bayes	stat-gaussian	E199	E199	1
+058	model-gaussian-naive-bayes	stat-probability-density-mass	E199 E046	E199 E046	1
+058	stat-gaussian	stat-probability-density-mass	E046	E046	9
+058	model-generative-discriminative	ml-supervised-learning	E396	E396	1
+058	model-generative-discriminative	ml-problem-formulation	E396 E075	E396 E075	1
+058	model-generative-discriminative	stat-conditional-probability	E397	E397	1
+058	model-gmm	ml-unsupervised-learning	E222	E222	3
+058	model-gmm	ml-problem-formulation	E222 E076	E222 E076	3
+058	model-gmm	stat-multivariate-gaussian	E221	E221	3
+058	model-gmm	math-matrix	E221 E048	E221 E048	3
+058	model-gmm	math-vector	E221 E048 E004	E221 E048 E004	3
+058	model-gmm	stat-covariance	E221 E448	E221 E448	3
+058	model-gmm	stat-expectation	E221 E448 E037	E221 E448 E037	3
+058	model-gmm	stat-random-variable	E221 E448 E037 E035	E221 E448 E037 E035	3
+058	model-gmm	stat-gaussian	E221 E047	E221 E047	3
+058	model-gmm	stat-probability-density-mass	E221 E047 E046	E221 E047 E046	3
+058	stat-multivariate-gaussian	math-matrix	E048	E048	6
+058	stat-multivariate-gaussian	math-vector	E048 E004	E048 E004	6
+058	stat-multivariate-gaussian	stat-covariance	E448	E448	6
+058	stat-multivariate-gaussian	stat-expectation	E448 E037	E448 E037	6
+058	stat-multivariate-gaussian	stat-random-variable	E448 E037 E035	E448 E037 E035	6
+058	stat-multivariate-gaussian	stat-gaussian	E047	E047	6
+058	stat-multivariate-gaussian	stat-probability-density-mass	E047 E046	E047 E046	6
+058	model-gmm-covariance	model-gmm	E225	E225	1
+058	model-gmm-covariance	ml-unsupervised-learning	E225 E222	E225 E222	1
+058	model-gmm-covariance	ml-problem-formulation	E225 E222 E076	E225 E222 E076	1
+058	model-gmm-covariance	stat-multivariate-gaussian	E225 E221	E225 E221	1
+058	model-gmm-covariance	math-matrix	E225 E221 E048	E225 E221 E048	1
+058	model-gmm-covariance	math-vector	E225 E221 E048 E004	E225 E221 E048 E004	1
+058	model-gmm-covariance	stat-covariance	E226|E225 E221 E448	E226|E225 E221 E448	1
+058	model-gmm-covariance	stat-expectation	E226 E037|E225 E221 E448 E037	E226 E037|E225 E221 E448 E037	1
+058	model-gmm-covariance	stat-random-variable	E226 E037 E035|E225 E221 E448 E037 E035	E226 E037 E035|E225 E221 E448 E037 E035	1
+058	model-gmm-covariance	stat-gaussian	E225 E221 E047	E225 E221 E047	1
+058	model-gmm-covariance	stat-probability-density-mass	E225 E221 E047 E046	E225 E221 E047 E046	1
+058	model-gmm-likelihood	model-gmm	E223	E223	1
+058	model-gmm-likelihood	ml-unsupervised-learning	E223 E222	E223 E222	1
+058	model-gmm-likelihood	ml-problem-formulation	E223 E222 E076	E223 E222 E076	1
+058	model-gmm-likelihood	stat-multivariate-gaussian	E223 E221	E223 E221	1
+058	model-gmm-likelihood	math-matrix	E223 E221 E048	E223 E221 E048	1
+058	model-gmm-likelihood	math-vector	E223 E221 E048 E004	E223 E221 E048 E004	1
+058	model-gmm-likelihood	stat-covariance	E223 E221 E448	E223 E221 E448	1
+058	model-gmm-likelihood	stat-expectation	E223 E221 E448 E037	E223 E221 E448 E037	1
+058	model-gmm-likelihood	stat-random-variable	E223 E221 E448 E037 E035	E223 E221 E448 E037 E035	1
+058	model-gmm-likelihood	stat-gaussian	E223 E221 E047	E223 E221 E047	1
+058	model-gmm-likelihood	stat-probability-density-mass	E224 E049|E223 E221 E047 E046	E224 E049|E223 E221 E047 E046	1
+058	model-gmm-likelihood	stat-likelihood	E224	E224	1
+058	model-hard-margin-svm	model-support-vector-machine	E160	E160	1
+058	model-hard-margin-svm	opt-constrained-optimization	E160 E158	E160 E158	1
+058	model-hard-margin-svm	opt-objective-function	E160 E158 E108	E160 E158 E108	1
+058	model-hard-margin-svm	ml-loss-function	E160 E158 E108 E107	E160 E158 E108 E107	1
+058	model-hard-margin-svm	ml-problem-formulation	E160 E158 E108 E107 E091	E160 E158 E108 E107 E091	1
+058	model-hard-margin-svm	model-svm-margin	E401	E401	1
+058	model-hard-margin-svm	math-distance	E401 E155	E401 E155	1
+058	model-hard-margin-svm	math-norm	E401 E156	E401 E156	1
+058	model-hard-margin-svm	math-vector	E401 E156 E002	E401 E156 E002	1
+058	model-support-vector-machine	opt-constrained-optimization	E158	E158	3
+058	model-support-vector-machine	opt-objective-function	E158 E108	E158 E108	3
+058	model-support-vector-machine	ml-loss-function	E158 E108 E107	E158 E108 E107	3
+058	model-support-vector-machine	ml-problem-formulation	E158 E108 E107 E091	E158 E108 E107 E091	3
+058	opt-constrained-optimization	opt-objective-function	E108	E108	7
+058	opt-constrained-optimization	ml-loss-function	E108 E107	E108 E107	7
+058	opt-constrained-optimization	ml-problem-formulation	E108 E107 E091	E108 E107 E091	7
+058	model-svm-margin	math-distance	E155	E155	4
+058	model-svm-margin	math-norm	E156	E156	4
+058	model-svm-margin	math-vector	E156 E002	E156 E002	4
+058	model-kernel-ridge	model-kernel-trick	E168	E168	1
+058	model-kernel-ridge	math-inner-product	E168 E164|E167 E141 E135	E168 E164|E167 E141 E135	1
+058	model-kernel-ridge	math-vector	E168 E164 E001|E167 E141 E135 E001|E167 E141 E134 E004|E167 E141 E133|E167 E142 E118 E002	E168 E164 E001|E167 E141 E135 E001|E167 E141 E134 E004|E167 E141 E133|E167 E142 E118 E002	1
+058	model-kernel-ridge	model-ridge-regression	E167	E167	1
+058	model-kernel-ridge	model-linear-regression	E167 E141	E167 E141	1
+058	model-kernel-ridge	math-matrix	E167 E141 E134	E167 E141 E134	1
+058	model-kernel-ridge	ml-least-squares-loss	E167 E141 E136	E167 E141 E136	1
+058	model-kernel-ridge	ml-loss-function	E167 E141 E136 E092|E167 E141 E137 E107|E167 E142 E117 E114	E167 E141 E136 E092|E167 E141 E137 E107|E167 E142 E117 E114	1
+058	model-kernel-ridge	ml-problem-formulation	E167 E141 E136 E092 E091|E167 E141 E137 E107 E091|E167 E142 E117 E114 E091	E167 E141 E136 E092 E091|E167 E141 E137 E107 E091|E167 E142 E117 E114 E091	1
+058	model-kernel-ridge	opt-objective-function	E167 E141 E137	E167 E141 E137	1
+058	model-kernel-ridge	opt-l2-regularization	E167 E142	E167 E142	1
+058	model-kernel-ridge	math-norm	E167 E142 E118	E167 E142 E118	1
+058	model-kernel-ridge	opt-regularization	E167 E142 E117	E167 E142 E117	1
+058	model-kernel-trick	math-inner-product	E164	E164	4
+058	model-kernel-trick	math-vector	E164 E001	E164 E001	4
+058	model-ridge-regression	math-inner-product	E141 E135	E141 E135	2
+058	model-ridge-regression	math-vector	E141 E133|E141 E135 E001|E141 E134 E004|E142 E118 E002	E141 E133|E141 E135 E001|E141 E134 E004|E142 E118 E002	2
+058	model-ridge-regression	model-linear-regression	E141	E141	2
+058	model-ridge-regression	math-matrix	E141 E134	E141 E134	2
+058	model-ridge-regression	ml-least-squares-loss	E141 E136	E141 E136	2
+058	model-ridge-regression	ml-loss-function	E141 E136 E092|E141 E137 E107|E142 E117 E114	E141 E136 E092|E141 E137 E107|E142 E117 E114	2
+058	model-ridge-regression	ml-problem-formulation	E141 E136 E092 E091|E141 E137 E107 E091|E142 E117 E114 E091	E141 E136 E092 E091|E141 E137 E107 E091|E142 E117 E114 E091	2
+058	model-ridge-regression	opt-objective-function	E141 E137	E141 E137	2
+058	model-ridge-regression	opt-l2-regularization	E142	E142	2
+058	model-ridge-regression	math-norm	E142 E118	E142 E118	2
+058	model-ridge-regression	opt-regularization	E142 E117	E142 E117	2
+058	model-kmeans	math-distance	E208	E208	3
+058	model-kmeans	ml-unsupervised-learning	E209	E209	3
+058	model-kmeans	ml-problem-formulation	E209 E076	E209 E076	3
+058	model-kmeans-inertia	math-distance	E361|E210 E208	E361|E210 E208	1
+058	model-kmeans-inertia	model-kmeans	E210	E210	1
+058	model-kmeans-inertia	ml-unsupervised-learning	E210 E209	E210 E209	1
+058	model-kmeans-inertia	ml-problem-formulation	E210 E209 E076	E210 E209 E076	1
+058	model-kmeans-initialization	model-kmeans	E211	E211	1
+058	model-kmeans-initialization	math-distance	E211 E208	E211 E208	1
+058	model-kmeans-initialization	ml-unsupervised-learning	E211 E209	E211 E209	1
+058	model-kmeans-initialization	ml-problem-formulation	E211 E209 E076	E211 E209 E076	1
+058	model-knn	math-distance	E191	E191	1
+058	model-knn	ml-supervised-learning	E192	E192	1
+058	model-knn	ml-problem-formulation	E192 E075	E192 E075	1
+058	model-lasso-regression	model-linear-regression	E143	E143	1
+058	model-lasso-regression	math-inner-product	E143 E135	E143 E135	1
+058	model-lasso-regression	math-vector	E143 E133|E143 E135 E001|E143 E134 E004|E144 E116 E002	E143 E133|E143 E135 E001|E143 E134 E004|E144 E116 E002	1
+058	model-lasso-regression	math-matrix	E143 E134	E143 E134	1
+058	model-lasso-regression	ml-least-squares-loss	E143 E136	E143 E136	1
+058	model-lasso-regression	ml-loss-function	E143 E136 E092|E143 E137 E107|E144 E115 E114	E143 E136 E092|E143 E137 E107|E144 E115 E114	1
+058	model-lasso-regression	ml-problem-formulation	E143 E136 E092 E091|E143 E137 E107 E091|E144 E115 E114 E091	E143 E136 E092 E091|E143 E137 E107 E091|E144 E115 E114 E091	1
+058	model-lasso-regression	opt-objective-function	E143 E137	E143 E137	1
+058	model-lasso-regression	opt-l1-regularization	E144	E144	1
+058	model-lasso-regression	math-norm	E144 E116	E144 E116	1
+058	model-lasso-regression	opt-regularization	E144 E115	E144 E115	1
+058	model-lda	model-bayes-decision	E202	E202	1
+058	model-lda	ml-loss-function	E202 E452	E202 E452	1
+058	model-lda	ml-problem-formulation	E202 E452 E091	E202 E452 E091	1
+058	model-lda	stat-bayes-theorem	E202 E193	E202 E193	1
+058	model-lda	stat-conditional-probability	E202 E193 E043	E202 E193 E043	1
+058	model-lda	stat-covariance	E204|E203 E448	E204|E203 E448	1
+058	model-lda	stat-expectation	E204 E037|E203 E448 E037	E204 E037|E203 E448 E037	1
+058	model-lda	stat-random-variable	E204 E037 E035|E203 E448 E037 E035	E204 E037 E035|E203 E448 E037 E035	1
+058	model-lda	stat-multivariate-gaussian	E203	E203	1
+058	model-lda	math-matrix	E203 E048	E203 E048	1
+058	model-lda	math-vector	E203 E048 E004	E203 E048 E004	1
+058	model-lda	stat-gaussian	E203 E047	E203 E047	1
+058	model-lda	stat-probability-density-mass	E203 E047 E046	E203 E047 E046	1
+058	model-logistic-likelihood	model-logistic-regression	E150	E150	1
+058	model-logistic-likelihood	ml-logistic-loss	E150 E149	E150 E149	1
+058	model-logistic-likelihood	ml-loss-function	E150 E149 E093	E150 E149 E093	1
+058	model-logistic-likelihood	ml-problem-formulation	E150 E149 E093 E091	E150 E149 E093 E091	1
+058	model-logistic-likelihood	stat-bernoulli	E150 E148	E150 E148	1
+058	model-logistic-likelihood	stat-probability-density-mass	E151 E049|E150 E148 E045|E428 E050 E049	E151 E049|E150 E148 E045|E428 E050 E049	1
+058	model-logistic-likelihood	stat-likelihood	E151|E428 E050	E151|E428 E050	1
+058	model-logistic-likelihood	stat-mle	E428	E428	1
+058	model-logistic-regression	ml-logistic-loss	E149	E149	3
+058	model-logistic-regression	ml-loss-function	E149 E093	E149 E093	3
+058	model-logistic-regression	ml-problem-formulation	E149 E093 E091	E149 E093 E091	3
+058	model-logistic-regression	stat-bernoulli	E148	E148	3
+058	model-logistic-regression	stat-probability-density-mass	E148 E045	E148 E045	3
+058	stat-mle	stat-probability-density-mass	E050 E049	E050 E049	2
+058	stat-mle	stat-likelihood	E050	E050	2
+058	model-multiclass-strategy	ml-supervised-learning	E152	E152	1
+058	model-multiclass-strategy	ml-problem-formulation	E152 E075	E152 E075	1
+058	model-multinomial-naive-bayes	model-naive-bayes	E200	E200	1
+058	model-multinomial-naive-bayes	model-bayes-decision	E200 E194	E200 E194	1
+058	model-multinomial-naive-bayes	ml-loss-function	E200 E194 E452	E200 E194 E452	1
+058	model-multinomial-naive-bayes	ml-problem-formulation	E200 E194 E452 E091	E200 E194 E452 E091	1
+058	model-multinomial-naive-bayes	stat-bayes-theorem	E200 E194 E193	E200 E194 E193	1
+058	model-multinomial-naive-bayes	stat-conditional-probability	E200 E195 E040|E200 E194 E193 E043	E200 E195 E040|E200 E194 E193 E043	1
+058	model-multinomial-naive-bayes	stat-independence	E200 E195	E200 E195	1
+058	model-multinomial-naive-bayes	stat-probability-density-mass	E201	E201	1
+058	model-normal-equation	math-matrix-inverse	E139	E139	1
+058	model-normal-equation	math-matrix	E139 E010|E139 E011 E008|E138 E134	E139 E010|E139 E011 E008|E138 E134	1
+058	model-normal-equation	math-vector	E138 E133|E139 E010 E004|E139 E011 E009 E005|E139 E011 E008 E004|E138 E135 E001|E138 E134 E004	E138 E133|E139 E010 E004|E139 E011 E009 E005|E139 E011 E008 E004|E138 E135 E001|E138 E134 E004	1
+058	model-normal-equation	math-rank	E139 E011	E139 E011	1
+058	model-normal-equation	math-linear-independence	E139 E011 E009	E139 E011 E009	1
+058	model-normal-equation	ml-least-squares-loss	E140|E138 E136	E140|E138 E136	1
+058	model-normal-equation	ml-loss-function	E140 E092|E138 E136 E092|E138 E137 E107	E140 E092|E138 E136 E092|E138 E137 E107	1
+058	model-normal-equation	ml-problem-formulation	E140 E092 E091|E138 E136 E092 E091|E138 E137 E107 E091	E140 E092 E091|E138 E136 E092 E091|E138 E137 E107 E091	1
+058	model-normal-equation	model-linear-regression	E138	E138	1
+058	model-normal-equation	math-inner-product	E138 E135	E138 E135	1
+058	model-normal-equation	opt-objective-function	E138 E137	E138 E137	1
+058	model-pca-covariance	math-eigendecomposition	E213	E213	1
+058	model-pca-covariance	math-eigenvalue	E213 E023	E213 E023	1
+058	model-pca-covariance	math-matrix	E213 E023 E022	E213 E023 E022	1
+058	model-pca-covariance	math-vector	E213 E023 E022 E004	E213 E023 E022 E004	1
+058	model-pca-covariance	model-pca	E214	E214	1
+058	model-pca-covariance	stat-covariance	E215|E214 E212	E215|E214 E212	1
+058	model-pca-covariance	stat-expectation	E215 E037|E214 E212 E037	E215 E037|E214 E212 E037	1
+058	model-pca-covariance	stat-random-variable	E215 E037 E035|E214 E212 E037 E035	E215 E037 E035|E214 E212 E037 E035	1
+058	model-pca-reconstruction	math-norm	E363	E363	1
+058	model-pca-reconstruction	math-vector	E363 E002|E362 E017 E001|E362 E018 E016 E001	E363 E002|E362 E017 E001|E362 E018 E016 E001	1
+058	model-pca-reconstruction	math-projection	E362	E362	1
+058	model-pca-reconstruction	math-inner-product	E362 E017|E362 E018 E016	E362 E017|E362 E018 E016	1
+058	model-pca-reconstruction	math-orthogonality	E362 E018	E362 E018	1
+058	model-pca-reconstruction	model-pca	E218	E218	1
+058	model-pca-reconstruction	stat-covariance	E218 E212	E218 E212	1
+058	model-pca-reconstruction	stat-expectation	E218 E212 E037	E218 E212 E037	1
+058	model-pca-reconstruction	stat-random-variable	E218 E212 E037 E035	E218 E212 E037 E035	1
+058	model-pca-svd	math-svd	E217	E217	1
+058	model-pca-svd	math-matrix	E217 E025	E217 E025	1
+058	model-pca-svd	math-vector	E217 E025 E004|E217 E026 E016 E001	E217 E025 E004|E217 E026 E016 E001	1
+058	model-pca-svd	math-orthogonality	E217 E026	E217 E026	1
+058	model-pca-svd	math-inner-product	E217 E026 E016	E217 E026 E016	1
+058	model-pca-svd	model-pca	E216	E216	1
+058	model-pca-svd	stat-covariance	E216 E212	E216 E212	1
+058	model-pca-svd	stat-expectation	E216 E212 E037	E216 E212 E037	1
+058	model-pca-svd	stat-random-variable	E216 E212 E037 E035	E216 E212 E037 E035	1
+058	model-polynomial-kernel	model-kernel-trick	E166	E166	1
+058	model-polynomial-kernel	math-inner-product	E166 E164	E166 E164	1
+058	model-polynomial-kernel	math-vector	E166 E164 E001	E166 E164 E001	1
+058	model-qda	model-bayes-decision	E205	E205	1
+058	model-qda	ml-loss-function	E205 E452	E205 E452	1
+058	model-qda	ml-problem-formulation	E205 E452 E091	E205 E452 E091	1
+058	model-qda	stat-bayes-theorem	E205 E193	E205 E193	1
+058	model-qda	stat-conditional-probability	E205 E193 E043	E205 E193 E043	1
+058	model-qda	stat-covariance	E207|E206 E448	E207|E206 E448	1
+058	model-qda	stat-expectation	E207 E037|E206 E448 E037	E207 E037|E206 E448 E037	1
+058	model-qda	stat-random-variable	E207 E037 E035|E206 E448 E037 E035	E207 E037 E035|E206 E448 E037 E035	1
+058	model-qda	stat-multivariate-gaussian	E206	E206	1
+058	model-qda	math-matrix	E206 E048	E206 E048	1
+058	model-qda	math-vector	E206 E048 E004	E206 E048 E004	1
+058	model-qda	stat-gaussian	E206 E047	E206 E047	1
+058	model-qda	stat-probability-density-mass	E206 E047 E046	E206 E047 E046	1
+058	model-random-forest	model-bagging	E187	E187	1
+058	model-random-forest	model-ensemble-learning	E187 E179|E188 E185	E187 E179|E188 E185	1
+058	model-random-forest	ml-supervised-learning	E186 E170|E187 E179 E178|E188 E185 E178	E186 E170|E187 E179 E178|E188 E185 E178	1
+058	model-random-forest	ml-problem-formulation	E186 E170 E075|E187 E179 E178 E075|E188 E185 E178 E075	E186 E170 E075|E187 E179 E178 E075|E188 E185 E178 E075	1
+058	model-random-forest	model-decision-tree	E186	E186	1
+058	model-random-forest	model-random-subspace	E188	E188	1
+058	model-random-subspace	model-ensemble-learning	E185	E185	2
+058	model-random-subspace	ml-supervised-learning	E185 E178	E185 E178	2
+058	model-random-subspace	ml-problem-formulation	E185 E178 E075	E185 E178 E075	2
+058	model-rbf-kernel	model-kernel-trick	E165	E165	1
+058	model-rbf-kernel	math-inner-product	E165 E164	E165 E164	1
+058	model-rbf-kernel	math-vector	E165 E164 E001	E165 E164 E001	1
+058	model-regression-tree-split	ml-least-squares-loss	E172	E172	1
+058	model-regression-tree-split	ml-loss-function	E172 E092	E172 E092	1
+058	model-regression-tree-split	ml-problem-formulation	E172 E092 E091|E171 E170 E075	E172 E092 E091|E171 E170 E075	1
+058	model-regression-tree-split	model-decision-tree	E171	E171	1
+058	model-regression-tree-split	ml-supervised-learning	E171 E170	E171 E170	1
+058	model-soft-margin-svm	ml-hinge-loss	E162	E162	1
+058	model-soft-margin-svm	ml-loss-function	E162 E095|E161 E158 E108 E107|E163 E117 E114	E162 E095|E161 E158 E108 E107|E163 E117 E114	1
+058	model-soft-margin-svm	ml-problem-formulation	E162 E095 E091|E161 E158 E108 E107 E091|E163 E117 E114 E091	E162 E095 E091|E161 E158 E108 E107 E091|E163 E117 E114 E091	1
+058	model-soft-margin-svm	model-support-vector-machine	E161	E161	1
+058	model-soft-margin-svm	opt-constrained-optimization	E161 E158	E161 E158	1
+058	model-soft-margin-svm	opt-objective-function	E161 E158 E108	E161 E158 E108	1
+058	model-soft-margin-svm	model-svm-margin	E402	E402	1
+058	model-soft-margin-svm	math-distance	E402 E155	E402 E155	1
+058	model-soft-margin-svm	math-norm	E402 E156|E163 E118	E402 E156|E163 E118	1
+058	model-soft-margin-svm	math-vector	E402 E156 E002|E163 E118 E002	E402 E156 E002|E163 E118 E002	1
+058	model-soft-margin-svm	opt-l2-regularization	E163	E163	1
+058	model-soft-margin-svm	opt-regularization	E163 E117	E163 E117	1
+058	model-softmax-regression	model-logistic-regression	E398	E398	1
+058	model-softmax-regression	ml-logistic-loss	E398 E149	E398 E149	1
+058	model-softmax-regression	ml-loss-function	E398 E149 E093	E398 E149 E093	1
+058	model-softmax-regression	ml-problem-formulation	E398 E149 E093 E091	E398 E149 E093 E091	1
+058	model-softmax-regression	stat-bernoulli	E398 E148	E398 E148	1
+058	model-softmax-regression	stat-probability-density-mass	E398 E148 E045|E153 E053 E052	E398 E148 E045|E153 E053 E052	1
+058	model-softmax-regression	stat-cross-entropy	E153	E153	1
+058	model-softmax-regression	stat-entropy	E153 E053	E153 E053	1
+058	model-softmax-regression	stat-expectation	E153 E054	E153 E054	1
+058	model-softmax-regression	stat-random-variable	E153 E054 E035	E153 E054 E035	1
+058	stat-cross-entropy	stat-probability-density-mass	E053 E052	E053 E052	2
+058	stat-cross-entropy	stat-entropy	E053	E053	2
+058	stat-cross-entropy	stat-expectation	E054	E054	2
+058	stat-cross-entropy	stat-random-variable	E054 E035	E054 E035	2
+058	stat-entropy	stat-probability-density-mass	E052	E052	5
+058	model-support-vectors	model-svm-margin	E157	E157	1
+058	model-support-vectors	math-distance	E157 E155	E157 E155	1
+058	model-support-vectors	math-norm	E157 E156	E157 E156	1
+058	model-support-vectors	math-vector	E157 E156 E002	E157 E156 E002	1
+058	model-tree-entropy	model-decision-tree	E395	E395	1
+058	model-tree-entropy	ml-supervised-learning	E395 E170	E395 E170	1
+058	model-tree-entropy	ml-problem-formulation	E395 E170 E075	E395 E170 E075	1
+058	model-tree-entropy	stat-entropy	E169	E169	1
+058	model-tree-entropy	stat-probability-density-mass	E169 E052	E169 E052	1
+058	model-tree-overfitting	ml-overfitting-underfitting	E176	E176	1
+058	model-tree-overfitting	ml-generalization-error	E176 E100	E176 E100	1
+058	model-tree-overfitting	ml-loss-function	E176 E100 E096	E176 E100 E096	1
+058	model-tree-overfitting	ml-problem-formulation	E175 E170 E075|E176 E100 E096 E091	E175 E170 E075|E176 E100 E096 E091	1
+058	model-tree-overfitting	stat-expectation	E176 E100 E097	E176 E100 E097	1
+058	model-tree-overfitting	stat-random-variable	E176 E100 E097 E035	E176 E100 E097 E035	1
+058	model-tree-overfitting	model-decision-tree	E175	E175	1
+058	model-tree-overfitting	ml-supervised-learning	E175 E170	E175 E170	1
+058	model-tree-pruning	ml-overfitting-underfitting	E174	E174	1
+058	model-tree-pruning	ml-generalization-error	E174 E100	E174 E100	1
+058	model-tree-pruning	ml-loss-function	E174 E100 E096	E174 E100 E096	1
+058	model-tree-pruning	ml-problem-formulation	E173 E170 E075|E174 E100 E096 E091	E173 E170 E075|E174 E100 E096 E091	1
+058	model-tree-pruning	stat-expectation	E174 E100 E097	E174 E100 E097	1
+058	model-tree-pruning	stat-random-variable	E174 E100 E097 E035	E174 E100 E097 E035	1
+058	model-tree-pruning	model-decision-tree	E173	E173	1
+058	model-tree-pruning	ml-supervised-learning	E173 E170	E173 E170	1
+058	opt-convex-function	opt-convex-set	E105	E105	2
+058	opt-coordinate-descent	opt-objective-function	E125	E125	1
+058	opt-coordinate-descent	ml-loss-function	E125 E107	E125 E107	1
+058	opt-coordinate-descent	ml-problem-formulation	E125 E107 E091	E125 E107 E091	1
+058	opt-duality	opt-constrained-optimization	E110|E111 E109	E110|E111 E109	1
+058	opt-duality	opt-objective-function	E110 E108|E111 E109 E108	E110 E108|E111 E109 E108	1
+058	opt-duality	ml-loss-function	E110 E108 E107|E111 E109 E108 E107	E110 E108 E107|E111 E109 E108 E107	1
+058	opt-duality	ml-problem-formulation	E110 E108 E107 E091|E111 E109 E108 E107 E091	E110 E108 E107 E091|E111 E109 E108 E107 E091	1
+058	opt-duality	opt-lagrange-multiplier	E111	E111	1
+058	opt-lagrange-multiplier	opt-constrained-optimization	E109	E109	3
+058	opt-lagrange-multiplier	opt-objective-function	E109 E108	E109 E108	3
+058	opt-lagrange-multiplier	ml-loss-function	E109 E108 E107	E109 E108 E107	3
+058	opt-lagrange-multiplier	ml-problem-formulation	E109 E108 E107 E091	E109 E108 E107 E091	3
+058	opt-gradient-descent	math-gradient	E120	E120	5
+058	opt-gradient-descent	math-derivative	E120 E030	E120 E030	5
+058	opt-gradient-descent	opt-objective-function	E121	E121	5
+058	opt-gradient-descent	ml-loss-function	E121 E107	E121 E107	5
+058	opt-gradient-descent	ml-problem-formulation	E121 E107 E091	E121 E107 E091	5
+058	opt-kkt	opt-constrained-optimization	E113|E112 E109	E113|E112 E109	1
+058	opt-kkt	opt-objective-function	E113 E108|E112 E109 E108	E113 E108|E112 E109 E108	1
+058	opt-kkt	ml-loss-function	E113 E108 E107|E112 E109 E108 E107	E113 E108 E107|E112 E109 E108 E107	1
+058	opt-kkt	ml-problem-formulation	E113 E108 E107 E091|E112 E109 E108 E107 E091	E113 E108 E107 E091|E112 E109 E108 E107 E091	1
+058	opt-kkt	opt-lagrange-multiplier	E112	E112	1
+058	opt-mini-batch	opt-stochastic-gradient	E123	E123	1
+058	opt-mini-batch	opt-gradient-descent	E123 E122	E123 E122	1
+058	opt-mini-batch	math-gradient	E123 E122 E120	E123 E122 E120	1
+058	opt-mini-batch	math-derivative	E123 E122 E120 E030	E123 E122 E120 E030	1
+058	opt-mini-batch	opt-objective-function	E123 E122 E121	E123 E122 E121	1
+058	opt-mini-batch	ml-loss-function	E123 E122 E121 E107	E123 E122 E121 E107	1
+058	opt-mini-batch	ml-problem-formulation	E123 E122 E121 E107 E091	E123 E122 E121 E107 E091	1
+058	opt-stochastic-gradient	opt-gradient-descent	E122	E122	2
+058	opt-stochastic-gradient	math-gradient	E122 E120	E122 E120	2
+058	opt-stochastic-gradient	math-derivative	E122 E120 E030	E122 E120 E030	2
+058	opt-stochastic-gradient	opt-objective-function	E122 E121	E122 E121	2
+058	opt-stochastic-gradient	ml-loss-function	E122 E121 E107	E122 E121 E107	2
+058	opt-stochastic-gradient	ml-problem-formulation	E122 E121 E107 E091	E122 E121 E107 E091	2
+058	opt-momentum	opt-gradient-descent	E124	E124	1
+058	opt-momentum	math-gradient	E124 E120	E124 E120	1
+058	opt-momentum	math-derivative	E124 E120 E030	E124 E120 E030	1
+058	opt-momentum	opt-objective-function	E124 E121	E124 E121	1
+058	opt-momentum	ml-loss-function	E124 E121 E107	E124 E121 E107	1
+058	opt-momentum	ml-problem-formulation	E124 E121 E107 E091	E124 E121 E107 E091	1
+058	opt-newton-method	math-gradient	E126|E127 E031	E126|E127 E031	2
+058	opt-newton-method	math-derivative	E126 E030|E127 E032|E127 E031 E030|E128 E034	E126 E030|E127 E032|E127 E031 E030|E128 E034	2
+058	opt-newton-method	math-hessian	E127	E127	2
+058	opt-newton-method	math-taylor-expansion	E128	E128	2
+058	opt-newton-method	opt-objective-function	E129	E129	2
+058	opt-newton-method	ml-loss-function	E129 E107	E129 E107	2
+058	opt-newton-method	ml-problem-formulation	E129 E107 E091	E129 E107 E091	2
+058	opt-proximal-gradient	opt-gradient-descent	E131	E131	1
+058	opt-proximal-gradient	math-gradient	E131 E120	E131 E120	1
+058	opt-proximal-gradient	math-derivative	E131 E120 E030	E131 E120 E030	1
+058	opt-proximal-gradient	opt-objective-function	E132|E131 E121	E132|E131 E121	1
+058	opt-proximal-gradient	ml-loss-function	E132 E107|E131 E121 E107	E132 E107|E131 E121 E107	1
+058	opt-proximal-gradient	ml-problem-formulation	E132 E107 E091|E131 E121 E107 E091	E132 E107 E091|E131 E121 E107 E091	1
+058	opt-quasi-newton	opt-newton-method	E130	E130	1
+058	opt-quasi-newton	math-gradient	E130 E126|E130 E127 E031	E130 E126|E130 E127 E031	1
+058	opt-quasi-newton	math-derivative	E130 E126 E030|E130 E127 E032|E130 E127 E031 E030|E130 E128 E034	E130 E126 E030|E130 E127 E032|E130 E127 E031 E030|E130 E128 E034	1
+058	opt-quasi-newton	math-hessian	E130 E127	E130 E127	1
+058	opt-quasi-newton	math-taylor-expansion	E130 E128	E130 E128	1
+058	opt-quasi-newton	opt-objective-function	E130 E129	E130 E129	1
+058	opt-quasi-newton	ml-loss-function	E130 E129 E107	E130 E129 E107	1
+058	opt-quasi-newton	ml-problem-formulation	E130 E129 E107 E091	E130 E129 E107 E091	1
+058	opt-regularization-path	opt-regularization	E119	E119	1
+058	opt-regularization-path	ml-loss-function	E119 E114	E119 E114	1
+058	opt-regularization-path	ml-problem-formulation	E119 E114 E091	E119 E114 E091	1
+058	opt-strong-convexity	opt-convex-function	E106	E106	1
+058	opt-strong-convexity	opt-convex-set	E106 E105	E106 E105	1
+058	stat-central-limit-theorem	stat-expectation	E072|E073 E036	E072|E073 E036	1
+058	stat-central-limit-theorem	stat-random-variable	E072 E035|E073 E036 E035	E072 E035|E073 E036 E035	1
+058	stat-central-limit-theorem	stat-gaussian	E449	E449	1
+058	stat-central-limit-theorem	stat-probability-density-mass	E449 E046	E449 E046	1
+058	stat-central-limit-theorem	stat-iid	E071	E071	1
+058	stat-central-limit-theorem	stat-independence	E071 E041	E071 E041	1
+058	stat-central-limit-theorem	stat-conditional-probability	E071 E041 E040	E071 E041 E040	1
+058	stat-central-limit-theorem	stat-sampling	E071 E042	E071 E042	1
+058	stat-central-limit-theorem	stat-variance	E073	E073	1
+058	stat-iid	stat-independence	E041	E041	3
+058	stat-iid	stat-conditional-probability	E041 E040	E041 E040	3
+058	stat-iid	stat-sampling	E042	E042	3
+058	stat-confidence-interval	stat-sampling	E061	E061	1
+058	stat-correlation	stat-covariance	E038	E038	1
+058	stat-correlation	stat-expectation	E038 E037|E039 E036	E038 E037|E039 E036	1
+058	stat-correlation	stat-random-variable	E038 E037 E035|E039 E036 E035	E038 E037 E035|E039 E036 E035	1
+058	stat-correlation	stat-variance	E039	E039	1
+058	stat-exponential-family	stat-likelihood	E058	E058	1
+058	stat-exponential-family	stat-probability-density-mass	E057|E058 E049	E057|E058 E049	1
+058	stat-hypothesis-test	stat-probability-density-mass	E064	E064	1
+058	stat-hypothesis-test	stat-sampling	E063	E063	1
+058	stat-kl-divergence	stat-entropy	E055	E055	1
+058	stat-kl-divergence	stat-probability-density-mass	E055 E052	E055 E052	1
+058	stat-kl-divergence	stat-expectation	E056	E056	1
+058	stat-kl-divergence	stat-random-variable	E056 E035	E056 E035	1
+058	stat-laplace-smoothing	stat-probability-density-mass	E074	E074	1
+058	stat-law-large-numbers	stat-expectation	E070	E070	1
+058	stat-law-large-numbers	stat-random-variable	E070 E035	E070 E035	1
+058	stat-law-large-numbers	stat-iid	E069	E069	1
+058	stat-law-large-numbers	stat-independence	E069 E041	E069 E041	1
+058	stat-law-large-numbers	stat-conditional-probability	E069 E041 E040	E069 E041 E040	1
+058	stat-law-large-numbers	stat-sampling	E069 E042	E069 E042	1
+058	stat-law-total-probability	stat-conditional-probability	E044	E044	1
+058	stat-map	stat-bayes-theorem	E051	E051	1
+058	stat-map	stat-conditional-probability	E051 E043	E051 E043	1
+058	stat-map	stat-likelihood	E399	E399	1
+058	stat-map	stat-probability-density-mass	E399 E049	E399 E049	1
+058	stat-multicollinearity	math-linear-independence	E059	E059	1
+058	stat-multicollinearity	math-vector	E059 E005	E059 E005	1
+059	math-derivative	math-chain-rule	E479	E479	1
+059	math-derivative	math-gradient	E480	E480	1
+059	math-derivative	math-hessian	E482|E480 E481	E482|E480 E481	1
+059	math-derivative	opt-newton-method	E480 E573|E480 E481 E574|E482 E574|E484 E575	E480 E573|E480 E481 E574|E482 E574|E484 E575	1
+059	math-derivative	opt-quasi-newton	E480 E573 E577|E480 E481 E574 E577|E482 E574 E577|E484 E575 E577	E480 E573 E577|E480 E481 E574 E577|E482 E574 E577|E484 E575 E577	1
+059	math-derivative	model-gradient-boosting	E480 E692	E480 E692	1
+059	math-derivative	model-boosting-shrinkage	E480 E692 E629	E480 E692 E629	1
+059	math-derivative	opt-gradient-descent	E480 E567	E480 E567	1
+059	math-derivative	opt-momentum	E480 E567 E571	E480 E567 E571	1
+059	math-derivative	opt-proximal-gradient	E480 E567 E578	E480 E567 E578	1
+059	math-derivative	opt-stochastic-gradient	E480 E567 E569	E480 E567 E569	1
+059	math-derivative	opt-mini-batch	E480 E567 E569 E570	E480 E567 E569 E570	1
+059	math-derivative	math-jacobian	E483	E483	1
+059	math-derivative	math-taylor-expansion	E484	E484	1
+059	math-gradient	math-hessian	E481	E481	2
+059	math-gradient	opt-newton-method	E573|E481 E574	E573|E481 E574	2
+059	math-gradient	opt-quasi-newton	E573 E577|E481 E574 E577	E573 E577|E481 E574 E577	2
+059	math-gradient	model-gradient-boosting	E692	E692	2
+059	math-gradient	model-boosting-shrinkage	E692 E629	E692 E629	2
+059	math-gradient	opt-gradient-descent	E567	E567	2
+059	math-gradient	opt-momentum	E567 E571	E567 E571	2
+059	math-gradient	opt-proximal-gradient	E567 E578	E567 E578	2
+059	math-gradient	opt-stochastic-gradient	E567 E569	E567 E569	2
+059	math-gradient	opt-mini-batch	E567 E569 E570	E567 E569 E570	2
+059	math-hessian	opt-newton-method	E574	E574	3
+059	math-hessian	opt-quasi-newton	E574 E577	E574 E577	3
+059	opt-newton-method	opt-quasi-newton	E577	E577	8
+059	model-gradient-boosting	model-boosting-shrinkage	E629	E629	9
+059	opt-gradient-descent	opt-momentum	E571	E571	6
+059	opt-gradient-descent	opt-proximal-gradient	E578	E578	6
+059	opt-gradient-descent	opt-stochastic-gradient	E569	E569	6
+059	opt-gradient-descent	opt-mini-batch	E569 E570	E569 E570	6
+059	opt-stochastic-gradient	opt-mini-batch	E570	E570	7
+059	math-taylor-expansion	opt-newton-method	E575	E575	2
+059	math-taylor-expansion	opt-quasi-newton	E575 E577	E575 E577	2
+059	math-distance	model-kmeans	E653	E653	1
+059	math-distance	model-gmm	E653 E234	E653 E234	1
+059	math-distance	model-gmm-covariance	E653 E234 E670	E653 E234 E670	1
+059	math-distance	model-gmm-likelihood	E653 E234 E668	E653 E234 E668	1
+059	math-distance	model-kmeans-inertia	E681|E653 E655	E681|E653 E655	1
+059	math-distance	model-kmeans-initialization	E653 E656	E653 E656	1
+059	math-distance	model-knn	E636	E636	1
+059	math-distance	model-svm-margin	E601	E601	1
+059	math-distance	model-hard-margin-svm	E601 E236	E601 E236	1
+059	math-distance	model-soft-margin-svm	E601 E688	E601 E688	1
+059	math-distance	model-support-vectors	E601 E603	E601 E603	1
+059	model-kmeans	model-gmm	E234	E234	4
+059	model-kmeans	model-gmm-covariance	E234 E670	E234 E670	4
+059	model-kmeans	model-gmm-likelihood	E234 E668	E234 E668	4
+059	model-kmeans	model-kmeans-inertia	E655	E655	4
+059	model-kmeans	model-kmeans-initialization	E656	E656	4
+059	model-gmm	model-gmm-covariance	E670	E670	13
+059	model-gmm	model-gmm-likelihood	E668	E668	13
+059	model-svm-margin	model-hard-margin-svm	E236	E236	4
+059	model-svm-margin	model-soft-margin-svm	E688	E688	4
+059	model-svm-margin	model-support-vectors	E603	E603	4
+059	math-eigendecomposition	model-pca-covariance	E658	E658	4
+059	math-eigenvalue	math-eigendecomposition	E474	E474	3
+059	math-eigenvalue	model-pca-covariance	E474 E658	E474 E658	3
+059	math-inner-product	math-orthogonality	E467	E467	2
+059	math-inner-product	math-projection	E468|E467 E469	E468|E467 E469	2
+059	math-inner-product	model-pca-reconstruction	E468 E682|E467 E469 E682	E468 E682|E467 E469 E682	2
+059	math-inner-product	math-svd	E467 E476	E467 E476	2
+059	math-inner-product	model-pca-svd	E467 E476 E662	E467 E476 E662	2
+059	math-inner-product	model-kernel-trick	E609	E609	2
+059	math-inner-product	model-kernel-ridge	E609 E613|E582 E588 E612	E609 E613|E582 E588 E612	2
+059	math-inner-product	model-polynomial-kernel	E609 E611	E609 E611	2
+059	math-inner-product	model-rbf-kernel	E609 E610	E609 E610	2
+059	math-inner-product	model-linear-regression	E582	E582	2
+059	math-inner-product	model-elastic-net	E582 E592	E582 E592	2
+059	math-inner-product	model-lasso-regression	E582 E590	E582 E590	2
+059	math-inner-product	model-logistic-regression	E582 E231	E582 E231	2
+059	math-inner-product	model-logistic-likelihood	E582 E231 E597	E582 E231 E597	2
+059	math-inner-product	model-probability-threshold	E582 E231 E154	E582 E231 E154	2
+059	math-inner-product	model-softmax-regression	E582 E231 E233	E582 E231 E233	2
+059	math-inner-product	model-normal-equation	E582 E585	E582 E585	2
+059	math-inner-product	model-ridge-regression	E582 E588	E582 E588	2
+059	math-orthogonality	math-projection	E469	E469	3
+059	math-orthogonality	model-pca-reconstruction	E469 E682	E469 E682	3
+059	math-orthogonality	math-svd	E476	E476	3
+059	math-orthogonality	model-pca-svd	E476 E662	E476 E662	3
+059	math-projection	model-pca-reconstruction	E682	E682	4
+059	math-svd	model-pca-svd	E662	E662	5
+059	model-kernel-trick	model-kernel-ridge	E613	E613	3
+059	model-kernel-trick	model-polynomial-kernel	E611	E611	3
+059	model-kernel-trick	model-rbf-kernel	E610	E610	3
+059	model-linear-regression	model-kernel-ridge	E588 E612	E588 E612	8
+059	model-linear-regression	model-elastic-net	E592	E592	8
+059	model-linear-regression	model-lasso-regression	E590	E590	8
+059	model-linear-regression	model-logistic-regression	E231	E231	8
+059	model-linear-regression	model-logistic-likelihood	E231 E597	E231 E597	8
+059	model-linear-regression	model-probability-threshold	E231 E154	E231 E154	8
+059	model-linear-regression	model-softmax-regression	E231 E233	E231 E233	8
+059	model-linear-regression	model-normal-equation	E585	E585	8
+059	model-linear-regression	model-ridge-regression	E588	E588	8
+059	model-logistic-regression	model-logistic-likelihood	E597	E597	12
+059	model-logistic-regression	model-probability-threshold	E154	E154	12
+059	model-logistic-regression	model-softmax-regression	E233	E233	12
+059	model-ridge-regression	model-kernel-ridge	E612	E612	12
+059	math-linear-independence	math-basis	E458	E458	2
+059	math-linear-independence	math-rank	E460	E460	2
+059	math-linear-independence	math-matrix-inverse	E460 E462	E460 E462	2
+059	math-linear-independence	model-normal-equation	E460 E462 E586	E460 E462 E586	2
+059	math-linear-independence	math-pseudoinverse	E460 E464	E460 E464	2
+059	math-linear-independence	stat-multicollinearity	E509	E509	2
+059	math-rank	math-matrix-inverse	E462	E462	4
+059	math-rank	model-normal-equation	E462 E586	E462 E586	4
+059	math-rank	math-pseudoinverse	E464	E464	4
+059	math-matrix-inverse	model-normal-equation	E586	E586	5
+059	math-matrix	math-condition-number	E477	E477	2
+059	math-matrix	math-determinant	E465	E465	2
+059	math-matrix	math-eigenvalue	E473	E473	2
+059	math-matrix	math-eigendecomposition	E473 E474	E473 E474	2
+059	math-matrix	model-pca-covariance	E473 E474 E658	E473 E474 E658	2
+059	math-matrix	math-matrix-inverse	E461|E459 E462	E461|E459 E462	2
+059	math-matrix	model-normal-equation	E461 E586|E459 E462 E586|E581 E585	E461 E586|E459 E462 E586|E581 E585	2
+059	math-matrix	math-pseudoinverse	E463|E459 E464	E463|E459 E464	2
+059	math-matrix	math-quadratic-form	E470	E470	2
+059	math-matrix	math-psd-matrix	E470 E472	E470 E472	2
+059	math-matrix	math-rank	E459	E459	2
+059	math-matrix	math-svd	E475	E475	2
+059	math-matrix	model-pca-svd	E475 E662	E475 E662	2
+059	math-matrix	math-trace	E466	E466	2
+059	math-matrix	model-linear-regression	E581	E581	2
+059	math-matrix	model-elastic-net	E581 E592	E581 E592	2
+059	math-matrix	model-lasso-regression	E581 E590	E581 E590	2
+059	math-matrix	model-logistic-regression	E581 E231	E581 E231	2
+059	math-matrix	model-logistic-likelihood	E581 E231 E597	E581 E231 E597	2
+059	math-matrix	model-probability-threshold	E581 E231 E154	E581 E231 E154	2
+059	math-matrix	model-softmax-regression	E581 E231 E233	E581 E231 E233	2
+059	math-matrix	model-ridge-regression	E581 E588	E581 E588	2
+059	math-matrix	model-kernel-ridge	E581 E588 E612	E581 E588 E612	2
+059	math-matrix	stat-multivariate-gaussian	E498	E498	2
+059	math-matrix	model-gmm	E498 E666	E498 E666	2
+059	math-matrix	model-gmm-covariance	E498 E666 E670	E498 E666 E670	2
+059	math-matrix	model-gmm-likelihood	E498 E666 E668	E498 E666 E668	2
+059	math-matrix	model-lda	E498 E648	E498 E648	2
+059	math-matrix	model-qda	E498 E651	E498 E651	2
+059	math-quadratic-form	math-psd-matrix	E472	E472	3
+059	stat-multivariate-gaussian	model-gmm	E666	E666	8
+059	stat-multivariate-gaussian	model-gmm-covariance	E666 E670	E666 E670	8
+059	stat-multivariate-gaussian	model-gmm-likelihood	E666 E668	E666 E668	8
+059	stat-multivariate-gaussian	model-lda	E648	E648	8
+059	stat-multivariate-gaussian	model-qda	E651	E651	8
+059	math-norm	math-condition-number	E478	E478	2
+059	math-norm	model-pca-reconstruction	E683	E683	2
+059	math-norm	model-svm-margin	E602	E602	2
+059	math-norm	model-hard-margin-svm	E602 E236	E602 E236	2
+059	math-norm	model-soft-margin-svm	E602 E688|E565 E608	E602 E688|E565 E608	2
+059	math-norm	model-support-vectors	E602 E603	E602 E603	2
+059	math-norm	opt-l1-regularization	E563	E563	2
+059	math-norm	model-elastic-net	E563 E593|E565 E594	E563 E593|E565 E594	2
+059	math-norm	model-lasso-regression	E563 E591	E563 E591	2
+059	math-norm	opt-l2-regularization	E565	E565	2
+059	math-norm	model-ridge-regression	E565 E589	E565 E589	2
+059	math-norm	model-kernel-ridge	E565 E589 E612	E565 E589 E612	2
+059	opt-l1-regularization	model-elastic-net	E593	E593	6
+059	opt-l1-regularization	model-lasso-regression	E591	E591	6
+059	opt-l2-regularization	model-soft-margin-svm	E608	E608	6
+059	opt-l2-regularization	model-elastic-net	E594	E594	6
+059	opt-l2-regularization	model-ridge-regression	E589	E589	6
+059	opt-l2-regularization	model-kernel-ridge	E589 E612	E589 E612	6
+059	math-vector	math-basis	E457|E456 E458	E457|E456 E458	1
+059	math-vector	math-inner-product	E453	E453	1
+059	math-vector	math-orthogonality	E453 E467	E453 E467	1
+059	math-vector	math-projection	E453 E468|E453 E467 E469	E453 E468|E453 E467 E469	1
+059	math-vector	model-pca-reconstruction	E454 E683|E453 E467 E469 E682|E453 E468 E682	E454 E683|E453 E467 E469 E682|E453 E468 E682	1
+059	math-vector	math-svd	E455 E475|E453 E467 E476	E455 E475|E453 E467 E476	1
+059	math-vector	model-pca-svd	E455 E475 E662|E453 E467 E476 E662	E455 E475 E662|E453 E467 E476 E662	1
+059	math-vector	model-kernel-trick	E453 E609	E453 E609	1
+059	math-vector	model-kernel-ridge	E453 E609 E613|E453 E582 E588 E612|E455 E581 E588 E612|E454 E565 E589 E612|E580 E588 E612	E453 E609 E613|E453 E582 E588 E612|E455 E581 E588 E612|E454 E565 E589 E612|E580 E588 E612	1
+059	math-vector	model-polynomial-kernel	E453 E609 E611	E453 E609 E611	1
+059	math-vector	model-rbf-kernel	E453 E609 E610	E453 E609 E610	1
+059	math-vector	model-linear-regression	E580|E453 E582|E455 E581	E580|E453 E582|E455 E581	1
+059	math-vector	model-elastic-net	E580 E592|E453 E582 E592|E455 E581 E592|E454 E563 E593|E454 E565 E594	E580 E592|E453 E582 E592|E455 E581 E592|E454 E563 E593|E454 E565 E594	1
+059	math-vector	model-lasso-regression	E580 E590|E453 E582 E590|E455 E581 E590|E454 E563 E591	E580 E590|E453 E582 E590|E455 E581 E590|E454 E563 E591	1
+059	math-vector	model-logistic-regression	E580 E231|E453 E582 E231|E455 E581 E231	E580 E231|E453 E582 E231|E455 E581 E231	1
+059	math-vector	model-logistic-likelihood	E580 E231 E597|E453 E582 E231 E597|E455 E581 E231 E597	E580 E231 E597|E453 E582 E231 E597|E455 E581 E231 E597	1
+059	math-vector	model-probability-threshold	E580 E231 E154|E453 E582 E231 E154|E455 E581 E231 E154	E580 E231 E154|E453 E582 E231 E154|E455 E581 E231 E154	1
+059	math-vector	model-softmax-regression	E580 E231 E233|E453 E582 E231 E233|E455 E581 E231 E233	E580 E231 E233|E453 E582 E231 E233|E455 E581 E231 E233	1
+059	math-vector	model-normal-equation	E580 E585|E453 E582 E585|E456 E460 E462 E586|E455 E461 E586|E455 E459 E462 E586|E455 E581 E585	E580 E585|E453 E582 E585|E456 E460 E462 E586|E455 E461 E586|E455 E459 E462 E586|E455 E581 E585	1
+059	math-vector	model-ridge-regression	E580 E588|E453 E582 E588|E455 E581 E588|E454 E565 E589	E580 E588|E453 E582 E588|E455 E581 E588|E454 E565 E589	1
+059	math-vector	math-linear-independence	E456	E456	1
+059	math-vector	math-rank	E456 E460|E455 E459	E456 E460|E455 E459	1
+059	math-vector	math-matrix-inverse	E455 E461|E456 E460 E462|E455 E459 E462	E455 E461|E456 E460 E462|E455 E459 E462	1
+059	math-vector	math-pseudoinverse	E455 E463|E456 E460 E464|E455 E459 E464	E455 E463|E456 E460 E464|E455 E459 E464	1
+059	math-vector	stat-multicollinearity	E456 E509	E456 E509	1
+059	math-vector	math-matrix	E455	E455	1
+059	math-vector	math-condition-number	E455 E477|E454 E478	E455 E477|E454 E478	1
+059	math-vector	math-determinant	E455 E465	E455 E465	1
+059	math-vector	math-eigenvalue	E455 E473	E455 E473	1
+059	math-vector	math-eigendecomposition	E455 E473 E474	E455 E473 E474	1
+059	math-vector	model-pca-covariance	E455 E473 E474 E658	E455 E473 E474 E658	1
+059	math-vector	math-quadratic-form	E471|E455 E470	E471|E455 E470	1
+059	math-vector	math-psd-matrix	E471 E472|E455 E470 E472	E471 E472|E455 E470 E472	1
+059	math-vector	math-trace	E455 E466	E455 E466	1
+059	math-vector	stat-multivariate-gaussian	E455 E498	E455 E498	1
+059	math-vector	model-gmm	E455 E498 E666	E455 E498 E666	1
+059	math-vector	model-gmm-covariance	E455 E498 E666 E670	E455 E498 E666 E670	1
+059	math-vector	model-gmm-likelihood	E455 E498 E666 E668	E455 E498 E666 E668	1
+059	math-vector	model-lda	E455 E498 E648	E455 E498 E648	1
+059	math-vector	model-qda	E455 E498 E651	E455 E498 E651	1
+059	math-vector	math-norm	E454	E454	1
+059	math-vector	model-svm-margin	E454 E602	E454 E602	1
+059	math-vector	model-hard-margin-svm	E454 E602 E236	E454 E602 E236	1
+059	math-vector	model-soft-margin-svm	E454 E602 E688|E454 E565 E608	E454 E602 E688|E454 E565 E608	1
+059	math-vector	model-support-vectors	E454 E602 E603	E454 E602 E603	1
+059	math-vector	opt-l1-regularization	E454 E563	E454 E563	1
+059	math-vector	opt-l2-regularization	E454 E565	E454 E565	1
+059	ml-basis-expansion	model-polynomial-kernel	E232	E232	3
+059	ml-confusion-matrix	ml-pr-curve-ap	E551	E551	3
+059	ml-confusion-matrix	ml-precision-recall-f1	E549	E549	3
+059	ml-confusion-matrix	ml-roc-auc	E550	E550	3
+059	ml-feature-representation	ml-basis-expansion	E528	E528	2
+059	ml-feature-representation	model-polynomial-kernel	E528 E232	E528 E232	2
+059	ml-feature-representation	ml-curse-of-dimensionality	E534	E534	2
+059	ml-feature-representation	ml-feature-selection	E532	E532	2
+059	ml-feature-representation	ml-missing-imputation	E526	E526	2
+059	ml-feature-representation	ml-normalization	E529	E529	2
+059	ml-feature-representation	ml-one-hot-encoding	E527	E527	2
+059	ml-feature-representation	ml-outlier-handling	E531	E531	2
+059	ml-feature-representation	ml-standardization	E530	E530	2
+059	ml-generalization-error	ml-overfitting-underfitting	E547	E547	5
+059	ml-generalization-error	model-tree-overfitting	E547 E621	E547 E621	5
+059	ml-generalization-error	model-tree-pruning	E547 E619	E547 E619	5
+059	ml-generalization-error	ml-structural-risk-minimization	E546	E546	5
+059	ml-overfitting-underfitting	model-tree-overfitting	E621	E621	6
+059	ml-overfitting-underfitting	model-tree-pruning	E619	E619	6
+059	ml-hinge-loss	model-soft-margin-svm	E607	E607	3
+059	ml-least-squares-loss	model-linear-regression	E583	E583	3
+059	ml-least-squares-loss	model-elastic-net	E583 E592	E583 E592	3
+059	ml-least-squares-loss	model-lasso-regression	E583 E590	E583 E590	3
+059	ml-least-squares-loss	model-logistic-regression	E583 E231	E583 E231	3
+059	ml-least-squares-loss	model-logistic-likelihood	E583 E231 E597	E583 E231 E597	3
+059	ml-least-squares-loss	model-probability-threshold	E583 E231 E154	E583 E231 E154	3
+059	ml-least-squares-loss	model-softmax-regression	E583 E231 E233	E583 E231 E233	3
+059	ml-least-squares-loss	model-normal-equation	E587|E583 E585	E587|E583 E585	3
+059	ml-least-squares-loss	model-ridge-regression	E583 E588	E583 E588	3
+059	ml-least-squares-loss	model-kernel-ridge	E583 E588 E612	E583 E588 E612	3
+059	ml-least-squares-loss	model-regression-tree-split	E617	E617	3
+059	ml-logistic-loss	model-logistic-regression	E596	E596	3
+059	ml-logistic-loss	model-logistic-likelihood	E596 E597	E596 E597	3
+059	ml-logistic-loss	model-probability-threshold	E596 E154	E596 E154	3
+059	ml-logistic-loss	model-softmax-regression	E596 E233	E596 E233	3
+059	ml-loss-function	ml-generalization-error	E543	E543	2
+059	ml-loss-function	ml-overfitting-underfitting	E543 E547	E543 E547	2
+059	ml-loss-function	model-tree-overfitting	E543 E547 E621	E543 E547 E621	2
+059	ml-loss-function	model-tree-pruning	E543 E547 E619	E543 E547 E619	2
+059	ml-loss-function	ml-structural-risk-minimization	E543 E546|E514 E545	E543 E546|E514 E545	2
+059	ml-loss-function	ml-hinge-loss	E542	E542	2
+059	ml-loss-function	model-soft-margin-svm	E542 E607|E554 E555 E604 E606|E561 E564 E608	E542 E607|E554 E555 E604 E606|E561 E564 E608	2
+059	ml-loss-function	ml-least-squares-loss	E540	E540	2
+059	ml-loss-function	model-linear-regression	E540 E583|E554 E584	E540 E583|E554 E584	2
+059	ml-loss-function	model-elastic-net	E540 E583 E592|E554 E584 E592|E561 E562 E593|E561 E564 E594	E540 E583 E592|E554 E584 E592|E561 E562 E593|E561 E564 E594	2
+059	ml-loss-function	model-lasso-regression	E540 E583 E590|E554 E584 E590|E561 E562 E591	E540 E583 E590|E554 E584 E590|E561 E562 E591	2
+059	ml-loss-function	model-logistic-regression	E541 E596|E540 E583 E231|E554 E584 E231	E541 E596|E540 E583 E231|E554 E584 E231	2
+059	ml-loss-function	model-logistic-likelihood	E541 E596 E597|E540 E583 E231 E597|E554 E584 E231 E597	E541 E596 E597|E540 E583 E231 E597|E554 E584 E231 E597	2
+059	ml-loss-function	model-probability-threshold	E541 E596 E154|E540 E583 E231 E154|E554 E584 E231 E154	E541 E596 E154|E540 E583 E231 E154|E554 E584 E231 E154	2
+059	ml-loss-function	model-softmax-regression	E541 E596 E233|E540 E583 E231 E233|E554 E584 E231 E233	E541 E596 E233|E540 E583 E231 E233|E554 E584 E231 E233	2
+059	ml-loss-function	model-normal-equation	E540 E587|E540 E583 E585|E554 E584 E585	E540 E587|E540 E583 E585|E554 E584 E585	2
+059	ml-loss-function	model-ridge-regression	E540 E583 E588|E554 E584 E588|E561 E564 E589	E540 E583 E588|E554 E584 E588|E561 E564 E589	2
+059	ml-loss-function	model-kernel-ridge	E540 E583 E588 E612|E554 E584 E588 E612|E561 E564 E589 E612	E540 E583 E588 E612|E554 E584 E588 E612|E561 E564 E589 E612	2
+059	ml-loss-function	model-regression-tree-split	E540 E617	E540 E617	2
+059	ml-loss-function	ml-logistic-loss	E541	E541	2
+059	ml-loss-function	model-bayes-decision	E694	E694	2
+059	ml-loss-function	model-lda	E694 E647	E694 E647	2
+059	ml-loss-function	model-naive-bayes	E694 E639	E694 E639	2
+059	ml-loss-function	model-bernoulli-naive-bayes	E694 E639 E641	E694 E639 E641	2
+059	ml-loss-function	model-gaussian-naive-bayes	E694 E639 E643	E694 E639 E643	2
+059	ml-loss-function	model-multinomial-naive-bayes	E694 E639 E645	E694 E639 E645	2
+059	ml-loss-function	model-qda	E694 E650	E694 E650	2
+059	ml-loss-function	model-gradient-boosting	E628	E628	2
+059	ml-loss-function	model-boosting-shrinkage	E628 E629	E628 E629	2
+059	ml-loss-function	opt-objective-function	E554	E554	2
+059	ml-loss-function	opt-constrained-optimization	E554 E555	E554 E555	2
+059	ml-loss-function	model-support-vector-machine	E554 E555 E604	E554 E555 E604	2
+059	ml-loss-function	model-hard-margin-svm	E554 E555 E604 E605	E554 E555 E604 E605	2
+059	ml-loss-function	opt-duality	E554 E555 E557|E554 E555 E556 E558	E554 E555 E557|E554 E555 E556 E558	2
+059	ml-loss-function	opt-kkt	E554 E555 E560|E554 E555 E556 E559	E554 E555 E560|E554 E555 E556 E559	2
+059	ml-loss-function	opt-lagrange-multiplier	E554 E555 E556	E554 E555 E556	2
+059	ml-loss-function	opt-coordinate-descent	E554 E572	E554 E572	2
+059	ml-loss-function	opt-gradient-descent	E554 E568	E554 E568	2
+059	ml-loss-function	opt-momentum	E554 E568 E571	E554 E568 E571	2
+059	ml-loss-function	opt-proximal-gradient	E554 E579|E554 E568 E578	E554 E579|E554 E568 E578	2
+059	ml-loss-function	opt-stochastic-gradient	E554 E568 E569	E554 E568 E569	2
+059	ml-loss-function	opt-mini-batch	E554 E568 E569 E570	E554 E568 E569 E570	2
+059	ml-loss-function	opt-newton-method	E554 E576	E554 E576	2
+059	ml-loss-function	opt-quasi-newton	E554 E576 E577	E554 E576 E577	2
+059	ml-loss-function	opt-regularization	E561	E561	2
+059	ml-loss-function	opt-l1-regularization	E561 E562	E561 E562	2
+059	ml-loss-function	opt-l2-regularization	E561 E564	E561 E564	2
+059	ml-loss-function	opt-regularization-path	E561 E566	E561 E566	2
+059	ml-loss-function	stat-empirical-risk	E514	E514	2
+059	model-bayes-decision	model-lda	E647	E647	5
+059	model-bayes-decision	model-naive-bayes	E639	E639	5
+059	model-bayes-decision	model-bernoulli-naive-bayes	E639 E641	E639 E641	5
+059	model-bayes-decision	model-gaussian-naive-bayes	E639 E643	E639 E643	5
+059	model-bayes-decision	model-multinomial-naive-bayes	E639 E645	E639 E645	5
+059	model-bayes-decision	model-qda	E650	E650	5
+059	model-naive-bayes	model-bernoulli-naive-bayes	E641	E641	7
+059	model-naive-bayes	model-gaussian-naive-bayes	E643	E643	7
+059	model-naive-bayes	model-multinomial-naive-bayes	E645	E645	7
+059	opt-objective-function	model-soft-margin-svm	E555 E604 E606	E555 E604 E606	3
+059	opt-objective-function	model-linear-regression	E584	E584	3
+059	opt-objective-function	model-elastic-net	E584 E592	E584 E592	3
+059	opt-objective-function	model-lasso-regression	E584 E590	E584 E590	3
+059	opt-objective-function	model-logistic-regression	E584 E231	E584 E231	3
+059	opt-objective-function	model-logistic-likelihood	E584 E231 E597	E584 E231 E597	3
+059	opt-objective-function	model-probability-threshold	E584 E231 E154	E584 E231 E154	3
+059	opt-objective-function	model-softmax-regression	E584 E231 E233	E584 E231 E233	3
+059	opt-objective-function	model-normal-equation	E584 E585	E584 E585	3
+059	opt-objective-function	model-ridge-regression	E584 E588	E584 E588	3
+059	opt-objective-function	model-kernel-ridge	E584 E588 E612	E584 E588 E612	3
+059	opt-objective-function	opt-constrained-optimization	E555	E555	3
+059	opt-objective-function	model-support-vector-machine	E555 E604	E555 E604	3
+059	opt-objective-function	model-hard-margin-svm	E555 E604 E605	E555 E604 E605	3
+059	opt-objective-function	opt-duality	E555 E557|E555 E556 E558	E555 E557|E555 E556 E558	3
+059	opt-objective-function	opt-kkt	E555 E560|E555 E556 E559	E555 E560|E555 E556 E559	3
+059	opt-objective-function	opt-lagrange-multiplier	E555 E556	E555 E556	3
+059	opt-objective-function	opt-coordinate-descent	E572	E572	3
+059	opt-objective-function	opt-gradient-descent	E568	E568	3
+059	opt-objective-function	opt-momentum	E568 E571	E568 E571	3
+059	opt-objective-function	opt-proximal-gradient	E579|E568 E578	E579|E568 E578	3
+059	opt-objective-function	opt-stochastic-gradient	E568 E569	E568 E569	3
+059	opt-objective-function	opt-mini-batch	E568 E569 E570	E568 E569 E570	3
+059	opt-objective-function	opt-newton-method	E576	E576	3
+059	opt-objective-function	opt-quasi-newton	E576 E577	E576 E577	3
+059	opt-constrained-optimization	model-soft-margin-svm	E604 E606	E604 E606	4
+059	opt-constrained-optimization	model-support-vector-machine	E604	E604	4
+059	opt-constrained-optimization	model-hard-margin-svm	E604 E605	E604 E605	4
+059	opt-constrained-optimization	opt-duality	E557|E556 E558	E557|E556 E558	4
+059	opt-constrained-optimization	opt-kkt	E560|E556 E559	E560|E556 E559	4
+059	opt-constrained-optimization	opt-lagrange-multiplier	E556	E556	4
+059	model-support-vector-machine	model-soft-margin-svm	E606	E606	5
+059	model-support-vector-machine	model-hard-margin-svm	E605	E605	5
+059	opt-lagrange-multiplier	opt-duality	E558	E558	5
+059	opt-lagrange-multiplier	opt-kkt	E559	E559	5
+059	opt-regularization	model-soft-margin-svm	E564 E608	E564 E608	3
+059	opt-regularization	model-elastic-net	E562 E593|E564 E594	E562 E593|E564 E594	3
+059	opt-regularization	model-lasso-regression	E562 E591	E562 E591	3
+059	opt-regularization	model-ridge-regression	E564 E589	E564 E589	3
+059	opt-regularization	model-kernel-ridge	E564 E589 E612	E564 E589 E612	3
+059	opt-regularization	opt-l1-regularization	E562	E562	3
+059	opt-regularization	opt-l2-regularization	E564	E564	3
+059	opt-regularization	opt-regularization-path	E566	E566	3
+059	stat-empirical-risk	ml-structural-risk-minimization	E545	E545	5
+059	ml-problem-formulation	ml-feature-representation	E525	E525	1
+059	ml-problem-formulation	ml-basis-expansion	E525 E528	E525 E528	1
+059	ml-problem-formulation	model-polynomial-kernel	E525 E528 E232	E525 E528 E232	1
+059	ml-problem-formulation	ml-curse-of-dimensionality	E525 E534	E525 E534	1
+059	ml-problem-formulation	ml-feature-selection	E525 E532	E525 E532	1
+059	ml-problem-formulation	ml-missing-imputation	E525 E526	E525 E526	1
+059	ml-problem-formulation	ml-normalization	E525 E529	E525 E529	1
+059	ml-problem-formulation	ml-one-hot-encoding	E525 E527	E525 E527	1
+059	ml-problem-formulation	ml-outlier-handling	E525 E531	E525 E531	1
+059	ml-problem-formulation	ml-standardization	E525 E530	E525 E530	1
+059	ml-problem-formulation	ml-loss-function	E539	E539	1
+059	ml-problem-formulation	ml-generalization-error	E539 E543	E539 E543	1
+059	ml-problem-formulation	ml-overfitting-underfitting	E539 E543 E547	E539 E543 E547	1
+059	ml-problem-formulation	model-tree-overfitting	E523 E615 E620|E539 E543 E547 E621	E523 E615 E620|E539 E543 E547 E621	1
+059	ml-problem-formulation	model-tree-pruning	E523 E615 E618|E539 E543 E547 E619	E523 E615 E618|E539 E543 E547 E619	1
+059	ml-problem-formulation	ml-structural-risk-minimization	E539 E543 E546|E539 E514 E545	E539 E543 E546|E539 E514 E545	1
+059	ml-problem-formulation	ml-hinge-loss	E539 E542	E539 E542	1
+059	ml-problem-formulation	model-soft-margin-svm	E539 E542 E607|E539 E554 E555 E604 E606|E539 E561 E564 E608	E539 E542 E607|E539 E554 E555 E604 E606|E539 E561 E564 E608	1
+059	ml-problem-formulation	ml-least-squares-loss	E539 E540	E539 E540	1
+059	ml-problem-formulation	model-linear-regression	E539 E540 E583|E539 E554 E584	E539 E540 E583|E539 E554 E584	1
+059	ml-problem-formulation	model-elastic-net	E539 E540 E583 E592|E539 E554 E584 E592|E539 E561 E562 E593|E539 E561 E564 E594	E539 E540 E583 E592|E539 E554 E584 E592|E539 E561 E562 E593|E539 E561 E564 E594	1
+059	ml-problem-formulation	model-lasso-regression	E539 E540 E583 E590|E539 E554 E584 E590|E539 E561 E562 E591	E539 E540 E583 E590|E539 E554 E584 E590|E539 E561 E562 E591	1
+059	ml-problem-formulation	model-logistic-regression	E539 E541 E596|E539 E540 E583 E231|E539 E554 E584 E231	E539 E541 E596|E539 E540 E583 E231|E539 E554 E584 E231	1
+059	ml-problem-formulation	model-logistic-likelihood	E539 E541 E596 E597|E539 E540 E583 E231 E597|E539 E554 E584 E231 E597	E539 E541 E596 E597|E539 E540 E583 E231 E597|E539 E554 E584 E231 E597	1
+059	ml-problem-formulation	model-probability-threshold	E539 E541 E596 E154|E539 E540 E583 E231 E154|E539 E554 E584 E231 E154	E539 E541 E596 E154|E539 E540 E583 E231 E154|E539 E554 E584 E231 E154	1
+059	ml-problem-formulation	model-softmax-regression	E539 E541 E596 E233|E539 E540 E583 E231 E233|E539 E554 E584 E231 E233	E539 E541 E596 E233|E539 E540 E583 E231 E233|E539 E554 E584 E231 E233	1
+059	ml-problem-formulation	model-normal-equation	E539 E540 E587|E539 E540 E583 E585|E539 E554 E584 E585	E539 E540 E587|E539 E540 E583 E585|E539 E554 E584 E585	1
+059	ml-problem-formulation	model-ridge-regression	E539 E540 E583 E588|E539 E554 E584 E588|E539 E561 E564 E589	E539 E540 E583 E588|E539 E554 E584 E588|E539 E561 E564 E589	1
+059	ml-problem-formulation	model-kernel-ridge	E539 E540 E583 E588 E612|E539 E554 E584 E588 E612|E539 E561 E564 E589 E612	E539 E540 E583 E588 E612|E539 E554 E584 E588 E612|E539 E561 E564 E589 E612	1
+059	ml-problem-formulation	model-regression-tree-split	E539 E540 E617|E523 E615 E616	E539 E540 E617|E523 E615 E616	1
+059	ml-problem-formulation	ml-logistic-loss	E539 E541	E539 E541	1
+059	ml-problem-formulation	model-bayes-decision	E539 E694	E539 E694	1
+059	ml-problem-formulation	model-lda	E539 E694 E647	E539 E694 E647	1
+059	ml-problem-formulation	model-naive-bayes	E539 E694 E639	E539 E694 E639	1
+059	ml-problem-formulation	model-bernoulli-naive-bayes	E539 E694 E639 E641	E539 E694 E639 E641	1
+059	ml-problem-formulation	model-gaussian-naive-bayes	E539 E694 E639 E643	E539 E694 E639 E643	1
+059	ml-problem-formulation	model-multinomial-naive-bayes	E539 E694 E639 E645	E539 E694 E639 E645	1
+059	ml-problem-formulation	model-qda	E539 E694 E650	E539 E694 E650	1
+059	ml-problem-formulation	model-gradient-boosting	E539 E628|E523 E623 E625 E626 E235|E523 E623 E625 E627	E539 E628|E523 E623 E625 E626 E235|E523 E623 E625 E627	1
+059	ml-problem-formulation	model-boosting-shrinkage	E539 E628 E629|E523 E623 E625 E626 E235 E629|E523 E623 E625 E627 E629	E539 E628 E629|E523 E623 E625 E626 E235 E629|E523 E623 E625 E627 E629	1
+059	ml-problem-formulation	opt-objective-function	E539 E554	E539 E554	1
+059	ml-problem-formulation	opt-constrained-optimization	E539 E554 E555	E539 E554 E555	1
+059	ml-problem-formulation	model-support-vector-machine	E539 E554 E555 E604	E539 E554 E555 E604	1
+059	ml-problem-formulation	model-hard-margin-svm	E539 E554 E555 E604 E605	E539 E554 E555 E604 E605	1
+059	ml-problem-formulation	opt-duality	E539 E554 E555 E557|E539 E554 E555 E556 E558	E539 E554 E555 E557|E539 E554 E555 E556 E558	1
+059	ml-problem-formulation	opt-kkt	E539 E554 E555 E560|E539 E554 E555 E556 E559	E539 E554 E555 E560|E539 E554 E555 E556 E559	1
+059	ml-problem-formulation	opt-lagrange-multiplier	E539 E554 E555 E556	E539 E554 E555 E556	1
+059	ml-problem-formulation	opt-coordinate-descent	E539 E554 E572	E539 E554 E572	1
+059	ml-problem-formulation	opt-gradient-descent	E539 E554 E568	E539 E554 E568	1
+059	ml-problem-formulation	opt-momentum	E539 E554 E568 E571	E539 E554 E568 E571	1
+059	ml-problem-formulation	opt-proximal-gradient	E539 E554 E579|E539 E554 E568 E578	E539 E554 E579|E539 E554 E568 E578	1
+059	ml-problem-formulation	opt-stochastic-gradient	E539 E554 E568 E569	E539 E554 E568 E569	1
+059	ml-problem-formulation	opt-mini-batch	E539 E554 E568 E569 E570	E539 E554 E568 E569 E570	1
+059	ml-problem-formulation	opt-newton-method	E539 E554 E576	E539 E554 E576	1
+059	ml-problem-formulation	opt-quasi-newton	E539 E554 E576 E577	E539 E554 E576 E577	1
+059	ml-problem-formulation	opt-regularization	E539 E561	E539 E561	1
+059	ml-problem-formulation	opt-l1-regularization	E539 E561 E562	E539 E561 E562	1
+059	ml-problem-formulation	opt-l2-regularization	E539 E561 E564	E539 E561 E564	1
+059	ml-problem-formulation	opt-regularization-path	E539 E561 E566	E539 E561 E566	1
+059	ml-problem-formulation	stat-empirical-risk	E539 E514	E539 E514	1
+059	ml-problem-formulation	ml-supervised-learning	E523	E523	1
+059	ml-problem-formulation	ml-class-imbalance	E523 E533	E523 E533	1
+059	ml-problem-formulation	ml-confusion-matrix	E523 E677	E523 E677	1
+059	ml-problem-formulation	ml-pr-curve-ap	E523 E677 E551	E523 E677 E551	1
+059	ml-problem-formulation	ml-precision-recall-f1	E523 E677 E549	E523 E677 E549	1
+059	ml-problem-formulation	ml-roc-auc	E523 E677 E550	E523 E677 E550	1
+059	ml-problem-formulation	ml-mse-mae-r2	E523 E676	E523 E676	1
+059	ml-problem-formulation	ml-probability-calibration	E523 E679	E523 E679	1
+059	ml-problem-formulation	model-decision-tree	E523 E615	E523 E615	1
+059	ml-problem-formulation	model-feature-importance	E523 E615 E622	E523 E615 E622	1
+059	ml-problem-formulation	model-random-forest	E523 E615 E631|E523 E623 E624 E632|E523 E623 E630 E633	E523 E615 E631|E523 E623 E624 E632|E523 E623 E630 E633	1
+059	ml-problem-formulation	model-tree-entropy	E523 E615 E684	E523 E615 E684	1
+059	ml-problem-formulation	model-ensemble-learning	E523 E623	E523 E623	1
+059	ml-problem-formulation	model-bagging	E523 E623 E624	E523 E623 E624	1
+059	ml-problem-formulation	model-boosting	E523 E623 E625	E523 E623 E625	1
+059	ml-problem-formulation	model-adaboost	E523 E623 E625 E626	E523 E623 E625 E626	1
+059	ml-problem-formulation	model-ensemble-bias-variance	E523 E623 E634	E523 E623 E634	1
+059	ml-problem-formulation	model-random-subspace	E523 E623 E630	E523 E623 E630	1
+059	ml-problem-formulation	model-generative-discriminative	E523 E685	E523 E685	1
+059	ml-problem-formulation	model-knn	E523 E637	E523 E637	1
+059	ml-problem-formulation	model-multiclass-strategy	E523 E599	E523 E599	1
+059	ml-problem-formulation	ml-train-validation-test	E535	E535	1
+059	ml-problem-formulation	ml-cross-validation	E535 E537	E535 E537	1
+059	ml-problem-formulation	ml-data-leakage	E535 E536	E535 E536	1
+059	ml-problem-formulation	ml-error-analysis	E535 E678	E535 E678	1
+059	ml-problem-formulation	ml-hyperparameter-tuning	E535 E538	E535 E538	1
+059	ml-problem-formulation	ml-model-comparison	E535 E548	E535 E548	1
+059	ml-problem-formulation	ml-unsupervised-learning	E524	E524	1
+059	ml-problem-formulation	model-cluster-validation	E524 E675	E524 E675	1
+059	ml-problem-formulation	model-gmm	E524 E667|E524 E654 E234	E524 E667|E524 E654 E234	1
+059	ml-problem-formulation	model-gmm-covariance	E524 E667 E670|E524 E654 E234 E670	E524 E667 E670|E524 E654 E234 E670	1
+059	ml-problem-formulation	model-gmm-likelihood	E524 E667 E668|E524 E654 E234 E668	E524 E667 E668|E524 E654 E234 E668	1
+059	ml-problem-formulation	model-kmeans	E524 E654	E524 E654	1
+059	ml-problem-formulation	model-kmeans-inertia	E524 E654 E655	E524 E654 E655	1
+059	ml-problem-formulation	model-kmeans-initialization	E524 E654 E656	E524 E654 E656	1
+059	ml-supervised-learning	model-tree-overfitting	E615 E620	E615 E620	2
+059	ml-supervised-learning	model-tree-pruning	E615 E618	E615 E618	2
+059	ml-supervised-learning	model-regression-tree-split	E615 E616	E615 E616	2
+059	ml-supervised-learning	model-gradient-boosting	E623 E625 E627|E623 E625 E626 E235	E623 E625 E627|E623 E625 E626 E235	2
+059	ml-supervised-learning	model-boosting-shrinkage	E623 E625 E627 E629|E623 E625 E626 E235 E629	E623 E625 E627 E629|E623 E625 E626 E235 E629	2
+059	ml-supervised-learning	ml-class-imbalance	E533	E533	2
+059	ml-supervised-learning	ml-confusion-matrix	E677	E677	2
+059	ml-supervised-learning	ml-pr-curve-ap	E677 E551	E677 E551	2
+059	ml-supervised-learning	ml-precision-recall-f1	E677 E549	E677 E549	2
+059	ml-supervised-learning	ml-roc-auc	E677 E550	E677 E550	2
+059	ml-supervised-learning	ml-mse-mae-r2	E676	E676	2
+059	ml-supervised-learning	ml-probability-calibration	E679	E679	2
+059	ml-supervised-learning	model-decision-tree	E615	E615	2
+059	ml-supervised-learning	model-feature-importance	E615 E622	E615 E622	2
+059	ml-supervised-learning	model-random-forest	E615 E631|E623 E624 E632|E623 E630 E633	E615 E631|E623 E624 E632|E623 E630 E633	2
+059	ml-supervised-learning	model-tree-entropy	E615 E684	E615 E684	2
+059	ml-supervised-learning	model-ensemble-learning	E623	E623	2
+059	ml-supervised-learning	model-bagging	E623 E624	E623 E624	2
+059	ml-supervised-learning	model-boosting	E623 E625	E623 E625	2
+059	ml-supervised-learning	model-adaboost	E623 E625 E626	E623 E625 E626	2
+059	ml-supervised-learning	model-ensemble-bias-variance	E623 E634	E623 E634	2
+059	ml-supervised-learning	model-random-subspace	E623 E630	E623 E630	2
+059	ml-supervised-learning	model-generative-discriminative	E685	E685	2
+059	ml-supervised-learning	model-knn	E637	E637	2
+059	ml-supervised-learning	model-multiclass-strategy	E599	E599	2
+059	model-decision-tree	model-tree-overfitting	E620	E620	3
+059	model-decision-tree	model-tree-pruning	E618	E618	3
+059	model-decision-tree	model-regression-tree-split	E616	E616	3
+059	model-decision-tree	model-feature-importance	E622	E622	3
+059	model-decision-tree	model-random-forest	E631	E631	3
+059	model-decision-tree	model-tree-entropy	E684	E684	3
+059	model-ensemble-learning	model-gradient-boosting	E625 E627|E625 E626 E235	E625 E627|E625 E626 E235	3
+059	model-ensemble-learning	model-boosting-shrinkage	E625 E627 E629|E625 E626 E235 E629	E625 E627 E629|E625 E626 E235 E629	3
+059	model-ensemble-learning	model-random-forest	E624 E632|E630 E633	E624 E632|E630 E633	3
+059	model-ensemble-learning	model-bagging	E624	E624	3
+059	model-ensemble-learning	model-boosting	E625	E625	3
+059	model-ensemble-learning	model-adaboost	E625 E626	E625 E626	3
+059	model-ensemble-learning	model-ensemble-bias-variance	E634	E634	3
+059	model-ensemble-learning	model-random-subspace	E630	E630	3
+059	model-bagging	model-random-forest	E632	E632	4
+059	model-boosting	model-gradient-boosting	E627|E626 E235	E627|E626 E235	4
+059	model-boosting	model-boosting-shrinkage	E627 E629|E626 E235 E629	E627 E629|E626 E235 E629	4
+059	model-boosting	model-adaboost	E626	E626	4
+059	model-adaboost	model-gradient-boosting	E235	E235	5
+059	model-adaboost	model-boosting-shrinkage	E235 E629	E235 E629	5
+059	model-random-subspace	model-random-forest	E633	E633	4
+059	ml-train-validation-test	ml-cross-validation	E537	E537	2
+059	ml-train-validation-test	ml-data-leakage	E536	E536	2
+059	ml-train-validation-test	ml-error-analysis	E678	E678	2
+059	ml-train-validation-test	ml-hyperparameter-tuning	E538	E538	2
+059	ml-train-validation-test	ml-model-comparison	E548	E548	2
+059	ml-unsupervised-learning	model-cluster-validation	E675	E675	2
+059	ml-unsupervised-learning	model-gmm	E667|E654 E234	E667|E654 E234	2
+059	ml-unsupervised-learning	model-gmm-covariance	E667 E670|E654 E234 E670	E667 E670|E654 E234 E670	2
+059	ml-unsupervised-learning	model-gmm-likelihood	E667 E668|E654 E234 E668	E667 E668|E654 E234 E668	2
+059	ml-unsupervised-learning	model-kmeans	E654	E654	2
+059	ml-unsupervised-learning	model-kmeans-inertia	E654 E655	E654 E655	2
+059	ml-unsupervised-learning	model-kmeans-initialization	E654 E656	E654 E656	2
+059	model-em-algorithm	model-em-local-optimum	E674	E674	5
+059	model-em-algorithm	model-em-monotonicity	E673	E673	5
+059	model-pca	model-explained-variance	E664	E664	4
+059	model-pca	model-pca-covariance	E659	E659	4
+059	model-pca	model-pca-reconstruction	E663	E663	4
+059	model-pca	model-pca-svd	E661	E661	4
+059	opt-convex-function	opt-strong-convexity	E553	E553	2
+059	opt-convex-set	opt-convex-function	E552	E552	1
+059	opt-convex-set	opt-strong-convexity	E552 E553	E552 E553	1
+059	stat-bayes-theorem	model-bayes-decision	E638	E638	2
+059	stat-bayes-theorem	model-lda	E638 E647	E638 E647	2
+059	stat-bayes-theorem	model-naive-bayes	E638 E639	E638 E639	2
+059	stat-bayes-theorem	model-bernoulli-naive-bayes	E638 E639 E641	E638 E639 E641	2
+059	stat-bayes-theorem	model-gaussian-naive-bayes	E638 E639 E643	E638 E639 E643	2
+059	stat-bayes-theorem	model-multinomial-naive-bayes	E638 E639 E645	E638 E639 E645	2
+059	stat-bayes-theorem	model-qda	E638 E650	E638 E650	2
+059	stat-bayes-theorem	stat-map	E501	E501	2
+059	stat-bernoulli	model-bernoulli-naive-bayes	E642	E642	2
+059	stat-bernoulli	model-logistic-regression	E595	E595	2
+059	stat-bernoulli	model-logistic-likelihood	E595 E597	E595 E597	2
+059	stat-bernoulli	model-probability-threshold	E595 E154	E595 E154	2
+059	stat-bernoulli	model-softmax-regression	E595 E233	E595 E233	2
+059	stat-bias-variance	model-ensemble-bias-variance	E635	E635	4
+059	stat-conditional-probability	ml-probability-calibration	E680	E680	1
+059	stat-conditional-probability	model-generative-discriminative	E686	E686	1
+059	stat-conditional-probability	stat-bayes-theorem	E493	E493	1
+059	stat-conditional-probability	model-bayes-decision	E493 E638	E493 E638	1
+059	stat-conditional-probability	model-lda	E493 E638 E647	E493 E638 E647	1
+059	stat-conditional-probability	model-naive-bayes	E490 E640|E493 E638 E639	E490 E640|E493 E638 E639	1
+059	stat-conditional-probability	model-bernoulli-naive-bayes	E490 E640 E641|E493 E638 E639 E641	E490 E640 E641|E493 E638 E639 E641	1
+059	stat-conditional-probability	model-gaussian-naive-bayes	E490 E640 E643|E493 E638 E639 E643	E490 E640 E643|E493 E638 E639 E643	1
+059	stat-conditional-probability	model-multinomial-naive-bayes	E490 E640 E645|E493 E638 E639 E645	E490 E640 E645|E493 E638 E639 E645	1
+059	stat-conditional-probability	model-qda	E493 E638 E650	E493 E638 E650	1
+059	stat-conditional-probability	stat-map	E493 E501	E493 E501	1
+059	stat-conditional-probability	stat-independence	E490	E490	1
+059	stat-conditional-probability	stat-iid	E490 E491	E490 E491	1
+059	stat-conditional-probability	stat-central-limit-theorem	E490 E491 E519	E490 E491 E519	1
+059	stat-conditional-probability	stat-law-large-numbers	E490 E491 E517	E490 E491 E517	1
+059	stat-conditional-probability	stat-law-total-probability	E494	E494	1
+059	stat-independence	model-naive-bayes	E640	E640	2
+059	stat-independence	model-bernoulli-naive-bayes	E640 E641	E640 E641	2
+059	stat-independence	model-gaussian-naive-bayes	E640 E643	E640 E643	2
+059	stat-independence	model-multinomial-naive-bayes	E640 E645	E640 E645	2
+059	stat-independence	stat-iid	E491	E491	2
+059	stat-independence	stat-central-limit-theorem	E491 E519	E491 E519	2
+059	stat-independence	stat-law-large-numbers	E491 E517	E491 E517	2
+059	stat-iid	stat-central-limit-theorem	E519	E519	4
+059	stat-iid	stat-law-large-numbers	E517	E517	4
+059	stat-covariance	model-gmm-covariance	E671|E690 E666 E670	E671|E690 E666 E670	3
+059	stat-covariance	model-lda	E649|E690 E648	E649|E690 E648	3
+059	stat-covariance	model-pca	E657	E657	3
+059	stat-covariance	model-explained-variance	E657 E664	E657 E664	3
+059	stat-covariance	model-pca-covariance	E660|E657 E659	E660|E657 E659	3
+059	stat-covariance	model-pca-reconstruction	E657 E663	E657 E663	3
+059	stat-covariance	model-pca-svd	E657 E661	E657 E661	3
+059	stat-covariance	model-qda	E652|E690 E651	E652|E690 E651	3
+059	stat-covariance	stat-correlation	E488	E488	3
+059	stat-covariance	stat-multivariate-gaussian	E690	E690	3
+059	stat-covariance	model-gmm	E690 E666	E690 E666	3
+059	stat-covariance	model-gmm-likelihood	E690 E666 E668	E690 E666 E668	3
+059	stat-cross-entropy	model-softmax-regression	E600	E600	5
+059	stat-entropy	model-tree-entropy	E614	E614	2
+059	stat-entropy	stat-cross-entropy	E503	E503	2
+059	stat-entropy	model-softmax-regression	E503 E600	E503 E600	2
+059	stat-entropy	stat-kl-divergence	E505	E505	2
+059	stat-expectation	ml-generalization-error	E544	E544	2
+059	stat-expectation	ml-overfitting-underfitting	E544 E547	E544 E547	2
+059	stat-expectation	model-tree-overfitting	E544 E547 E621	E544 E547 E621	2
+059	stat-expectation	model-tree-pruning	E544 E547 E619	E544 E547 E619	2
+059	stat-expectation	ml-structural-risk-minimization	E544 E546|E513 E545	E544 E546|E513 E545	2
+059	stat-expectation	model-em-algorithm	E693	E693	2
+059	stat-expectation	model-em-local-optimum	E693 E674	E693 E674	2
+059	stat-expectation	model-em-monotonicity	E693 E673	E693 E673	2
+059	stat-expectation	stat-bias-variance	E515|E486 E516	E515|E486 E516	2
+059	stat-expectation	model-ensemble-bias-variance	E515 E635|E486 E516 E635	E515 E635|E486 E516 E635	2
+059	stat-expectation	stat-central-limit-theorem	E520|E486 E521	E520|E486 E521	2
+059	stat-expectation	stat-covariance	E487	E487	2
+059	stat-expectation	model-gmm-covariance	E487 E671|E487 E690 E666 E670	E487 E671|E487 E690 E666 E670	2
+059	stat-expectation	model-lda	E487 E649|E487 E690 E648	E487 E649|E487 E690 E648	2
+059	stat-expectation	model-pca	E487 E657	E487 E657	2
+059	stat-expectation	model-explained-variance	E486 E665|E487 E657 E664	E486 E665|E487 E657 E664	2
+059	stat-expectation	model-pca-covariance	E487 E660|E487 E657 E659	E487 E660|E487 E657 E659	2
+059	stat-expectation	model-pca-reconstruction	E487 E657 E663	E487 E657 E663	2
+059	stat-expectation	model-pca-svd	E487 E657 E661	E487 E657 E661	2
+059	stat-expectation	model-qda	E487 E652|E487 E690 E651	E487 E652|E487 E690 E651	2
+059	stat-expectation	stat-correlation	E487 E488|E486 E489	E487 E488|E486 E489	2
+059	stat-expectation	stat-multivariate-gaussian	E487 E690	E487 E690	2
+059	stat-expectation	model-gmm	E487 E690 E666	E487 E690 E666	2
+059	stat-expectation	model-gmm-likelihood	E487 E690 E666 E668	E487 E690 E666 E668	2
+059	stat-expectation	stat-cross-entropy	E504	E504	2
+059	stat-expectation	model-softmax-regression	E504 E600	E504 E600	2
+059	stat-expectation	stat-empirical-risk	E513	E513	2
+059	stat-expectation	stat-kl-divergence	E506	E506	2
+059	stat-expectation	stat-law-large-numbers	E518	E518	2
+059	stat-expectation	stat-variance	E486	E486	2
+059	stat-variance	stat-bias-variance	E516	E516	3
+059	stat-variance	model-ensemble-bias-variance	E516 E635	E516 E635	3
+059	stat-variance	stat-central-limit-theorem	E521	E521	3
+059	stat-variance	model-explained-variance	E665	E665	3
+059	stat-variance	stat-correlation	E489	E489	3
+059	stat-gaussian	model-gaussian-naive-bayes	E644	E644	2
+059	stat-gaussian	stat-central-limit-theorem	E691	E691	2
+059	stat-gaussian	stat-multivariate-gaussian	E497	E497	2
+059	stat-gaussian	model-gmm	E497 E666	E497 E666	2
+059	stat-gaussian	model-gmm-covariance	E497 E666 E670	E497 E666 E670	2
+059	stat-gaussian	model-gmm-likelihood	E497 E666 E668	E497 E666 E668	2
+059	stat-gaussian	model-lda	E497 E648	E497 E648	2
+059	stat-gaussian	model-qda	E497 E651	E497 E651	2
+059	stat-likelihood	model-em-algorithm	E672	E672	2
+059	stat-likelihood	model-em-local-optimum	E672 E674	E672 E674	2
+059	stat-likelihood	model-em-monotonicity	E672 E673	E672 E673	2
+059	stat-likelihood	model-gmm-likelihood	E669	E669	2
+059	stat-likelihood	model-logistic-likelihood	E598|E500 E689	E598|E500 E689	2
+059	stat-likelihood	stat-exponential-family	E508	E508	2
+059	stat-likelihood	stat-map	E687|E500 E400	E687|E500 E400	2
+059	stat-likelihood	stat-mle	E500	E500	2
+059	stat-mle	model-logistic-likelihood	E689	E689	3
+059	stat-mle	stat-map	E400	E400	3
+059	stat-probability-density-mass	model-multinomial-naive-bayes	E646	E646	1
+059	stat-probability-density-mass	stat-bernoulli	E495	E495	1
+059	stat-probability-density-mass	model-bernoulli-naive-bayes	E495 E642	E495 E642	1
+059	stat-probability-density-mass	model-logistic-regression	E495 E595	E495 E595	1
+059	stat-probability-density-mass	model-logistic-likelihood	E499 E598|E495 E595 E597|E499 E500 E689	E499 E598|E495 E595 E597|E499 E500 E689	1
+059	stat-probability-density-mass	model-probability-threshold	E495 E595 E154	E495 E595 E154	1
+059	stat-probability-density-mass	model-softmax-regression	E495 E595 E233|E502 E503 E600	E495 E595 E233|E502 E503 E600	1
+059	stat-probability-density-mass	stat-entropy	E502	E502	1
+059	stat-probability-density-mass	model-tree-entropy	E502 E614	E502 E614	1
+059	stat-probability-density-mass	stat-cross-entropy	E502 E503	E502 E503	1
+059	stat-probability-density-mass	stat-kl-divergence	E502 E505	E502 E505	1
+059	stat-probability-density-mass	stat-exponential-family	E507|E499 E508	E507|E499 E508	1
+059	stat-probability-density-mass	stat-gaussian	E496	E496	1
+059	stat-probability-density-mass	model-gaussian-naive-bayes	E496 E644	E496 E644	1
+059	stat-probability-density-mass	stat-central-limit-theorem	E496 E691	E496 E691	1
+059	stat-probability-density-mass	stat-multivariate-gaussian	E496 E497	E496 E497	1
+059	stat-probability-density-mass	model-gmm	E496 E497 E666	E496 E497 E666	1
+059	stat-probability-density-mass	model-gmm-covariance	E496 E497 E666 E670	E496 E497 E666 E670	1
+059	stat-probability-density-mass	model-gmm-likelihood	E499 E669|E496 E497 E666 E668	E499 E669|E496 E497 E666 E668	1
+059	stat-probability-density-mass	model-lda	E496 E497 E648	E496 E497 E648	1
+059	stat-probability-density-mass	model-qda	E496 E497 E651	E496 E497 E651	1
+059	stat-probability-density-mass	stat-hypothesis-test	E512	E512	1
+059	stat-probability-density-mass	stat-laplace-smoothing	E522	E522	1
+059	stat-probability-density-mass	stat-likelihood	E499	E499	1
+059	stat-probability-density-mass	model-em-algorithm	E499 E672	E499 E672	1
+059	stat-probability-density-mass	model-em-local-optimum	E499 E672 E674	E499 E672 E674	1
+059	stat-probability-density-mass	model-em-monotonicity	E499 E672 E673	E499 E672 E673	1
+059	stat-probability-density-mass	stat-map	E499 E687|E499 E500 E400	E499 E687|E499 E500 E400	1
+059	stat-probability-density-mass	stat-mle	E499 E500	E499 E500	1
+059	stat-random-variable	stat-expectation	E485	E485	1
+059	stat-random-variable	ml-generalization-error	E485 E544	E485 E544	1
+059	stat-random-variable	ml-overfitting-underfitting	E485 E544 E547	E485 E544 E547	1
+059	stat-random-variable	model-tree-overfitting	E485 E544 E547 E621	E485 E544 E547 E621	1
+059	stat-random-variable	model-tree-pruning	E485 E544 E547 E619	E485 E544 E547 E619	1
+059	stat-random-variable	ml-structural-risk-minimization	E485 E544 E546|E485 E513 E545	E485 E544 E546|E485 E513 E545	1
+059	stat-random-variable	model-em-algorithm	E485 E693	E485 E693	1
+059	stat-random-variable	model-em-local-optimum	E485 E693 E674	E485 E693 E674	1
+059	stat-random-variable	model-em-monotonicity	E485 E693 E673	E485 E693 E673	1
+059	stat-random-variable	stat-bias-variance	E485 E515|E485 E486 E516	E485 E515|E485 E486 E516	1
+059	stat-random-variable	model-ensemble-bias-variance	E485 E515 E635|E485 E486 E516 E635	E485 E515 E635|E485 E486 E516 E635	1
+059	stat-random-variable	stat-central-limit-theorem	E485 E520|E485 E486 E521	E485 E520|E485 E486 E521	1
+059	stat-random-variable	stat-covariance	E485 E487	E485 E487	1
+059	stat-random-variable	model-gmm-covariance	E485 E487 E671|E485 E487 E690 E666 E670	E485 E487 E671|E485 E487 E690 E666 E670	1
+059	stat-random-variable	model-lda	E485 E487 E649|E485 E487 E690 E648	E485 E487 E649|E485 E487 E690 E648	1
+059	stat-random-variable	model-pca	E485 E487 E657	E485 E487 E657	1
+059	stat-random-variable	model-explained-variance	E485 E486 E665|E485 E487 E657 E664	E485 E486 E665|E485 E487 E657 E664	1
+059	stat-random-variable	model-pca-covariance	E485 E487 E660|E485 E487 E657 E659	E485 E487 E660|E485 E487 E657 E659	1
+059	stat-random-variable	model-pca-reconstruction	E485 E487 E657 E663	E485 E487 E657 E663	1
+059	stat-random-variable	model-pca-svd	E485 E487 E657 E661	E485 E487 E657 E661	1
+059	stat-random-variable	model-qda	E485 E487 E652|E485 E487 E690 E651	E485 E487 E652|E485 E487 E690 E651	1
+059	stat-random-variable	stat-correlation	E485 E487 E488|E485 E486 E489	E485 E487 E488|E485 E486 E489	1
+059	stat-random-variable	stat-multivariate-gaussian	E485 E487 E690	E485 E487 E690	1
+059	stat-random-variable	model-gmm	E485 E487 E690 E666	E485 E487 E690 E666	1
+059	stat-random-variable	model-gmm-likelihood	E485 E487 E690 E666 E668	E485 E487 E690 E666 E668	1
+059	stat-random-variable	stat-cross-entropy	E485 E504	E485 E504	1
+059	stat-random-variable	model-softmax-regression	E485 E504 E600	E485 E504 E600	1
+059	stat-random-variable	stat-empirical-risk	E485 E513	E485 E513	1
+059	stat-random-variable	stat-kl-divergence	E485 E506	E485 E506	1
+059	stat-random-variable	stat-law-large-numbers	E485 E518	E485 E518	1
+059	stat-random-variable	stat-variance	E485 E486	E485 E486	1
+059	stat-sampling	stat-confidence-interval	E510	E510	1
+059	stat-sampling	stat-hypothesis-test	E511	E511	1
+059	stat-sampling	stat-iid	E492	E492	1
+059	stat-sampling	stat-central-limit-theorem	E492 E519	E492 E519	1
+059	stat-sampling	stat-law-large-numbers	E492 E517	E492 E517	1

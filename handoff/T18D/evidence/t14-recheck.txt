@@ -1,0 +1,16 @@
+E01 classic script, scope scan, references/projection/outside endpoint rejected, B references 2 -> 1 ID
+E02 flow A E done ["A-60-B-61-E","A-60-B-64-C-63-E","A-66-B-64-C-63-E","A-66-B-61-E","A-62-C-64-B-61-E","A-62-C-63-E"] pause/resume 266 reversed rows OK
+E02 flow E A done ["E-61-B-60-A","E-61-B-66-A","E-61-B-64-C-62-A","E-63-C-62-A","E-63-C-64-B-60-A","E-63-C-64-B-66-A"] pause/resume 240 reversed rows OK
+E02 flow A Z unreachable [] pause/resume 161 reversed rows OK
+E02 flow Z A unreachable [] pause/resume 179 reversed rows OK
+E02 model A Z done ["A-65-X-64-Z"] pause/resume 110 reversed rows OK
+E02 model Z A done ["Z-64-X-65-A"] pause/resume 99 reversed rows OK
+E02 model B Z done ["B-60-A-65-X-64-Z","B-66-A-65-X-64-Z"] pause/resume 121 reversed rows OK
+E02 prerequisite S N done ["S-58-P-58-M-58-N","S-58-Q-58-M-58-N"] pause/resume 67 reversed rows OK
+E02 prerequisite N S unreachable [] pause/resume 36 reversed rows OK
+E02 advancement M R done ["M-59-P-59-S-59-R","M-59-Q-59-S-59-R"] pause/resume 67 reversed rows OK
+E02 advancement R M unreachable [] pause/resume 36 reversed rows OK
+E03 all nine types in reverse, B>A 060 A>B#8,A>B#9,B>A#10 initial RS/NM, derived 059, outside/067/wrong type excluded
+E04 all ordered pairs 180 paths 174 exact order OK
+E05 paused continuation and pending query cancelled, late callback ignored A-60-B-61-E,unreachable
+E06 real timers interleaved, depth 12000 x 1, depth 11 x 1024

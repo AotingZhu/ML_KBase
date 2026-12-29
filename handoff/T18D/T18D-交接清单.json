@@ -1,32 +1,373 @@
 {
   "task_id": "T18D",
-  "status": "not_started",
+  "status": "completed_with_open_issues",
   "task_title": "正式关系集图谱回测",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "01 V1.1 @ b521e4cfb2d6415ca70f96261de179f24513d110",
+    "review": "02 @ b521e4cfb2d6415ca70f96261de179f24513d110",
+    "technical": "03 V1.3 @ b521e4cfb2d6415ca70f96261de179f24513d110",
+    "execution": "04 @ b521e4cfb2d6415ca70f96261de179f24513d110",
+    "tests": "05 测试用例及审核报告 @ b521e4cfb2d6415ca70f96261de179f24513d110"
   },
   "direct_dependencies": [
     "T13",
     "T14",
     "T17"
   ],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "handoff/T18D/T18D-交接摘要.md",
+    "handoff/T18D/T18D-证据索引.md"
+  ],
+  "exported_files": [
+    "handoff/T18D/T18D-交接摘要.md",
+    "handoff/T18D/T18D-证据索引.md",
+    "handoff/T18D/T18D-交接清单.json",
+    "handoff/T18D/evidence/bridges.jsonl",
+    "handoff/T18D/evidence/browser.json",
+    "handoff/T18D/evidence/calibration.json",
+    "handoff/T18D/evidence/chains.tsv",
+    "handoff/T18D/evidence/edges.tsv",
+    "handoff/T18D/evidence/flow-more.tsv",
+    "handoff/T18D/evidence/flow.tsv",
+    "handoff/T18D/evidence/model-more.tsv",
+    "handoff/T18D/evidence/model.tsv",
+    "handoff/T18D/evidence/routes.tsv",
+    "handoff/T18D/evidence/scope.jsonl",
+    "handoff/T18D/evidence/slices.jsonl",
+    "handoff/T18D/evidence/views.json",
+    "handoff/T18D/evidence/t14-recheck.txt"
+  ],
+  "changed_files": [
+    "handoff/T18D/T18D-交接摘要.md",
+    "handoff/T18D/T18D-证据索引.md",
+    "handoff/T18D/T18D-交接清单.json",
+    "handoff/T18D/evidence/bridges.jsonl",
+    "handoff/T18D/evidence/browser.json",
+    "handoff/T18D/evidence/calibration.json",
+    "handoff/T18D/evidence/chains.tsv",
+    "handoff/T18D/evidence/edges.tsv",
+    "handoff/T18D/evidence/flow-more.tsv",
+    "handoff/T18D/evidence/flow.tsv",
+    "handoff/T18D/evidence/model-more.tsv",
+    "handoff/T18D/evidence/model.tsv",
+    "handoff/T18D/evidence/routes.tsv",
+    "handoff/T18D/evidence/scope.jsonl",
+    "handoff/T18D/evidence/slices.jsonl",
+    "handoff/T18D/evidence/views.json",
+    "handoff/T18D/evidence/t14-recheck.txt"
+  ],
   "acceptance": {
-    "status": "not_verified",
-    "items": []
+    "status": "completed_with_open_issues",
+    "role": "配合",
+    "scenes": [
+      "08",
+      "10",
+      "16"
+    ],
+    "items": [
+      {
+        "req": "REQ-071",
+        "ac": "AC-071",
+        "evidence": "E02、E06",
+        "scope": "正式四图结构"
+      },
+      {
+        "req": "REQ-072",
+        "ac": "AC-072",
+        "evidence": "E02",
+        "scope": "正式四图结构"
+      },
+      {
+        "req": "REQ-073",
+        "ac": "AC-073",
+        "evidence": "E03",
+        "scope": "正式四图结构"
+      },
+      {
+        "req": "REQ-074",
+        "ac": "AC-074",
+        "evidence": "E03",
+        "scope": "正式四图结构"
+      },
+      {
+        "req": "REQ-075",
+        "ac": "AC-075",
+        "evidence": "E03",
+        "scope": "正式四图结构"
+      },
+      {
+        "req": "REQ-076",
+        "ac": "AC-076",
+        "evidence": "E03",
+        "scope": "正式四图结构"
+      },
+      {
+        "req": "REQ-077",
+        "ac": "AC-077",
+        "evidence": "E03",
+        "scope": "正式四图结构"
+      },
+      {
+        "req": "REQ-078",
+        "ac": "AC-078",
+        "evidence": "E04",
+        "scope": "正式四图结构"
+      },
+      {
+        "req": "REQ-079",
+        "ac": "AC-079",
+        "evidence": "E04",
+        "scope": "正式四图结构"
+      },
+      {
+        "req": "REQ-080",
+        "ac": "AC-080",
+        "evidence": "E04",
+        "scope": "正式四图结构"
+      },
+      {
+        "req": "REQ-081",
+        "ac": "AC-081",
+        "evidence": "E04",
+        "scope": "正式四图结构"
+      },
+      {
+        "req": "REQ-082",
+        "ac": "AC-082",
+        "evidence": "E04",
+        "scope": "正式四图结构"
+      },
+      {
+        "req": "REQ-083",
+        "ac": "AC-083",
+        "evidence": "E04",
+        "scope": "正式四图结构"
+      },
+      {
+        "req": "REQ-084",
+        "ac": "AC-084",
+        "evidence": "E04",
+        "scope": "正式四图结构"
+      },
+      {
+        "req": "REQ-085",
+        "ac": "AC-085",
+        "evidence": "E04",
+        "scope": "正式四图结构"
+      },
+      {
+        "req": "REQ-094",
+        "ac": "AC-094",
+        "evidence": "E01、E05～E08",
+        "scope": "有向图全部不同点对，维度全部不同点对首条及指定续查。响应见 R1"
+      },
+      {
+        "req": "REQ-095",
+        "ac": "AC-095",
+        "evidence": "E01、E05～E08",
+        "scope": "有向图全部不同点对，维度全部不同点对首条及指定续查。响应见 R1"
+      },
+      {
+        "req": "REQ-096",
+        "ac": "AC-096",
+        "evidence": "E01、E05～E08",
+        "scope": "有向图全部不同点对，维度全部不同点对首条及指定续查。响应见 R1"
+      },
+      {
+        "req": "REQ-097",
+        "ac": "AC-097",
+        "evidence": "E01、E05～E08",
+        "scope": "有向图全部不同点对，维度全部不同点对首条及指定续查。响应见 R1"
+      },
+      {
+        "req": "REQ-098",
+        "ac": "AC-098",
+        "evidence": "E01、E05～E08",
+        "scope": "有向图全部不同点对，维度全部不同点对首条及指定续查。响应见 R1"
+      },
+      {
+        "req": "REQ-099",
+        "ac": "AC-099",
+        "evidence": "E01、E05～E08",
+        "scope": "有向图全部不同点对，维度全部不同点对首条及指定续查。响应见 R1"
+      },
+      {
+        "req": "REQ-100",
+        "ac": "AC-100",
+        "evidence": "E01、E05～E08",
+        "scope": "有向图全部不同点对，维度全部不同点对首条及指定续查。响应见 R1"
+      },
+      {
+        "req": "REQ-147",
+        "ac": "AC-147",
+        "evidence": "E01、E05～E08、E09",
+        "scope": "有向图按根 89 对并列顺序一致。维度 33,800 对默认一致，60 对全部、8 对前 128 条复核，其他并列顺序及真实页面恢复和跨会话未全核。"
+      }
+    ],
+    "boundaries": [
+      "EX-001～008",
+      "REQ-162"
+    ]
   },
   "evidence": {
     "index_file": "handoff/T18D/T18D-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T18D/evidence/bridges.jsonl",
+      "handoff/T18D/evidence/browser.json",
+      "handoff/T18D/evidence/calibration.json",
+      "handoff/T18D/evidence/chains.tsv",
+      "handoff/T18D/evidence/edges.tsv",
+      "handoff/T18D/evidence/flow-more.tsv",
+      "handoff/T18D/evidence/flow.tsv",
+      "handoff/T18D/evidence/model-more.tsv",
+      "handoff/T18D/evidence/model.tsv",
+      "handoff/T18D/evidence/routes.tsv",
+      "handoff/T18D/evidence/scope.jsonl",
+      "handoff/T18D/evidence/slices.jsonl",
+      "handoff/T18D/evidence/views.json",
+      "handoff/T18D/evidence/t14-recheck.txt"
+    ]
   },
-  "known_issues": [],
+  "known_issues": [
+    "P1-01 实施前材料供方、三平台可用时间及 T02B/T20 环境清单缺少确认记录。保留缺项合并，T19 前置资格待独立复审。",
+    "R1 流程图响应波动，交 T14、T19 复核场景 10、16。",
+    "维度余路仅 60 对查尽及 8 对前缀。file://、界面及三平台未核实。",
+    "沿用 T17 来源限制，E384 辅助索引少列 SRC-SK，三元组一致。"
+  ],
   "downstream_tasks": [
     "T19"
-  ]
+  ],
+  "task_version": "T18D v1.1",
+  "branch": "task/T18D",
+  "input_commit": "b521e4cfb2d6415ca70f96261de179f24513d110",
+  "dependency_versions": {
+    "T13": {
+      "version": "T13 v1",
+      "merge": "17ec3ce2d591febf3365bd5336715fdaddc60eea",
+      "status": "completed"
+    },
+    "T14": {
+      "version": "T14 v1",
+      "merge": "565a203d2458b0c3e6626db04127c9fabcfdbeb1",
+      "status": "completed"
+    },
+    "T17": {
+      "version": "T17-v1",
+      "merge": "b521e4cfb2d6415ca70f96261de179f24513d110",
+      "status": "completed_with_open_issues"
+    }
+  },
+  "input_files": [
+    "baseline/01-需求规格书-冻结版.md",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md",
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-基线索引.md",
+    "execution/cards/T18D.md",
+    "execution/excerpts/T18D-01-需求依据.md",
+    "execution/excerpts/T18D-03-技术依据.md",
+    "handoff/T13/T13-交接清单.json",
+    "handoff/T13/T13-交接摘要.md",
+    "runtime/assets/js/graphs.js",
+    "handoff/T14/T14-交接清单.json",
+    "handoff/T14/T14-交接摘要.md",
+    "runtime/assets/js/paths.js",
+    "handoff/T17/T17-交接清单.json",
+    "handoff/T17/T17-交接摘要.md",
+    "source/catalog.json",
+    "handoff/T17/index.json",
+    "handoff/T17/relations.json",
+    "handoff/T17/ratings.json",
+    "handoff/T17/input/05-01-机器学习知识体系规划方案.md",
+    "handoff/T17/input/05-02-知识点基础信息表.xlsx",
+    "handoff/T17/input/05-03-流程维度知识目录.xlsx",
+    "handoff/T17/input/05-04-模型维度知识目录.xlsx",
+    "handoff/T17/input/05-05-知识关系及依据表.xlsx",
+    "handoff/T17/input/05-06-六因素评分及调级依据表.xlsx",
+    "handoff/T17/input/05-07-知识来源索引.xlsx",
+    "handoff/T17/input/05-08-业务材料质量审核报告.md",
+    "handoff/T17/input/05-09-T17业务材料交接说明.md",
+    "handoff/T14/evidence/expected.json",
+    "handoff/T14/evidence/check.cjs",
+    "handoff/T02B/T02B-交接摘要.md",
+    "handoff/T02B/T02B-证据索引.md",
+    "baseline/04-执行提示词-冻结版.md"
+  ],
+  "sha256": {
+    "baseline/01-需求规格书-冻结版.md": "7c70dd0a12913038da598ef551e169bdcc7124fb1c5e2ab7eabfaf0b9015b5bf",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md": "21da16e02a6a29b515e2fc58b2f096b0c6e9cd965b17a837567d978d5326950d",
+    "execution/00-A轮执行契约.md": "c8490cf92405f8cde22033505a7292fe575d4990803ac5ddec495983134a0f40",
+    "execution/00-任务依赖与交接规则.md": "768382c6c8053cafa83f4f4fc5fa6e4816fab522421884d2bcae09f1e2c6edd5",
+    "execution/00-公共执行契约.md": "0c8ae171888d881e8aca21a8147cea4b88de8a5fbab91ab46c68886cfcd778b7",
+    "execution/00-基线索引.md": "3d0dc38944c5f8d97918d865f7a5d6eaeffd366bff57daee2424daeec3ca5dab",
+    "execution/cards/T18D.md": "d61f17d067552e8f796279577fe674d4a8ec6aa30614b362ff8acce9884e355a",
+    "execution/excerpts/T18D-01-需求依据.md": "4aa8665b42d01cac5d3ce3a28eb9d01c57f2b4e344e073f4ea0a6861ef95d0e9",
+    "execution/excerpts/T18D-03-技术依据.md": "f19870a45b6080d3130e72a0163f68761cdf1aff91e6a56b246b0164fd9c1b36",
+    "handoff/T13/T13-交接清单.json": "1e9beced5635f9dbbc7449f06ea11bc1d3b97cc6dd055ddb66598d8793dfd4df",
+    "handoff/T13/T13-交接摘要.md": "9272cf17ed52cab46215bc946d48e8ae066b5a5347d214d539c9bebcb795c19b",
+    "runtime/assets/js/graphs.js": "069f86e624f184d03f98e574521aa7480391e5188196348b00bc095076b4419c",
+    "handoff/T14/T14-交接清单.json": "17f6b9c0bc3a28090ba5f3ba231a46e7125448c9e2451ed10364cd6c8b1aca90",
+    "handoff/T14/T14-交接摘要.md": "966e20526db19893cc37b2c8e4ae06f4e1dfcadbf23f1fe7faea84855a02e0bc",
+    "runtime/assets/js/paths.js": "303c030b0c12233e5e7cb880a6e58bce7def541342068fe1eb60b2380c6d5255",
+    "handoff/T17/T17-交接清单.json": "dce557a64ccc9941b048caa4df6baf6471891ec351d36dc1fcf890769cdea253",
+    "handoff/T17/T17-交接摘要.md": "5bc0b6deda18e0537bcb63f92f0efd2322baeb0d0e4048733a236a23298822f3",
+    "source/catalog.json": "b58246f402998c6c4badffe36da06210bcb9e3223e96285b3fba3ac9c7daa0d2",
+    "handoff/T17/index.json": "6700616e0c590d85b7bccc3dbc7b66d6ed8121b916ac20d8d4c1b8c1bd8233c7",
+    "handoff/T17/relations.json": "80d56d4d3b6d67f3fe5dab50bd8fa70c53d1d1a40a1771b93de46c1acd9a8948",
+    "handoff/T17/ratings.json": "873aebe6d169e10587392341d076756b9a24d4aefa2164d6b61e7a99919a408f",
+    "handoff/T17/input/05-01-机器学习知识体系规划方案.md": "40df022822936ac243de669b28bff5a5ab8a241959efebadd9736942d987ab47",
+    "handoff/T17/input/05-02-知识点基础信息表.xlsx": "9949a76a9091aac5682b395b891541a85f4d414fa440648bd88b4c90c78eca25",
+    "handoff/T17/input/05-03-流程维度知识目录.xlsx": "883c106f8e0cf39c5bdb7fb28dffc426c661e1d8caa1ac45f638356581a70cb2",
+    "handoff/T17/input/05-04-模型维度知识目录.xlsx": "6567e46f9002805735132a5a54d3f746f803e91f6f95426f7f21cf52922eff7a",
+    "handoff/T17/input/05-05-知识关系及依据表.xlsx": "f03a90b7f9c317183d9100afbc84b567ee321fbfa54639f35b4bb703ef10d280",
+    "handoff/T17/input/05-06-六因素评分及调级依据表.xlsx": "7d3c9e6f3c3704ae3fe828f10e0134a349c5875b77ee05ed35fa5b40b5e07028",
+    "handoff/T17/input/05-07-知识来源索引.xlsx": "f739974c30e944700ad46950cb2f81e02d71609c80b47ddfd9ebd22b1f8e9ff7",
+    "handoff/T17/input/05-08-业务材料质量审核报告.md": "f9ba76af601585c5382166c27c539772b6d4d26d2b031ef92b39888fb38484cc",
+    "handoff/T17/input/05-09-T17业务材料交接说明.md": "73c962005bea2b62b86ef24b513f300095d0676c0195d9c5b176459aacc6700e",
+    "handoff/T18D/T18D-交接摘要.md": "e27ff8481b6222229d1ccf2cde3033467744b71ece89d39bb33f077c67b7ca50",
+    "handoff/T18D/T18D-证据索引.md": "96a8ef562b73f24812fe01cbbd78ec123837ae77e1776098949dbf744e65b151",
+    "handoff/T18D/evidence/bridges.jsonl": "9c55eed9e059297582c4ba469b2fac600696383d9f1d57ad90d7327de1ea4347",
+    "handoff/T18D/evidence/browser.json": "c9815e2d97cd2bd7ec617ed9edb4bf0a122b57e52b0195c0d8618bcd9279cc34",
+    "handoff/T18D/evidence/calibration.json": "e6440bb92f8e870d1875c8ebe47ad2d4fa0e76a5dd743be59787860910b24e89",
+    "handoff/T18D/evidence/chains.tsv": "4423c04969912a064ace5602adfafbd295f9e1d583d2d33df6705bd67ef231e1",
+    "handoff/T18D/evidence/edges.tsv": "dd51d2dab8225b37444abbc21f2d2095d7494c805f67f8c301c6f55b5c9b2b41",
+    "handoff/T18D/evidence/flow-more.tsv": "fcd2d24510676cc9a2c14fed891cc3bd09b3eef3f04636678e834a94fb405328",
+    "handoff/T18D/evidence/flow.tsv": "f1e9adabc9fe16a5dd485ace3fe70b8120fad6c80b12f9153ef5e576fa7d9a10",
+    "handoff/T18D/evidence/model-more.tsv": "2452e554bf1c476411c81c3300f35cbf702e276c42833dd3a3f1eac308627246",
+    "handoff/T18D/evidence/model.tsv": "1b0dcee08d72417dca6a165deb62968cf15f31dca817ed90b862acfd68b9267a",
+    "handoff/T18D/evidence/routes.tsv": "d34db46d61a4e9af12f694be8d12a361adc14d945002ad988817db00e0557ece",
+    "handoff/T18D/evidence/scope.jsonl": "9b3df34adc8257eb0b8abd0239fd975ef35067f977254f0960a0ea6df67dc75f",
+    "handoff/T18D/evidence/slices.jsonl": "3d46dc5438aba11a999d7bbe3528c43a0c97c218935597c36e9f32a11c1a2792",
+    "handoff/T18D/evidence/views.json": "2c280a7f276074a98f10f10ddee17bf126b2ae6fced87c4797a1ec775c269f98",
+    "handoff/T14/evidence/expected.json": "f0d9921e6bd39cbf4ff03ca31bf2b47ba4c5afde380504fc45681b3a4e317b16",
+    "handoff/T14/evidence/check.cjs": "c359b199a0f2911f2bcacf1180c3fed560371d86b65a478100a97bde960e0fda",
+    "handoff/T02B/T02B-交接摘要.md": "cc25284eb7a04035dee0ff9a69faef9ec3b6d79b2a67d40910582ab87fcc2082",
+    "handoff/T02B/T02B-证据索引.md": "581f993fef15b1a03d7922835985dfb9a26c78b9e29739970e039cd597f0f080",
+    "baseline/04-执行提示词-冻结版.md": "eec912bbab885bc5be97bc1d8b88745f518d4b3c3122f27d709df2a13ffb34ad",
+    "handoff/T18D/evidence/t14-recheck.txt": "f76c852953cf8f37c718f9e04be78bbdf7808f8d4f1651d261f3e5290131d632"
+  },
+  "revision": {
+    "from": "262abb38b94f2456278d54c94dcee1303b45608c",
+    "report": "T18D-A轮独立审核报告.md",
+    "report_sha256": "b36c7fc78f637e421eb54b821ddc0158805edec2cc180e480b4cbf890faf3a51",
+    "original_decision": "C",
+    "user_response": "暂无补充，保留缺项合并",
+    "preimplementation_confirmation": "incomplete",
+    "t19_prerequisite_verified": false,
+    "rereview": "pending",
+    "additional_inputs": [
+      "handoff/T14/evidence/expected.json",
+      "handoff/T14/evidence/check.cjs",
+      "handoff/T02B/T02B-交接摘要.md",
+      "handoff/T02B/T02B-证据索引.md",
+      "baseline/04-执行提示词-冻结版.md"
+    ],
+    "files": [
+      "handoff/T18D/T18D-交接摘要.md",
+      "handoff/T18D/T18D-证据索引.md",
+      "handoff/T18D/T18D-交接清单.json",
+      "handoff/T18D/evidence/t14-recheck.txt"
+    ]
+  }
 }
