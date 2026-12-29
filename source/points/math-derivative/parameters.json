@@ -1,0 +1,81 @@
+{
+  "parameters": [
+    {
+      "id": "basePoint",
+      "label": "基点 a",
+      "default": 1,
+      "min": -2,
+      "max": 2,
+      "precision": 2,
+      "step": 0.01
+    },
+    {
+      "id": "stepSize",
+      "label": "增量绝对值 |Δx|",
+      "default": 0.5,
+      "min": 0.001,
+      "max": 1,
+      "precision": 3,
+      "step": 0.001
+    },
+    {
+      "id": "side",
+      "label": "采样点相对基点的位置",
+      "default": "右侧",
+      "options": [
+        "左侧",
+        "右侧"
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "label": "右侧远点",
+      "values": {
+        "basePoint": 1,
+        "stepSize": 0.5,
+        "side": "右侧"
+      }
+    },
+    {
+      "label": "左侧等距点",
+      "values": {
+        "basePoint": 1,
+        "stepSize": 0.5,
+        "side": "左侧"
+      }
+    },
+    {
+      "label": "右侧近点",
+      "values": {
+        "basePoint": 1,
+        "stepSize": 0.1,
+        "side": "右侧"
+      }
+    },
+    {
+      "label": "左侧近点",
+      "values": {
+        "basePoint": 1,
+        "stepSize": 0.1,
+        "side": "左侧"
+      }
+    },
+    {
+      "label": "水平切线处",
+      "values": {
+        "basePoint": 0,
+        "stepSize": 0.5,
+        "side": "右侧"
+      }
+    },
+    {
+      "label": "较陡切线处",
+      "values": {
+        "basePoint": 2,
+        "stepSize": 0.5,
+        "side": "右侧"
+      }
+    }
+  ]
+}
