@@ -1,0 +1,299 @@
+[
+  {
+    "agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "online": false,
+    "tests": [
+      {
+        "name": "flow",
+        "a": "model-boosting",
+        "b": "opt-convex-set",
+        "n": 128,
+        "beats": 165,
+        "maxGap": 73.7,
+        "end": "path",
+        "state": "waiting",
+        "pathDiff": 0,
+        "firstMs": 91,
+        "p95Ms": 16.9,
+        "maxMs": 91,
+        "paths": 128
+      },
+      {
+        "name": "model",
+        "a": "ml-feature-selection",
+        "b": "model-feature-importance",
+        "n": 128,
+        "beats": 163,
+        "maxGap": 13.6,
+        "end": "path",
+        "state": "waiting",
+        "pathDiff": 0,
+        "firstMs": 22.1,
+        "p95Ms": 11.9,
+        "maxMs": 34.7,
+        "paths": 128
+      },
+      {
+        "name": "prerequisite",
+        "a": "model-normal-equation",
+        "b": "math-vector",
+        "n": 7,
+        "beats": 7,
+        "maxGap": 4.1,
+        "end": "done",
+        "state": "finished",
+        "pathDiff": 0,
+        "firstMs": 4.4,
+        "p95Ms": 4.6,
+        "maxMs": 4.6,
+        "paths": 6
+      },
+      {
+        "name": "advancement",
+        "a": "math-vector",
+        "b": "model-normal-equation",
+        "n": 7,
+        "beats": 8,
+        "maxGap": 19.5,
+        "end": "done",
+        "state": "finished",
+        "pathDiff": 0,
+        "firstMs": 20.4,
+        "p95Ms": 20.4,
+        "maxMs": 20.4,
+        "paths": 6
+      }
+    ],
+    "pause": [
+      "paused",
+      0
+    ],
+    "resume": [
+      "waiting",
+      1,
+      [
+        "math-inner-product",
+        "math-vector"
+      ],
+      "REQ-058"
+    ],
+    "nextPause": [
+      "paused",
+      1
+    ],
+    "nextResume": [
+      "waiting",
+      2,
+      69
+    ],
+    "switched": [
+      "cancelled",
+      2,
+      {
+        "status": "unreachable",
+        "message": "无有效路径"
+      }
+    ]
+  },
+  {
+    "agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "online": false,
+    "tests": [
+      {
+        "name": "flow",
+        "a": "model-boosting",
+        "b": "opt-convex-set",
+        "n": 128,
+        "beats": 170,
+        "maxGap": 34.3,
+        "end": "path",
+        "state": "waiting",
+        "pathDiff": 0,
+        "firstMs": 96.6,
+        "p95Ms": 7.3,
+        "maxMs": 105.9,
+        "paths": 128
+      },
+      {
+        "name": "model",
+        "a": "ml-feature-selection",
+        "b": "model-feature-importance",
+        "n": 128,
+        "beats": 161,
+        "maxGap": 11.1,
+        "end": "path",
+        "state": "waiting",
+        "pathDiff": 0,
+        "firstMs": 19.9,
+        "p95Ms": 7.9,
+        "maxMs": 24.1,
+        "paths": 128
+      },
+      {
+        "name": "prerequisite",
+        "a": "model-normal-equation",
+        "b": "math-vector",
+        "n": 7,
+        "beats": 8,
+        "maxGap": 4.4,
+        "end": "done",
+        "state": "finished",
+        "pathDiff": 0,
+        "firstMs": 4.8,
+        "p95Ms": 5.7,
+        "maxMs": 5.7,
+        "paths": 6
+      },
+      {
+        "name": "advancement",
+        "a": "math-vector",
+        "b": "model-normal-equation",
+        "n": 7,
+        "beats": 8,
+        "maxGap": 5.1,
+        "end": "done",
+        "state": "finished",
+        "pathDiff": 0,
+        "firstMs": 5.9,
+        "p95Ms": 5.9,
+        "maxMs": 5.9,
+        "paths": 6
+      }
+    ],
+    "pause": [
+      "paused",
+      0
+    ],
+    "resume": [
+      "waiting",
+      1,
+      [
+        "math-inner-product",
+        "math-vector"
+      ],
+      "REQ-058"
+    ],
+    "nextPause": [
+      "paused",
+      1
+    ],
+    "nextResume": [
+      "waiting",
+      2,
+      69
+    ],
+    "switched": [
+      "cancelled",
+      2,
+      {
+        "status": "unreachable",
+        "message": "无有效路径"
+      }
+    ]
+  },
+  {
+    "agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "online": false,
+    "tests": [
+      {
+        "start": 879.7,
+        "name": "flow",
+        "a": "model-boosting",
+        "b": "opt-convex-set",
+        "n": 128,
+        "beats": 162,
+        "maxGap": 31.4,
+        "end": "path",
+        "state": "waiting",
+        "finish": 1637.3,
+        "pathDiff": 0,
+        "firstMs": 64.3,
+        "p95Ms": 5.8,
+        "maxMs": 108.8,
+        "paths": 128
+      },
+      {
+        "start": 1637.6,
+        "name": "model",
+        "a": "ml-feature-selection",
+        "b": "model-feature-importance",
+        "n": 128,
+        "beats": 165,
+        "maxGap": 12.3,
+        "end": "path",
+        "state": "waiting",
+        "finish": 2344,
+        "pathDiff": 0,
+        "firstMs": 24.9,
+        "p95Ms": 8.5,
+        "maxMs": 48.4,
+        "paths": 128
+      },
+      {
+        "start": 2344,
+        "name": "prerequisite",
+        "a": "model-normal-equation",
+        "b": "math-vector",
+        "n": 7,
+        "beats": 7,
+        "maxGap": 5,
+        "end": "done",
+        "state": "finished",
+        "finish": 2374,
+        "pathDiff": 0,
+        "firstMs": 4.5,
+        "p95Ms": 4.8,
+        "maxMs": 4.8,
+        "paths": 6
+      },
+      {
+        "start": 2374,
+        "name": "advancement",
+        "a": "math-vector",
+        "b": "model-normal-equation",
+        "n": 7,
+        "beats": 8,
+        "maxGap": 4.6,
+        "end": "done",
+        "state": "finished",
+        "finish": 2406.6,
+        "pathDiff": 0,
+        "firstMs": 4.7,
+        "p95Ms": 7,
+        "maxMs": 7,
+        "paths": 6
+      }
+    ],
+    "longTasks": [],
+    "pause": [
+      "paused",
+      0
+    ],
+    "resume": [
+      "waiting",
+      1,
+      [
+        "math-inner-product",
+        "math-vector"
+      ],
+      "REQ-058"
+    ],
+    "nextPause": [
+      "paused",
+      1
+    ],
+    "nextResume": [
+      "waiting",
+      2,
+      69
+    ],
+    "switched": [
+      "cancelled",
+      2,
+      {
+        "status": "unreachable",
+        "message": "无有效路径"
+      }
+    ]
+  }
+]
