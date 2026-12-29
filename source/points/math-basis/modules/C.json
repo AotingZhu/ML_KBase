@@ -1,0 +1,93 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "以下采用实数域，并把V限定为带有固定参照基的d维实向量空间；当写成R^d时，固定参照基取标准基。抽象向量v是空间中的对象，v在固定参照系中的坐标用一个d×1列向量表示。选定基B=(b₁,…,b_d)后，B=[b₁ … b_d]的每一列都是相应基向量在固定参照系下的坐标，c_B则是待表示向量相对于基B的系数列。下面的表达先说明“能够表示整个空间”与“表示唯一”这两个条件，再说明坐标列如何重构向量。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-basis-condition",
+      "file": "basis-condition.tex",
+      "display": "basis-condition"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-basis-condition-note",
+      "source": "在此表达式中，span表示所有有限线性组合构成的集合。右侧的两项分别对应覆盖性和唯一性。这里的d是空间维数，基中恰好有d个向量是有限维空间的标准情形。所有列向量都默认写在前面说明的固定参照系中。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-reconstruction",
+      "file": "coordinate-reconstruction.tex",
+      "display": "coordinate-reconstruction"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-reconstruction-note",
+      "source": "在此约定下，v是待表示向量在固定参照系中的d×1坐标列，c_B是它相对于基B的d×1系数列，B的各列是基向量在同一固定参照系中的坐标。求和中的c_i是标量，乘以对应的d×1向量b_i后再逐项相加。矩阵乘法B c_B只是同一重构过程的紧凑写法，维度为(d×d)(d×1)=d×1。",
+      "marks": [
+        {
+          "start": 98,
+          "end": 100,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-matrix"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-unique-coordinate",
+      "file": "coordinate-unique.tex",
+      "display": "coordinate-unique"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-unique-coordinate-note",
+      "source": "因为B的列构成基，所以B可逆。B⁻¹v表示用B的逆矩阵作用于固定参照系中的坐标列v，得到向量v相对于基B的坐标列。只有在基已经确定且B为方阵可逆时，才可以使用这个表达。",
+      "marks": [
+        {
+          "start": 24,
+          "end": 27,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-matrix-inverse"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-change",
+      "file": "change-of-basis.tex",
+      "display": "change-of-basis"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-change-note",
+      "source": "B和C分别由两组基向量组成，它们的列都使用同一个固定参照系表示。c_B和c_C是同一个抽象向量v在两组基下的系数列。等式左、右两端都表示同一个固定参照系中的坐标列v，所以新坐标由C⁻¹B作用在旧坐标上得到。B或C的列可以作为基向量在固定参照系下的坐标列，但它们不是待表示向量在该基下的系数列。只有先明确旧坐标到新坐标的方向，才可决定是否使用相应的逆矩阵。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-example",
+      "file": "basis-example.tex",
+      "display": "basis-example"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example-note",
+      "source": "例子中B是标准基，C的两列分别是(1,0)ᵀ和(1,1)ᵀ。固定向量v=(3,2)ᵀ在B下的坐标是(3,2)ᵀ，在C下的坐标是(1,2)ᵀ。用C的两列重构得到1(1,0)ᵀ+2(1,1)ᵀ=(3,2)ᵀ，说明对象没有改变，改变的是坐标描述。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

@@ -1,0 +1,71 @@
+{
+  "id": "math-basis",
+  "items": {
+    "A": {
+      "applicable": true,
+      "basis": "同一支箭头放在直角网格与斜网格中，端点不动，沿两条轴走的格数却会改变。这能把向量本身与坐标列区分开来（05-02 基与坐标，SRC-STRANG、SRC-MML）。"
+    },
+    "B": {
+      "applicable": true,
+      "basis": "生成性保证每个向量都能表示，线性无关保证表示唯一。缺少其中任一条件，都不能用这组向量为整个空间指定唯一坐标（T17 E006、E007）。"
+    },
+    "C": {
+      "applicable": true,
+      "basis": "换基时必须区分基矩阵的列、相对于该基的系数列以及固定参照系中的向量，否则容易把坐标变换方向写反。"
+    },
+    "D": {
+      "sourceUnclear": true,
+      "basis": "只给出换基矩阵难以判断哪组基要取逆。须从同一向量的两种展开出发，借助新基的可逆性推出新坐标，并交代唯一性。"
+    },
+    "E": {
+      "visualRelation": true,
+      "basis": "在同一平面叠放两套基轴，分别画出沿各基向量的分量及合成向量，可以直接核对两条分解路径为何共用一个终点。"
+    },
+    "F": {
+      "reproducible": true,
+      "codeHelps": true,
+      "basis": "给定两组满秩基和一个向量，可以求解坐标并从两组系数分别重构向量。代码比较重构残差，可识别把非正交基的转置误用作逆矩阵的错误。"
+    },
+    "G": {
+      "clearScenario": true,
+      "independentValue": true,
+      "basis": "在 T17 收录的 PCA 分支，主轴给出新的坐标方向。区分保留全部主轴的换基与只保留部分主轴的降维，直接影响对样本能否无损重构的判断。"
+    },
+    "H": {
+      "confusable": true,
+      "similar": true,
+      "alternative": false,
+      "basis": "线性无关组与基都保证其张成空间内的表示唯一，前者可能没有张成指定空间。选取坐标系还要检查能否覆盖目标空间，单凭无关性不能替代基的判定。"
+    },
+    "I": {
+      "motivation": true,
+      "limits": true,
+      "improvement": true,
+      "basis": "选基是为了让表示适合后续计算。基向量近乎共线时，较大的异号系数可能相互抵消，坐标对扰动敏感，值得分析改用正交归一基的好处及其对原坐标含义的影响。"
+    }
+  },
+  "materials": {
+    "A": "modules/A.json",
+    "B": "modules/B.json",
+    "C": "modules/C.json"
+  },
+  "facts": {
+    "staticInsufficient": {
+      "value": false,
+      "basis": "将同一终点和两套平行四边形并列标出，读者能同时看清哪些量保持不变、哪些系数随基而变。两组基之间的过渡轨迹不参与唯一性或换基方向的解释。"
+    },
+    "adjustable": {
+      "value": true,
+      "basis": "在保持两根平面基向量线性无关的范围内，可以改变基的方向或长度，并保持待表示向量固定。"
+    },
+    "observable": {
+      "value": true,
+      "basis": "可对照换基前后的系数列、分量箭头以及两次合成后重合的端点。"
+    },
+    "explanationInsufficient": {
+      "value": false,
+      "basis": "一组正交基与一组斜基对同一向量的分解，加上两次重构的等式，已足以说明坐标依赖于基。任意拖动基轴不会补充这一结论所需的条件。"
+    }
+  },
+  "demo": null
+}
