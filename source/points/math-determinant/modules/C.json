@@ -1,0 +1,61 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "以下令 A 为 n×n 实方阵，并把它的列向量写成 a₁,…,aₙ。det(A) 是一个实数。几何解释中的有向体积允许为正、为负或为零，而普通体积是它的绝对值。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-columns",
+      "file": "square-columns.tex",
+      "display": "square-columns"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-columns-note",
+      "source": "A 的列向量是标准基向量经过线性变换后的像。det(A) 的符号记录列的有向取向，|det(A)| 是非负体积缩放因子。只有 A 为方阵时，输入和输出维度相同，才有这里的 n 维体积倍率。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-invertibility",
+      "file": "zero-invertibility.tex",
+      "display": "zero-invertibility"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-invertibility-note",
+      "source": "这些等价关系要求 A 是 n×n 方阵。det(A)=0 表示列向量线性相关，线性变换把某些非零方向压到同一低维子空间，因此不存在逆矩阵。det(A)≠0 则表示列向量线性无关、满秩且 A 可逆。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-eigenvalues",
+      "file": "eigenvalue-product.tex",
+      "display": "eigenvalue-product"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-eigenvalues-note",
+      "source": "λ₁,…,λₙ 是 A 的全部特征值，按代数重数计数。行列式是它们的乘积，矩阵迹是它们的和。二者都是标量摘要，却保留不同信息，不能互换。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-trace-rank",
+      "file": "trace-rank-boundary.tex",
+      "display": "trace-rank-boundary"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-trace-rank-note",
+      "source": "rank(A) 记录列空间维数。它能判断是否满秩并刻画缺失的独立方向，但不提供行列式的体积倍率和取向符号。近似为零的行列式还可能只是尺度很小，不能仅凭这个数判断问题的条件性。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

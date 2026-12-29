@@ -1,0 +1,77 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "以下先讨论一元实函数 f:D→R 在基点 a∈D 处的导数。取非零增量 Δx，使 a+Δx∈D。基点 a、输入增量 Δx、函数增量 Δf 和差商分别是不同对象，不能用同一个符号混写。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-increment",
+      "file": "increment-and-quotient.tex",
+      "display": "increment-and-quotient"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-increment-note",
+      "source": "这里 a 是固定基点，Δx 是非零输入增量，Δf 是对应的函数增量，q_f(a,Δx) 是差商。差商只在 Δx≠0 时定义，先有差商，才谈它随 Δx 趋近零的极限。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-limit",
+      "file": "derivative-limit.tex",
+      "display": "derivative-limit"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-limit-note",
+      "source": "导数是基点 a 处差商的极限。极限表示从定义域允许的非零增量逼近零时的趋近值，而不是把零增量直接代入分母。若左右逼近得到不同结果，导数在该点不存在。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-linearization",
+      "file": "local-linearization.tex",
+      "display": "local-linearization"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-linearization-note",
+      "source": "第一项 f′(a)Δx 是局部线性的一阶预测，r(Δx) 是未被线性项解释的余项。r(Δx)/Δx→0 等价于 r(Δx)=o(Δx)。这个结论不等于 r(Δx)=O((Δx)^2)；后者需要额外条件，例如 f 在基点邻域具有适当的二阶导数有界性。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-second-order",
+      "file": "second-order-condition.tex",
+      "display": "second-order-condition"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-second-order-note",
+      "source": "最后一个表达式只在额外条件成立时使用。若 f 在 a 的邻域二阶可导且 f′′ 有界，可以把余项写成二阶量级。仅知道一阶可微时，应停留在 o(Δx) 的表述。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-gradient-boundary",
+      "source": "对 f:R^d→R，梯度 ∇f(a) 是由各坐标偏导组成的向量，而导数 Df(a) 是把任意方向增量映射为一阶输出变化的线性映射。只有在明确输入维度、输出维度和所选表示后，才能把导数写成标量、向量或矩阵。",
+      "marks": [
+        {
+          "start": 10,
+          "end": 12,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-gradient"
+          ]
+        }
+      ]
+    }
+  ],
+  "derivation": []
+}

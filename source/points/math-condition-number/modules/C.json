@@ -1,0 +1,61 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "以下以实数域中的非奇异方阵 A 为主要对象。向量范数记为 ||·||，矩阵范数采用与该向量范数诱导的范数。基准线性系统为 Ax=b，解为 x；扰动右端项后写成 b+Δb，解增量写成 Δx。相对误差的分母必须是明确且非零的基准量。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-relative-errors",
+      "file": "relative-errors.tex",
+      "display": "relative-errors"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-relative-errors-note",
+      "source": "第一项是输入右端项的相对扰动，第二项是解的相对扰动。它们只有在 b≠0 且 x≠0 时才按这里的形式定义。若研究的是矩阵输入扰动，还必须另外说明 ΔA 以及对应的扰动模型，不能把它忽略为右端项扰动。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-bound",
+      "file": "worst-case-bound.tex",
+      "display": "worst-case-bound"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-bound-note",
+      "source": "由 Δx=A⁻¹Δb 先得到 ||Δx||≤||A⁻¹||||Δb||，再由 ||b||=||Ax||≤||A||||x|| 得到相对误差上界。这里的 κ(A) 是最坏情况放大界，表示对所有满足条件的方向都成立的上界，不表示每一次扰动都会达到该数值。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-condition-number",
+      "file": "condition-number.tex",
+      "display": "condition-number"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-condition-number-note",
+      "source": "条件数使用同一种范数的正向矩阵范数和逆矩阵范数相乘。整体把 A 乘以任意非零标量会同时改变两项的尺度而保持条件数不变。二范数下 σ_max(A) 和 σ_min(A) 分别是最大、最小奇异值，非奇异性保证 σ_min(A)>0。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-induced-norm",
+      "file": "induced-norm.tex",
+      "display": "induced-norm"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-induced-norm-note",
+      "source": "诱导矩阵范数把矩阵对单位方向的最大伸缩写成最大值。改变向量范数就可能改变矩阵范数和条件数的数值，因此比较不同报告时必须先核对范数选择。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

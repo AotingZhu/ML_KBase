@@ -42,7 +42,11 @@
       "basis": "局部线性化降低了预测微小变化的成本，但在尖点两侧斜率可不一致，在曲率较大的区域有限步预测也会失准。需要讨论可微性检查以及缩小近似区间的作用。"
     }
   },
-  "materials": {},
+  "materials": {
+    "A": "modules/A.json",
+    "B": "modules/B.json",
+    "C": "modules/C.json"
+  },
   "facts": {
     "staticInsufficient": {
       "value": true,

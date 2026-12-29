@@ -1,0 +1,85 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-core",
+      "source": "核心思想是把方阵的列向量看成标准基向量在线性变换下的像。列向量张成的平行多面体的有向体积由行列式给出。列向量线性相关时，有向体积退化为零，变换丢失一个或多个方向的信息。",
+      "marks": [
+        {
+          "start": 9,
+          "end": 12,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-vector"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "anchor": "b-mechanism",
+      "source": "计算和推理可以沿三条等价线索进行。几何上看体积倍率和取向，代数上看行列式是否为零，线性方程上看矩阵是否可逆。交换两列会翻转符号，缩放一列会按同一比例缩放行列式，列相关会使行列式为零。这些性质共同连接局部计算与全局判据。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-prerequisite",
+      "source": "适用前提是 A 为 n×n 方阵，并且涉及体积时各列在同一个 n 维空间中表示。特征值乘积要按代数重数计入全部 n 个特征值。正定协方差的密度解释还需要协方差对称且正定，不能只因行列式非零就声称它是正定。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-misconception",
+      "source": "常见误解包括把 |det(A)| 和 det(A) 混为一谈，把零行列式解释成“所有元素为零”，以及把行列式绝对值很小直接当成数值算法一定不稳定。行列式为零等价于列相关和不可逆；数值敏感性还要结合尺度、奇异值或条件数判断。",
+      "marks": [
+        {
+          "start": 85,
+          "end": 88,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-matrix-inverse"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "anchor": "b-boundary",
+      "source": "行列式、迹和秩都把矩阵映射成较低维摘要，但含义不同。行列式是特征值的乘积并保留取向和体积倍率，迹是特征值的和，秩描述独立方向的数量。行列式能判定方阵是否可逆，却不能单独替代秩对缺失维度的刻画，也不能替代条件数对近奇异敏感性的诊断。",
+      "marks": [
+        {
+          "start": 4,
+          "end": 5,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-trace"
+          ]
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-rank"
+          ]
+        },
+        {
+          "start": 101,
+          "end": 104,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-condition-number"
+          ]
+        }
+      ]
+    }
+  ],
+  "derivation": []
+}

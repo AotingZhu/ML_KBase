@@ -44,7 +44,11 @@
       "basis": "使用相对量便于排除整体尺度的影响，但最坏情形界可能过于保守。区分问题病态与求解算法不稳定，才能判断应调整特征尺度、引入正则化，还是改进求解方式。"
     }
   },
-  "materials": {},
+  "materials": {
+    "A": "modules/A.json",
+    "B": "modules/B.json",
+    "C": "modules/C.json"
+  },
   "facts": {
     "staticInsufficient": {
       "value": true,

@@ -44,7 +44,11 @@
       "basis": "用体积判断是否退化很自然，但整体缩放就能使行列式绝对值很小，未必意味着求解敏感。应区分精确奇异与数值病态，并讨论用条件数评估后者的理由。"
     }
   },
-  "materials": {},
+  "materials": {
+    "A": "modules/A.json",
+    "B": "modules/B.json",
+    "C": "modules/C.json"
+  },
   "facts": {
     "staticInsufficient": {
       "value": false,
