@@ -1,0 +1,54 @@
+{
+  "id": "F",
+  "title": "代码实现",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "f-purpose",
+      "source": "本示例验证同一个光滑复合函数的两种求导结果。前向计算使用 u=2x+1、a=u²、b=u、y=a+b；反向计算沿两条从u到y的路径传递局部导数，在共享节点u先汇总贡献，再乘以内层导数 du/dx。随后用整体函数的中心差分作独立的数值核对。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "f-forward",
+      "source": "程序从 x=1 开始前向计算。u 是标量中间变量，a 和 b 是由同一个 u 产生的两个标量分支，y 是两个分支的和，所以运行时得到 u=3、a=9、b=3、y=12。这些中间值决定后续外层导数的实际求值点。",
+      "marks": []
+    },
+    {
+      "kind": "code",
+      "anchor": "f-python-example",
+      "file": "chain_rule_demo.py"
+    },
+    {
+      "kind": "text",
+      "anchor": "f-local-derivatives",
+      "source": "chain_rule_derivative 先在前向得到的 u 处计算局部导数。因为 y=a+b，所以 dy/da=1、dy/db=1；因为 a=u² 且 b=u，所以 da/du=2u=6、db/du=1。外层导数必须在实际中间变量 u=3 处求值，不能把 2u 留在未确定的符号位置，也不能在 x=1 处误算成 2x。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "f-branch-aggregation",
+      "source": "上路从 a 到 u 的贡献是 (dy/da)(da/du)=1×6=6，下路从 b 到 u 的贡献是 (dy/db)(db/du)=1×1=1。u 是共享节点，两路都影响 y，因此必须相加得到完整的 dy/du=6+1=7。只保留上路或下路都会漏掉一部分变化。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "f-inner-propagation",
+      "source": "得到共享节点的完整贡献后，继续乘以内层导数 du/dx=2，得到 dy/dx=(dy/du)(du/dx)=7×2=14。这个乘法说明不能遗漏内层导数。若只报告共享节点的7，得到的是对u的导数，不是对原输入x的导数。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "f-central-difference",
+      "source": "central_difference 调用 whole_function 在 x+h 和 x−h 两个位置重新进行完整前向计算，再计算 [f(x+h)−f(x−h)]/(2h)。h=1e−5 时程序输出中心差分 14.000000000181，与链式法则结果14的绝对误差约为1.805×10⁻¹⁰，验证通过。误差来自浮点运算和有限步长，不能推广为所有函数或所有步长都同样准确。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "f-run-check",
+      "source": "示例只使用 Python 标准库中的 math.isclose，保存为 UTF-8 的 chain_rule_demo.py 后可直接运行：python3 chain_rule_demo.py。断言同时检查前向中间值、两路贡献、共享节点汇总和最终导数，中心差分则始终由实际整体函数计算，而不是把理论导数写入数值验证过程。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}
