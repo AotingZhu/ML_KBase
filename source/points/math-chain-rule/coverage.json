@@ -47,7 +47,8 @@
   "materials": {
     "A": "modules/A.json",
     "B": "modules/B.json",
-    "C": "modules/C.json"
+    "C": "modules/C.json",
+    "D": "modules/D.json"
   },
   "facts": {
     "staticInsufficient": {
