@@ -1,0 +1,67 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-definition",
+      "source": "若u=g(x)，y=f(u)，则y=f(g(x))是复合函数。只要g在x处可导，f在u=g(x)处可导，链式法则就把复合函数的导数表示为外层局部变化率与内层局部变化率的乘积。这里的关键不是符号上的约分，而是中间变量确实随输入变化。",
+      "marks": [
+        {
+          "start": 63,
+          "end": 65,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-derivative"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "anchor": "b-mechanism",
+      "source": "计算时先由输入x得到中间量u，再在u这个实际求值点计算外层变化率，同时在x处计算内层变化率，最后相乘。若同一个输入通过多个中间量影响输出，每一条路径都产生一项贡献，所有贡献在输出处汇总。内层变化率为零时，总变化率为零，正是因为输入的小变化没有沿该路径传到输出。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-logistic",
+      "source": "在逻辑回归中，权重先形成线性得分，得分再进入概率变换和损失。对权重求损失变化率时，必须把“权重到得分”和“得分到损失”的两段局部变化率连起来。",
+      "marks": [
+        {
+          "start": 1,
+          "end": 5,
+          "type": "mention",
+          "target": [
+            "detail",
+            "model-logistic-regression"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "anchor": "b-boosting",
+      "source": "在梯度提升的逐步组合中，新的模型输出也依赖前一步的输出。链式法则帮助区分每个阶段对最终目标的局部贡献，但它不等于梯度提升算法本身，也不说明模型一定会收敛。",
+      "marks": [
+        {
+          "start": 1,
+          "end": 5,
+          "type": "mention",
+          "target": [
+            "detail",
+            "model-gradient-boosting"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "anchor": "b-pitfall",
+      "source": "把相邻符号写成可约分的分数有助于记忆，但不能代替成立条件。函数在中间点不可导、复合关系没有沿所写路径成立，或存在多个未计入的分支时，机械相乘都会产生错误。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

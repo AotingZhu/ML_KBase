@@ -1,0 +1,61 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "先看标量到标量的复合。令x为原输入，u为中间变量，y为最终输出。每个导数都要标明它针对哪一个变量，以及在什么取值点计算。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-scalar",
+      "file": "scalar-chain.tex",
+      "display": "scalar-chain"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-scalar-note",
+      "source": "右端的f′(g(x))是在中间量u=g(x)处取外层导数，g′(x)是在原输入x处取内层导数。两个因子都是标量，乘积仍是y相对于x的局部变化率。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-local-linear",
+      "file": "local-linearization.tex",
+      "display": "local-linearization"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-local-linear-note",
+      "source": "这两行把可导性写成局部线性部分加余项。随着Δx趋近于零，第一段余项相对于Δx消失；把第二段的Δu替换为第一段的局部变化，就得到链式乘积。这里的箭头表示极限过程，不是把增量直接设为零。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-branch-sum",
+      "file": "branch-sum.tex",
+      "display": "branch-sum"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-branch-sum-note",
+      "source": "当一个标量输出同时依赖m个中间量时，∂f/∂u_i表示固定其他中间量时，输出对第i个中间量的局部变化率；dg_i/dx表示该中间量对输入的局部变化率。求和把所有从x到y的单独路径贡献合并。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-second",
+      "file": "second-derivative.tex",
+      "display": "second-derivative"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-second-note",
+      "source": "二阶公式需要f和g在相应位置二阶可导。第一项来自外层二阶变化率与两次内层一阶变化率，第二项来自外层一阶变化率乘以内层二阶变化率。它说明再次求导时不仅要重复链式法则，还要对已有乘积使用乘积法则。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

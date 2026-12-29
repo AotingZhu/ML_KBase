@@ -44,7 +44,11 @@
       "basis": "选基是为了让表示适合后续计算。基向量近乎共线时，较大的异号系数可能相互抵消，坐标对扰动敏感，值得分析改用正交归一基的好处及其对原坐标含义的影响。"
     }
   },
-  "materials": {},
+  "materials": {
+    "A": "modules/A.json",
+    "B": "modules/B.json",
+    "C": "modules/C.json"
+  },
   "facts": {
     "staticInsufficient": {
       "value": false,

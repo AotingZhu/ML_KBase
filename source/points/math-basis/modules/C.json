@@ -1,0 +1,73 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "数学上把基写成有序向量组𝓑=(b₁,…,b_d)，把空间记为V。下面的表达先说明“能够表示整个空间”与“表示唯一”这两个条件，再说明坐标列如何重构向量。公式中的粗体字母表示列向量，标量系数用普通斜体字母表示。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-basis-condition",
+      "file": "basis-condition.tex",
+      "display": "basis-condition"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-basis-condition-note",
+      "source": "在这个表达式中，span表示所有有限线性组合构成的集合。右侧的两项分别对应覆盖性和唯一性。这里的d是空间维数，基中恰好有d个向量是有限维空间的标准情形。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-reconstruction",
+      "file": "coordinate-reconstruction.tex",
+      "display": "coordinate-reconstruction"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-reconstruction-note",
+      "source": "v是d×1的向量，c是d×1的坐标列，B是把各基向量按列排成的d×d矩阵。求和中的c_i是标量，乘以对应的d×1向量b_i后再逐项相加。矩阵乘法B c只是同一重构过程的紧凑写法，维度为(d×d)(d×1)=d×1。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-unique-coordinate",
+      "file": "coordinate-unique.tex",
+      "display": "coordinate-unique"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-unique-coordinate-note",
+      "source": "因为B的列构成基，所以B可逆。B⁻¹v得到的是向量v相对于基𝓑的坐标列，记号[v]𝓑强调坐标必须连同所选基一起理解。只有在基已经确定且B为方阵可逆时，才可以使用这个逆矩阵表达。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-change",
+      "file": "change-of-basis.tex",
+      "display": "change-of-basis"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-change-note",
+      "source": "B和C分别由两组基向量组成，c_B和c_C是同一个固定向量v在两组基下的坐标。等式左、右两端都等于v，所以新坐标由C⁻¹B作用在旧坐标上得到。不能把B或C的列直接当成坐标列，也不能在没有说明方向时随意把变换矩阵取逆。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-example",
+      "file": "basis-example.tex",
+      "display": "basis-example"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example-note",
+      "source": "例子中B是标准基，C的两列分别是(1,0)ᵀ和(1,1)ᵀ。固定向量v=(3,2)ᵀ在B下的坐标是(3,2)ᵀ，在C下的坐标是(1,2)ᵀ。用C的两列重构得到1(1,0)ᵀ+2(1,1)ᵀ=(3,2)ᵀ，说明对象没有改变，改变的是坐标描述。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

@@ -44,7 +44,11 @@
       "basis": "分解复杂映射可以复用局部导数。长链上的因子连乘可能使敏感度迅速缩小或放大，分支重复还会产生冗余计算，值得讨论如何缓存中间量并汇总共享节点的贡献。"
     }
   },
-  "materials": {},
+  "materials": {
+    "A": "modules/A.json",
+    "B": "modules/B.json",
+    "C": "modules/C.json"
+  },
   "facts": {
     "staticInsufficient": {
       "value": true,
