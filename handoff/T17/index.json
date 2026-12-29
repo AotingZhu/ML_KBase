@@ -1,0 +1,6851 @@
+{
+  "version": "T17-v1",
+  "base": "7ea8826955eed9ecc8c11b1177e046afada9c5e8",
+  "flow": [
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 1,
+      "role": "primary",
+      "targetId": "math-vector"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 2,
+      "role": "primary",
+      "targetId": "math-inner-product"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 3,
+      "role": "primary",
+      "targetId": "math-norm"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 4,
+      "role": "primary",
+      "targetId": "math-distance"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 5,
+      "role": "primary",
+      "targetId": "math-matrix"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 6,
+      "role": "primary",
+      "targetId": "math-basis"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 7,
+      "role": "primary",
+      "targetId": "math-linear-independence"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 8,
+      "role": "primary",
+      "targetId": "math-rank"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 9,
+      "role": "primary",
+      "targetId": "stat-random-variable"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 10,
+      "role": "primary",
+      "targetId": "stat-probability-density-mass"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 11,
+      "role": "primary",
+      "targetId": "stat-expectation"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 12,
+      "role": "primary",
+      "targetId": "stat-variance"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 13,
+      "role": "primary",
+      "targetId": "stat-covariance"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 14,
+      "role": "primary",
+      "targetId": "stat-correlation"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 15,
+      "role": "primary",
+      "targetId": "stat-conditional-probability"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 16,
+      "role": "primary",
+      "targetId": "stat-independence"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 17,
+      "role": "primary",
+      "targetId": "stat-iid"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 18,
+      "role": "primary",
+      "targetId": "stat-sampling"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 19,
+      "role": "primary",
+      "targetId": "stat-gaussian"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 20,
+      "role": "primary",
+      "targetId": "stat-multivariate-gaussian"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 21,
+      "role": "primary",
+      "targetId": "stat-bernoulli"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 22,
+      "role": "primary",
+      "targetId": "stat-law-total-probability"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 23,
+      "role": "primary",
+      "targetId": "stat-bayes-theorem"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 24,
+      "role": "primary",
+      "targetId": "ml-problem-formulation"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 25,
+      "role": "primary",
+      "targetId": "ml-supervised-learning"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 26,
+      "role": "primary",
+      "targetId": "ml-unsupervised-learning"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 27,
+      "role": "primary",
+      "targetId": "ml-feature-representation"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 28,
+      "role": "primary",
+      "targetId": "ml-one-hot-encoding"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 29,
+      "role": "primary",
+      "targetId": "ml-missing-imputation"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 30,
+      "role": "primary",
+      "targetId": "ml-outlier-handling"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 31,
+      "role": "primary",
+      "targetId": "ml-normalization"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 32,
+      "role": "primary",
+      "targetId": "ml-standardization"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 33,
+      "role": "primary",
+      "targetId": "ml-data-leakage"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 34,
+      "role": "primary",
+      "targetId": "ml-class-imbalance"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 35,
+      "role": "primary",
+      "targetId": "ml-feature-selection"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 36,
+      "role": "primary",
+      "targetId": "ml-basis-expansion"
+    },
+    {
+      "dimension": "flow",
+      "branch": "问题定义与数据准备",
+      "order": 37,
+      "role": "primary",
+      "targetId": "ml-train-validation-test"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 38,
+      "role": "primary",
+      "targetId": "ml-curse-of-dimensionality"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 39,
+      "role": "primary",
+      "targetId": "stat-multicollinearity"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 40,
+      "role": "reference",
+      "targetId": "model-generative-discriminative"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 41,
+      "role": "reference",
+      "targetId": "model-linear-regression"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 42,
+      "role": "reference",
+      "targetId": "model-logistic-regression"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 43,
+      "role": "reference",
+      "targetId": "model-ridge-regression"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 44,
+      "role": "reference",
+      "targetId": "model-lda"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 45,
+      "role": "reference",
+      "targetId": "model-qda"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 46,
+      "role": "reference",
+      "targetId": "model-knn"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 47,
+      "role": "reference",
+      "targetId": "model-naive-bayes"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 48,
+      "role": "reference",
+      "targetId": "model-support-vector-machine"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 49,
+      "role": "reference",
+      "targetId": "model-decision-tree"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 50,
+      "role": "reference",
+      "targetId": "model-ensemble-learning"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 51,
+      "role": "reference",
+      "targetId": "model-random-forest"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 52,
+      "role": "reference",
+      "targetId": "model-boosting"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 53,
+      "role": "reference",
+      "targetId": "model-kmeans"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 54,
+      "role": "reference",
+      "targetId": "model-pca"
+    },
+    {
+      "dimension": "flow",
+      "branch": "模型选择",
+      "order": 55,
+      "role": "reference",
+      "targetId": "model-gmm"
+    },
+    {
+      "dimension": "flow",
+      "branch": "损失函数与似然",
+      "order": 56,
+      "role": "primary",
+      "targetId": "stat-entropy"
+    },
+    {
+      "dimension": "flow",
+      "branch": "损失函数与似然",
+      "order": 57,
+      "role": "primary",
+      "targetId": "stat-cross-entropy"
+    },
+    {
+      "dimension": "flow",
+      "branch": "损失函数与似然",
+      "order": 58,
+      "role": "primary",
+      "targetId": "stat-kl-divergence"
+    },
+    {
+      "dimension": "flow",
+      "branch": "损失函数与似然",
+      "order": 59,
+      "role": "primary",
+      "targetId": "stat-likelihood"
+    },
+    {
+      "dimension": "flow",
+      "branch": "损失函数与似然",
+      "order": 60,
+      "role": "primary",
+      "targetId": "stat-mle"
+    },
+    {
+      "dimension": "flow",
+      "branch": "损失函数与似然",
+      "order": 61,
+      "role": "primary",
+      "targetId": "stat-map"
+    },
+    {
+      "dimension": "flow",
+      "branch": "损失函数与似然",
+      "order": 62,
+      "role": "primary",
+      "targetId": "stat-exponential-family"
+    },
+    {
+      "dimension": "flow",
+      "branch": "损失函数与似然",
+      "order": 63,
+      "role": "primary",
+      "targetId": "stat-laplace-smoothing"
+    },
+    {
+      "dimension": "flow",
+      "branch": "损失函数与似然",
+      "order": 64,
+      "role": "primary",
+      "targetId": "ml-loss-function"
+    },
+    {
+      "dimension": "flow",
+      "branch": "损失函数与似然",
+      "order": 65,
+      "role": "primary",
+      "targetId": "ml-least-squares-loss"
+    },
+    {
+      "dimension": "flow",
+      "branch": "损失函数与似然",
+      "order": 66,
+      "role": "primary",
+      "targetId": "ml-logistic-loss"
+    },
+    {
+      "dimension": "flow",
+      "branch": "损失函数与似然",
+      "order": 67,
+      "role": "primary",
+      "targetId": "ml-hinge-loss"
+    },
+    {
+      "dimension": "flow",
+      "branch": "损失函数与似然",
+      "order": 68,
+      "role": "primary",
+      "targetId": "stat-empirical-risk"
+    },
+    {
+      "dimension": "flow",
+      "branch": "损失函数与似然",
+      "order": 69,
+      "role": "reference",
+      "targetId": "model-logistic-likelihood"
+    },
+    {
+      "dimension": "flow",
+      "branch": "损失函数与似然",
+      "order": 70,
+      "role": "reference",
+      "targetId": "model-regression-tree-split"
+    },
+    {
+      "dimension": "flow",
+      "branch": "正则化与约束",
+      "order": 71,
+      "role": "primary",
+      "targetId": "opt-regularization"
+    },
+    {
+      "dimension": "flow",
+      "branch": "正则化与约束",
+      "order": 72,
+      "role": "primary",
+      "targetId": "opt-l1-regularization"
+    },
+    {
+      "dimension": "flow",
+      "branch": "正则化与约束",
+      "order": 73,
+      "role": "primary",
+      "targetId": "opt-l2-regularization"
+    },
+    {
+      "dimension": "flow",
+      "branch": "正则化与约束",
+      "order": 74,
+      "role": "primary",
+      "targetId": "ml-structural-risk-minimization"
+    },
+    {
+      "dimension": "flow",
+      "branch": "正则化与约束",
+      "order": 75,
+      "role": "primary",
+      "targetId": "ml-overfitting-underfitting"
+    },
+    {
+      "dimension": "flow",
+      "branch": "正则化与约束",
+      "order": 76,
+      "role": "primary",
+      "targetId": "stat-bias-variance"
+    },
+    {
+      "dimension": "flow",
+      "branch": "正则化与约束",
+      "order": 77,
+      "role": "primary",
+      "targetId": "opt-regularization-path"
+    },
+    {
+      "dimension": "flow",
+      "branch": "正则化与约束",
+      "order": 78,
+      "role": "primary",
+      "targetId": "opt-constrained-optimization"
+    },
+    {
+      "dimension": "flow",
+      "branch": "正则化与约束",
+      "order": 79,
+      "role": "primary",
+      "targetId": "opt-lagrange-multiplier"
+    },
+    {
+      "dimension": "flow",
+      "branch": "正则化与约束",
+      "order": 80,
+      "role": "primary",
+      "targetId": "opt-duality"
+    },
+    {
+      "dimension": "flow",
+      "branch": "正则化与约束",
+      "order": 81,
+      "role": "primary",
+      "targetId": "opt-kkt"
+    },
+    {
+      "dimension": "flow",
+      "branch": "目标函数构造",
+      "order": 82,
+      "role": "primary",
+      "targetId": "opt-objective-function"
+    },
+    {
+      "dimension": "flow",
+      "branch": "目标函数构造",
+      "order": 83,
+      "role": "primary",
+      "targetId": "math-quadratic-form"
+    },
+    {
+      "dimension": "flow",
+      "branch": "目标函数构造",
+      "order": 84,
+      "role": "primary",
+      "targetId": "math-psd-matrix"
+    },
+    {
+      "dimension": "flow",
+      "branch": "目标函数构造",
+      "order": 85,
+      "role": "primary",
+      "targetId": "math-trace"
+    },
+    {
+      "dimension": "flow",
+      "branch": "目标函数构造",
+      "order": 86,
+      "role": "primary",
+      "targetId": "math-determinant"
+    },
+    {
+      "dimension": "flow",
+      "branch": "目标函数构造",
+      "order": 87,
+      "role": "primary",
+      "targetId": "math-matrix-inverse"
+    },
+    {
+      "dimension": "flow",
+      "branch": "目标函数构造",
+      "order": 88,
+      "role": "primary",
+      "targetId": "math-pseudoinverse"
+    },
+    {
+      "dimension": "flow",
+      "branch": "目标函数构造",
+      "order": 89,
+      "role": "primary",
+      "targetId": "opt-convex-set"
+    },
+    {
+      "dimension": "flow",
+      "branch": "目标函数构造",
+      "order": 90,
+      "role": "primary",
+      "targetId": "opt-convex-function"
+    },
+    {
+      "dimension": "flow",
+      "branch": "目标函数构造",
+      "order": 91,
+      "role": "primary",
+      "targetId": "opt-strong-convexity"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 92,
+      "role": "primary",
+      "targetId": "math-derivative"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 93,
+      "role": "primary",
+      "targetId": "math-chain-rule"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 94,
+      "role": "primary",
+      "targetId": "math-gradient"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 95,
+      "role": "primary",
+      "targetId": "math-jacobian"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 96,
+      "role": "primary",
+      "targetId": "math-hessian"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 97,
+      "role": "primary",
+      "targetId": "math-taylor-expansion"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 98,
+      "role": "primary",
+      "targetId": "opt-gradient-descent"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 99,
+      "role": "primary",
+      "targetId": "opt-stochastic-gradient"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 100,
+      "role": "primary",
+      "targetId": "opt-mini-batch"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 101,
+      "role": "primary",
+      "targetId": "opt-momentum"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 102,
+      "role": "primary",
+      "targetId": "opt-newton-method"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 103,
+      "role": "primary",
+      "targetId": "opt-quasi-newton"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 104,
+      "role": "primary",
+      "targetId": "opt-coordinate-descent"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 105,
+      "role": "primary",
+      "targetId": "opt-proximal-gradient"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 106,
+      "role": "primary",
+      "targetId": "math-eigenvalue"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 107,
+      "role": "primary",
+      "targetId": "math-eigendecomposition"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 108,
+      "role": "primary",
+      "targetId": "math-orthogonality"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 109,
+      "role": "primary",
+      "targetId": "math-projection"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 110,
+      "role": "primary",
+      "targetId": "math-svd"
+    },
+    {
+      "dimension": "flow",
+      "branch": "优化与求解",
+      "order": 111,
+      "role": "primary",
+      "targetId": "math-condition-number"
+    },
+    {
+      "dimension": "flow",
+      "branch": "训练、验证与评估",
+      "order": 112,
+      "role": "primary",
+      "targetId": "ml-cross-validation"
+    },
+    {
+      "dimension": "flow",
+      "branch": "训练、验证与评估",
+      "order": 113,
+      "role": "primary",
+      "targetId": "ml-hyperparameter-tuning"
+    },
+    {
+      "dimension": "flow",
+      "branch": "训练、验证与评估",
+      "order": 114,
+      "role": "primary",
+      "targetId": "ml-mse-mae-r2"
+    },
+    {
+      "dimension": "flow",
+      "branch": "训练、验证与评估",
+      "order": 115,
+      "role": "primary",
+      "targetId": "ml-confusion-matrix"
+    },
+    {
+      "dimension": "flow",
+      "branch": "训练、验证与评估",
+      "order": 116,
+      "role": "primary",
+      "targetId": "ml-precision-recall-f1"
+    },
+    {
+      "dimension": "flow",
+      "branch": "训练、验证与评估",
+      "order": 117,
+      "role": "primary",
+      "targetId": "ml-roc-auc"
+    },
+    {
+      "dimension": "flow",
+      "branch": "训练、验证与评估",
+      "order": 118,
+      "role": "primary",
+      "targetId": "ml-pr-curve-ap"
+    },
+    {
+      "dimension": "flow",
+      "branch": "训练、验证与评估",
+      "order": 119,
+      "role": "primary",
+      "targetId": "ml-probability-calibration"
+    },
+    {
+      "dimension": "flow",
+      "branch": "训练、验证与评估",
+      "order": 120,
+      "role": "primary",
+      "targetId": "stat-law-large-numbers"
+    },
+    {
+      "dimension": "flow",
+      "branch": "训练、验证与评估",
+      "order": 121,
+      "role": "primary",
+      "targetId": "stat-central-limit-theorem"
+    },
+    {
+      "dimension": "flow",
+      "branch": "训练、验证与评估",
+      "order": 122,
+      "role": "primary",
+      "targetId": "stat-confidence-interval"
+    },
+    {
+      "dimension": "flow",
+      "branch": "训练、验证与评估",
+      "order": 123,
+      "role": "primary",
+      "targetId": "stat-hypothesis-test"
+    },
+    {
+      "dimension": "flow",
+      "branch": "训练、验证与评估",
+      "order": 124,
+      "role": "reference",
+      "targetId": "model-probability-threshold"
+    },
+    {
+      "dimension": "flow",
+      "branch": "训练、验证与评估",
+      "order": 125,
+      "role": "reference",
+      "targetId": "model-cluster-validation"
+    },
+    {
+      "dimension": "flow",
+      "branch": "训练、验证与评估",
+      "order": 126,
+      "role": "reference",
+      "targetId": "model-explained-variance"
+    },
+    {
+      "dimension": "flow",
+      "branch": "误差分析与模型比较",
+      "order": 127,
+      "role": "primary",
+      "targetId": "ml-error-analysis"
+    },
+    {
+      "dimension": "flow",
+      "branch": "误差分析与模型比较",
+      "order": 128,
+      "role": "primary",
+      "targetId": "ml-generalization-error"
+    },
+    {
+      "dimension": "flow",
+      "branch": "误差分析与模型比较",
+      "order": 129,
+      "role": "primary",
+      "targetId": "ml-model-comparison"
+    },
+    {
+      "dimension": "flow",
+      "branch": "误差分析与模型比较",
+      "order": 130,
+      "role": "reference",
+      "targetId": "model-tree-overfitting"
+    },
+    {
+      "dimension": "flow",
+      "branch": "误差分析与模型比较",
+      "order": 131,
+      "role": "reference",
+      "targetId": "model-ensemble-bias-variance"
+    }
+  ],
+  "model": {
+    "线性回归": [
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 1,
+        "role": "primary",
+        "targetId": "model-linear-regression"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 2,
+        "role": "reference",
+        "targetId": "math-vector"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 3,
+        "role": "reference",
+        "targetId": "math-matrix"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 4,
+        "role": "reference",
+        "targetId": "math-inner-product"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 5,
+        "role": "reference",
+        "targetId": "math-basis"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 6,
+        "role": "reference",
+        "targetId": "math-rank"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 7,
+        "role": "reference",
+        "targetId": "math-matrix-inverse"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 8,
+        "role": "reference",
+        "targetId": "math-pseudoinverse"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 9,
+        "role": "reference",
+        "targetId": "ml-basis-expansion"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 10,
+        "role": "reference",
+        "targetId": "ml-least-squares-loss"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 11,
+        "role": "reference",
+        "targetId": "opt-objective-function"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 12,
+        "role": "reference",
+        "targetId": "opt-gradient-descent"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 13,
+        "role": "primary",
+        "targetId": "model-normal-equation"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 14,
+        "role": "reference",
+        "targetId": "stat-gaussian"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 15,
+        "role": "reference",
+        "targetId": "stat-expectation"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 16,
+        "role": "reference",
+        "targetId": "stat-multicollinearity"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 17,
+        "role": "reference",
+        "targetId": "ml-mse-mae-r2"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性回归",
+        "order": 18,
+        "role": "reference",
+        "targetId": "ml-cross-validation"
+      }
+    ],
+    "逻辑回归": [
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 1,
+        "role": "primary",
+        "targetId": "model-logistic-regression"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 2,
+        "role": "reference",
+        "targetId": "math-vector"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 3,
+        "role": "reference",
+        "targetId": "math-matrix"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 4,
+        "role": "reference",
+        "targetId": "stat-bernoulli"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 5,
+        "role": "reference",
+        "targetId": "stat-conditional-probability"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 6,
+        "role": "reference",
+        "targetId": "stat-likelihood"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 7,
+        "role": "reference",
+        "targetId": "stat-mle"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 8,
+        "role": "reference",
+        "targetId": "stat-cross-entropy"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 9,
+        "role": "reference",
+        "targetId": "ml-logistic-loss"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 10,
+        "role": "reference",
+        "targetId": "math-gradient"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 11,
+        "role": "reference",
+        "targetId": "math-hessian"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 12,
+        "role": "reference",
+        "targetId": "math-chain-rule"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 13,
+        "role": "reference",
+        "targetId": "opt-objective-function"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 14,
+        "role": "reference",
+        "targetId": "opt-gradient-descent"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 15,
+        "role": "reference",
+        "targetId": "opt-newton-method"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 16,
+        "role": "reference",
+        "targetId": "opt-quasi-newton"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 17,
+        "role": "primary",
+        "targetId": "model-logistic-likelihood"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 18,
+        "role": "primary",
+        "targetId": "model-probability-threshold"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 19,
+        "role": "primary",
+        "targetId": "model-softmax-regression"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 20,
+        "role": "primary",
+        "targetId": "model-multiclass-strategy"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 21,
+        "role": "reference",
+        "targetId": "ml-probability-calibration"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 22,
+        "role": "reference",
+        "targetId": "ml-roc-auc"
+      },
+      {
+        "dimension": "model",
+        "branch": "逻辑回归",
+        "order": 23,
+        "role": "reference",
+        "targetId": "ml-precision-recall-f1"
+      }
+    ],
+    "岭回归、Lasso 与 Elastic Net": [
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 1,
+        "role": "primary",
+        "targetId": "model-ridge-regression"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 2,
+        "role": "reference",
+        "targetId": "model-linear-regression"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 3,
+        "role": "reference",
+        "targetId": "stat-multicollinearity"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 4,
+        "role": "reference",
+        "targetId": "ml-least-squares-loss"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 5,
+        "role": "reference",
+        "targetId": "opt-regularization"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 6,
+        "role": "reference",
+        "targetId": "opt-l2-regularization"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 7,
+        "role": "reference",
+        "targetId": "opt-l1-regularization"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 8,
+        "role": "reference",
+        "targetId": "opt-objective-function"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 9,
+        "role": "reference",
+        "targetId": "opt-coordinate-descent"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 10,
+        "role": "reference",
+        "targetId": "opt-proximal-gradient"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 11,
+        "role": "reference",
+        "targetId": "opt-regularization-path"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 12,
+        "role": "primary",
+        "targetId": "model-lasso-regression"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 13,
+        "role": "primary",
+        "targetId": "model-elastic-net"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 14,
+        "role": "reference",
+        "targetId": "model-kernel-trick"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 15,
+        "role": "primary",
+        "targetId": "model-kernel-ridge"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 16,
+        "role": "reference",
+        "targetId": "ml-mse-mae-r2"
+      },
+      {
+        "dimension": "model",
+        "branch": "岭回归、Lasso 与 Elastic Net",
+        "order": 17,
+        "role": "reference",
+        "targetId": "ml-cross-validation"
+      }
+    ],
+    "线性判别分析与二次判别分析": [
+      {
+        "dimension": "model",
+        "branch": "线性判别分析与二次判别分析",
+        "order": 1,
+        "role": "primary",
+        "targetId": "model-lda"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性判别分析与二次判别分析",
+        "order": 2,
+        "role": "primary",
+        "targetId": "model-bayes-decision"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性判别分析与二次判别分析",
+        "order": 3,
+        "role": "reference",
+        "targetId": "math-vector"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性判别分析与二次判别分析",
+        "order": 4,
+        "role": "reference",
+        "targetId": "math-matrix"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性判别分析与二次判别分析",
+        "order": 5,
+        "role": "reference",
+        "targetId": "stat-gaussian"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性判别分析与二次判别分析",
+        "order": 6,
+        "role": "reference",
+        "targetId": "stat-multivariate-gaussian"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性判别分析与二次判别分析",
+        "order": 7,
+        "role": "reference",
+        "targetId": "stat-covariance"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性判别分析与二次判别分析",
+        "order": 8,
+        "role": "reference",
+        "targetId": "math-eigenvalue"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性判别分析与二次判别分析",
+        "order": 9,
+        "role": "reference",
+        "targetId": "math-eigendecomposition"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性判别分析与二次判别分析",
+        "order": 10,
+        "role": "reference",
+        "targetId": "stat-bayes-theorem"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性判别分析与二次判别分析",
+        "order": 11,
+        "role": "primary",
+        "targetId": "model-qda"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性判别分析与二次判别分析",
+        "order": 12,
+        "role": "reference",
+        "targetId": "model-generative-discriminative"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性判别分析与二次判别分析",
+        "order": 13,
+        "role": "reference",
+        "targetId": "ml-confusion-matrix"
+      },
+      {
+        "dimension": "model",
+        "branch": "线性判别分析与二次判别分析",
+        "order": 14,
+        "role": "reference",
+        "targetId": "ml-precision-recall-f1"
+      }
+    ],
+    "K 近邻": [
+      {
+        "dimension": "model",
+        "branch": "K 近邻",
+        "order": 1,
+        "role": "primary",
+        "targetId": "model-knn"
+      },
+      {
+        "dimension": "model",
+        "branch": "K 近邻",
+        "order": 2,
+        "role": "reference",
+        "targetId": "math-vector"
+      },
+      {
+        "dimension": "model",
+        "branch": "K 近邻",
+        "order": 3,
+        "role": "reference",
+        "targetId": "math-distance"
+      },
+      {
+        "dimension": "model",
+        "branch": "K 近邻",
+        "order": 4,
+        "role": "reference",
+        "targetId": "math-norm"
+      },
+      {
+        "dimension": "model",
+        "branch": "K 近邻",
+        "order": 5,
+        "role": "reference",
+        "targetId": "ml-feature-representation"
+      },
+      {
+        "dimension": "model",
+        "branch": "K 近邻",
+        "order": 6,
+        "role": "reference",
+        "targetId": "ml-normalization"
+      },
+      {
+        "dimension": "model",
+        "branch": "K 近邻",
+        "order": 7,
+        "role": "reference",
+        "targetId": "ml-standardization"
+      },
+      {
+        "dimension": "model",
+        "branch": "K 近邻",
+        "order": 8,
+        "role": "reference",
+        "targetId": "ml-curse-of-dimensionality"
+      },
+      {
+        "dimension": "model",
+        "branch": "K 近邻",
+        "order": 9,
+        "role": "reference",
+        "targetId": "ml-cross-validation"
+      },
+      {
+        "dimension": "model",
+        "branch": "K 近邻",
+        "order": 10,
+        "role": "reference",
+        "targetId": "ml-mse-mae-r2"
+      },
+      {
+        "dimension": "model",
+        "branch": "K 近邻",
+        "order": 11,
+        "role": "reference",
+        "targetId": "ml-precision-recall-f1"
+      }
+    ],
+    "朴素贝叶斯": [
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 1,
+        "role": "primary",
+        "targetId": "model-naive-bayes"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 2,
+        "role": "reference",
+        "targetId": "stat-bayes-theorem"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 3,
+        "role": "reference",
+        "targetId": "stat-conditional-probability"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 4,
+        "role": "reference",
+        "targetId": "stat-independence"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 5,
+        "role": "reference",
+        "targetId": "stat-likelihood"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 6,
+        "role": "reference",
+        "targetId": "stat-mle"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 7,
+        "role": "reference",
+        "targetId": "stat-laplace-smoothing"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 8,
+        "role": "reference",
+        "targetId": "stat-bernoulli"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 9,
+        "role": "reference",
+        "targetId": "stat-gaussian"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 10,
+        "role": "reference",
+        "targetId": "stat-exponential-family"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 11,
+        "role": "primary",
+        "targetId": "model-bernoulli-naive-bayes"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 12,
+        "role": "primary",
+        "targetId": "model-gaussian-naive-bayes"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 13,
+        "role": "primary",
+        "targetId": "model-multinomial-naive-bayes"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 14,
+        "role": "reference",
+        "targetId": "stat-entropy"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 15,
+        "role": "reference",
+        "targetId": "ml-probability-calibration"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 16,
+        "role": "reference",
+        "targetId": "ml-confusion-matrix"
+      },
+      {
+        "dimension": "model",
+        "branch": "朴素贝叶斯",
+        "order": 17,
+        "role": "reference",
+        "targetId": "ml-precision-recall-f1"
+      }
+    ],
+    "支持向量机与核方法": [
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 1,
+        "role": "primary",
+        "targetId": "model-support-vector-machine"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 2,
+        "role": "reference",
+        "targetId": "math-vector"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 3,
+        "role": "reference",
+        "targetId": "math-inner-product"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 4,
+        "role": "reference",
+        "targetId": "math-norm"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 5,
+        "role": "reference",
+        "targetId": "ml-hinge-loss"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 6,
+        "role": "reference",
+        "targetId": "opt-convex-function"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 7,
+        "role": "reference",
+        "targetId": "opt-constrained-optimization"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 8,
+        "role": "reference",
+        "targetId": "opt-lagrange-multiplier"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 9,
+        "role": "reference",
+        "targetId": "opt-duality"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 10,
+        "role": "reference",
+        "targetId": "opt-kkt"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 11,
+        "role": "reference",
+        "targetId": "opt-objective-function"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 12,
+        "role": "primary",
+        "targetId": "model-support-vectors"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 13,
+        "role": "primary",
+        "targetId": "model-svm-margin"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 14,
+        "role": "primary",
+        "targetId": "model-hard-margin-svm"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 15,
+        "role": "primary",
+        "targetId": "model-soft-margin-svm"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 16,
+        "role": "primary",
+        "targetId": "model-kernel-trick"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 17,
+        "role": "primary",
+        "targetId": "model-polynomial-kernel"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 18,
+        "role": "primary",
+        "targetId": "model-rbf-kernel"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 19,
+        "role": "reference",
+        "targetId": "opt-gradient-descent"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 20,
+        "role": "reference",
+        "targetId": "opt-coordinate-descent"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 21,
+        "role": "reference",
+        "targetId": "ml-standardization"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 22,
+        "role": "reference",
+        "targetId": "ml-roc-auc"
+      },
+      {
+        "dimension": "model",
+        "branch": "支持向量机与核方法",
+        "order": 23,
+        "role": "reference",
+        "targetId": "ml-precision-recall-f1"
+      }
+    ],
+    "决策树和回归树": [
+      {
+        "dimension": "model",
+        "branch": "决策树和回归树",
+        "order": 1,
+        "role": "primary",
+        "targetId": "model-decision-tree"
+      },
+      {
+        "dimension": "model",
+        "branch": "决策树和回归树",
+        "order": 2,
+        "role": "reference",
+        "targetId": "stat-entropy"
+      },
+      {
+        "dimension": "model",
+        "branch": "决策树和回归树",
+        "order": 3,
+        "role": "reference",
+        "targetId": "stat-cross-entropy"
+      },
+      {
+        "dimension": "model",
+        "branch": "决策树和回归树",
+        "order": 4,
+        "role": "reference",
+        "targetId": "ml-least-squares-loss"
+      },
+      {
+        "dimension": "model",
+        "branch": "决策树和回归树",
+        "order": 5,
+        "role": "reference",
+        "targetId": "ml-feature-selection"
+      },
+      {
+        "dimension": "model",
+        "branch": "决策树和回归树",
+        "order": 6,
+        "role": "reference",
+        "targetId": "ml-cross-validation"
+      },
+      {
+        "dimension": "model",
+        "branch": "决策树和回归树",
+        "order": 7,
+        "role": "primary",
+        "targetId": "model-tree-entropy"
+      },
+      {
+        "dimension": "model",
+        "branch": "决策树和回归树",
+        "order": 8,
+        "role": "primary",
+        "targetId": "model-tree-gini"
+      },
+      {
+        "dimension": "model",
+        "branch": "决策树和回归树",
+        "order": 9,
+        "role": "primary",
+        "targetId": "model-regression-tree-split"
+      },
+      {
+        "dimension": "model",
+        "branch": "决策树和回归树",
+        "order": 10,
+        "role": "primary",
+        "targetId": "model-tree-overfitting"
+      },
+      {
+        "dimension": "model",
+        "branch": "决策树和回归树",
+        "order": 11,
+        "role": "primary",
+        "targetId": "model-tree-pruning"
+      },
+      {
+        "dimension": "model",
+        "branch": "决策树和回归树",
+        "order": 12,
+        "role": "primary",
+        "targetId": "model-feature-importance"
+      },
+      {
+        "dimension": "model",
+        "branch": "决策树和回归树",
+        "order": 13,
+        "role": "reference",
+        "targetId": "ml-mse-mae-r2"
+      },
+      {
+        "dimension": "model",
+        "branch": "决策树和回归树",
+        "order": 14,
+        "role": "reference",
+        "targetId": "ml-precision-recall-f1"
+      }
+    ],
+    "随机森林": [
+      {
+        "dimension": "model",
+        "branch": "随机森林",
+        "order": 1,
+        "role": "primary",
+        "targetId": "model-random-forest"
+      },
+      {
+        "dimension": "model",
+        "branch": "随机森林",
+        "order": 2,
+        "role": "reference",
+        "targetId": "model-decision-tree"
+      },
+      {
+        "dimension": "model",
+        "branch": "随机森林",
+        "order": 3,
+        "role": "reference",
+        "targetId": "model-ensemble-learning"
+      },
+      {
+        "dimension": "model",
+        "branch": "随机森林",
+        "order": 4,
+        "role": "reference",
+        "targetId": "stat-bias-variance"
+      },
+      {
+        "dimension": "model",
+        "branch": "随机森林",
+        "order": 5,
+        "role": "reference",
+        "targetId": "ml-overfitting-underfitting"
+      },
+      {
+        "dimension": "model",
+        "branch": "随机森林",
+        "order": 6,
+        "role": "reference",
+        "targetId": "model-feature-importance"
+      },
+      {
+        "dimension": "model",
+        "branch": "随机森林",
+        "order": 7,
+        "role": "reference",
+        "targetId": "ml-cross-validation"
+      },
+      {
+        "dimension": "model",
+        "branch": "随机森林",
+        "order": 8,
+        "role": "reference",
+        "targetId": "ml-model-comparison"
+      },
+      {
+        "dimension": "model",
+        "branch": "随机森林",
+        "order": 9,
+        "role": "primary",
+        "targetId": "model-bagging"
+      },
+      {
+        "dimension": "model",
+        "branch": "随机森林",
+        "order": 10,
+        "role": "primary",
+        "targetId": "model-random-subspace"
+      }
+    ],
+    "集成学习、AdaBoost 与梯度提升": [
+      {
+        "dimension": "model",
+        "branch": "集成学习、AdaBoost 与梯度提升",
+        "order": 1,
+        "role": "primary",
+        "targetId": "model-ensemble-learning"
+      },
+      {
+        "dimension": "model",
+        "branch": "集成学习、AdaBoost 与梯度提升",
+        "order": 2,
+        "role": "primary",
+        "targetId": "model-ensemble-bias-variance"
+      },
+      {
+        "dimension": "model",
+        "branch": "集成学习、AdaBoost 与梯度提升",
+        "order": 3,
+        "role": "reference",
+        "targetId": "model-decision-tree"
+      },
+      {
+        "dimension": "model",
+        "branch": "集成学习、AdaBoost 与梯度提升",
+        "order": 4,
+        "role": "reference",
+        "targetId": "stat-bias-variance"
+      },
+      {
+        "dimension": "model",
+        "branch": "集成学习、AdaBoost 与梯度提升",
+        "order": 5,
+        "role": "reference",
+        "targetId": "ml-least-squares-loss"
+      },
+      {
+        "dimension": "model",
+        "branch": "集成学习、AdaBoost 与梯度提升",
+        "order": 6,
+        "role": "reference",
+        "targetId": "ml-logistic-loss"
+      },
+      {
+        "dimension": "model",
+        "branch": "集成学习、AdaBoost 与梯度提升",
+        "order": 7,
+        "role": "reference",
+        "targetId": "opt-gradient-descent"
+      },
+      {
+        "dimension": "model",
+        "branch": "集成学习、AdaBoost 与梯度提升",
+        "order": 8,
+        "role": "reference",
+        "targetId": "opt-stochastic-gradient"
+      },
+      {
+        "dimension": "model",
+        "branch": "集成学习、AdaBoost 与梯度提升",
+        "order": 9,
+        "role": "primary",
+        "targetId": "model-boosting"
+      },
+      {
+        "dimension": "model",
+        "branch": "集成学习、AdaBoost 与梯度提升",
+        "order": 10,
+        "role": "primary",
+        "targetId": "model-adaboost"
+      },
+      {
+        "dimension": "model",
+        "branch": "集成学习、AdaBoost 与梯度提升",
+        "order": 11,
+        "role": "primary",
+        "targetId": "model-gradient-boosting"
+      },
+      {
+        "dimension": "model",
+        "branch": "集成学习、AdaBoost 与梯度提升",
+        "order": 12,
+        "role": "primary",
+        "targetId": "model-boosting-shrinkage"
+      },
+      {
+        "dimension": "model",
+        "branch": "集成学习、AdaBoost 与梯度提升",
+        "order": 13,
+        "role": "reference",
+        "targetId": "ml-generalization-error"
+      },
+      {
+        "dimension": "model",
+        "branch": "集成学习、AdaBoost 与梯度提升",
+        "order": 14,
+        "role": "reference",
+        "targetId": "ml-cross-validation"
+      },
+      {
+        "dimension": "model",
+        "branch": "集成学习、AdaBoost 与梯度提升",
+        "order": 15,
+        "role": "reference",
+        "targetId": "ml-model-comparison"
+      }
+    ],
+    "K-Means": [
+      {
+        "dimension": "model",
+        "branch": "K-Means",
+        "order": 1,
+        "role": "primary",
+        "targetId": "model-kmeans"
+      },
+      {
+        "dimension": "model",
+        "branch": "K-Means",
+        "order": 2,
+        "role": "reference",
+        "targetId": "math-vector"
+      },
+      {
+        "dimension": "model",
+        "branch": "K-Means",
+        "order": 3,
+        "role": "reference",
+        "targetId": "math-distance"
+      },
+      {
+        "dimension": "model",
+        "branch": "K-Means",
+        "order": 4,
+        "role": "reference",
+        "targetId": "math-norm"
+      },
+      {
+        "dimension": "model",
+        "branch": "K-Means",
+        "order": 5,
+        "role": "reference",
+        "targetId": "ml-feature-representation"
+      },
+      {
+        "dimension": "model",
+        "branch": "K-Means",
+        "order": 6,
+        "role": "reference",
+        "targetId": "ml-normalization"
+      },
+      {
+        "dimension": "model",
+        "branch": "K-Means",
+        "order": 7,
+        "role": "reference",
+        "targetId": "ml-standardization"
+      },
+      {
+        "dimension": "model",
+        "branch": "K-Means",
+        "order": 8,
+        "role": "reference",
+        "targetId": "ml-curse-of-dimensionality"
+      },
+      {
+        "dimension": "model",
+        "branch": "K-Means",
+        "order": 9,
+        "role": "reference",
+        "targetId": "opt-objective-function"
+      },
+      {
+        "dimension": "model",
+        "branch": "K-Means",
+        "order": 10,
+        "role": "reference",
+        "targetId": "stat-expectation"
+      },
+      {
+        "dimension": "model",
+        "branch": "K-Means",
+        "order": 11,
+        "role": "reference",
+        "targetId": "stat-covariance"
+      },
+      {
+        "dimension": "model",
+        "branch": "K-Means",
+        "order": 12,
+        "role": "primary",
+        "targetId": "model-kmeans-initialization"
+      },
+      {
+        "dimension": "model",
+        "branch": "K-Means",
+        "order": 13,
+        "role": "primary",
+        "targetId": "model-kmeans-inertia"
+      },
+      {
+        "dimension": "model",
+        "branch": "K-Means",
+        "order": 14,
+        "role": "primary",
+        "targetId": "model-cluster-validation"
+      }
+    ],
+    "PCA": [
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 1,
+        "role": "primary",
+        "targetId": "model-pca"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 2,
+        "role": "reference",
+        "targetId": "math-vector"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 3,
+        "role": "reference",
+        "targetId": "math-matrix"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 4,
+        "role": "reference",
+        "targetId": "math-basis"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 5,
+        "role": "reference",
+        "targetId": "math-orthogonality"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 6,
+        "role": "reference",
+        "targetId": "math-projection"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 7,
+        "role": "reference",
+        "targetId": "math-eigenvalue"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 8,
+        "role": "reference",
+        "targetId": "math-eigendecomposition"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 9,
+        "role": "reference",
+        "targetId": "math-svd"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 10,
+        "role": "reference",
+        "targetId": "stat-covariance"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 11,
+        "role": "reference",
+        "targetId": "math-psd-matrix"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 12,
+        "role": "reference",
+        "targetId": "math-rank"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 13,
+        "role": "reference",
+        "targetId": "math-trace"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 14,
+        "role": "reference",
+        "targetId": "ml-standardization"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 15,
+        "role": "primary",
+        "targetId": "model-pca-covariance"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 16,
+        "role": "primary",
+        "targetId": "model-pca-svd"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 17,
+        "role": "primary",
+        "targetId": "model-pca-reconstruction"
+      },
+      {
+        "dimension": "model",
+        "branch": "PCA",
+        "order": 18,
+        "role": "primary",
+        "targetId": "model-explained-variance"
+      }
+    ],
+    "混合高斯模型与 EM": [
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 1,
+        "role": "primary",
+        "targetId": "model-generative-discriminative"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 2,
+        "role": "primary",
+        "targetId": "model-gmm"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 3,
+        "role": "reference",
+        "targetId": "stat-random-variable"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 4,
+        "role": "reference",
+        "targetId": "stat-probability-density-mass"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 5,
+        "role": "reference",
+        "targetId": "stat-gaussian"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 6,
+        "role": "reference",
+        "targetId": "stat-multivariate-gaussian"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 7,
+        "role": "reference",
+        "targetId": "stat-conditional-probability"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 8,
+        "role": "reference",
+        "targetId": "stat-independence"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 9,
+        "role": "reference",
+        "targetId": "stat-likelihood"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 10,
+        "role": "reference",
+        "targetId": "stat-mle"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 11,
+        "role": "reference",
+        "targetId": "stat-expectation"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 12,
+        "role": "reference",
+        "targetId": "stat-covariance"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 13,
+        "role": "reference",
+        "targetId": "opt-objective-function"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 14,
+        "role": "primary",
+        "targetId": "model-gmm-covariance"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 15,
+        "role": "primary",
+        "targetId": "model-gmm-likelihood"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 16,
+        "role": "primary",
+        "targetId": "model-em-algorithm"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 17,
+        "role": "primary",
+        "targetId": "model-em-monotonicity"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 18,
+        "role": "primary",
+        "targetId": "model-em-local-optimum"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 19,
+        "role": "reference",
+        "targetId": "ml-cross-validation"
+      },
+      {
+        "dimension": "model",
+        "branch": "混合高斯模型与 EM",
+        "order": 20,
+        "role": "reference",
+        "targetId": "ml-model-comparison"
+      }
+    ]
+  },
+  "byId": {
+    "math-basis": {
+      "batch": "B1",
+      "detailId": "detail-math-basis",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 6,
+          "role": "primary",
+          "targetId": "math-basis"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 5,
+          "role": "reference",
+          "targetId": "math-basis"
+        },
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 4,
+          "role": "reference",
+          "targetId": "math-basis"
+        }
+      ],
+      "absent": {}
+    },
+    "math-chain-rule": {
+      "batch": "B1",
+      "detailId": "detail-math-chain-rule",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 93,
+          "role": "primary",
+          "targetId": "math-chain-rule"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 12,
+          "role": "reference",
+          "targetId": "math-chain-rule"
+        }
+      ],
+      "absent": {}
+    },
+    "math-condition-number": {
+      "batch": "B1",
+      "detailId": "detail-math-condition-number",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 111,
+          "role": "primary",
+          "targetId": "math-condition-number"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "math-derivative": {
+      "batch": "B1",
+      "detailId": "detail-math-derivative",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 92,
+          "role": "primary",
+          "targetId": "math-derivative"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "math-determinant": {
+      "batch": "B1",
+      "detailId": "detail-math-determinant",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "目标函数构造",
+          "order": 86,
+          "role": "primary",
+          "targetId": "math-determinant"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "math-distance": {
+      "batch": "B1",
+      "detailId": "detail-math-distance",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 4,
+          "role": "primary",
+          "targetId": "math-distance"
+        },
+        {
+          "dimension": "model",
+          "branch": "K 近邻",
+          "order": 3,
+          "role": "reference",
+          "targetId": "math-distance"
+        },
+        {
+          "dimension": "model",
+          "branch": "K-Means",
+          "order": 3,
+          "role": "reference",
+          "targetId": "math-distance"
+        }
+      ],
+      "absent": {}
+    },
+    "math-eigendecomposition": {
+      "batch": "B1",
+      "detailId": "detail-math-eigendecomposition",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 107,
+          "role": "primary",
+          "targetId": "math-eigendecomposition"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性判别分析与二次判别分析",
+          "order": 9,
+          "role": "reference",
+          "targetId": "math-eigendecomposition"
+        },
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 8,
+          "role": "reference",
+          "targetId": "math-eigendecomposition"
+        }
+      ],
+      "absent": {}
+    },
+    "math-eigenvalue": {
+      "batch": "B1",
+      "detailId": "detail-math-eigenvalue",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 106,
+          "role": "primary",
+          "targetId": "math-eigenvalue"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性判别分析与二次判别分析",
+          "order": 8,
+          "role": "reference",
+          "targetId": "math-eigenvalue"
+        },
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 7,
+          "role": "reference",
+          "targetId": "math-eigenvalue"
+        }
+      ],
+      "absent": {}
+    },
+    "math-gradient": {
+      "batch": "B1",
+      "detailId": "detail-math-gradient",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 94,
+          "role": "primary",
+          "targetId": "math-gradient"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 10,
+          "role": "reference",
+          "targetId": "math-gradient"
+        }
+      ],
+      "absent": {}
+    },
+    "math-hessian": {
+      "batch": "B1",
+      "detailId": "detail-math-hessian",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 96,
+          "role": "primary",
+          "targetId": "math-hessian"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 11,
+          "role": "reference",
+          "targetId": "math-hessian"
+        }
+      ],
+      "absent": {}
+    },
+    "math-inner-product": {
+      "batch": "B1",
+      "detailId": "detail-math-inner-product",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 2,
+          "role": "primary",
+          "targetId": "math-inner-product"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 4,
+          "role": "reference",
+          "targetId": "math-inner-product"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 3,
+          "role": "reference",
+          "targetId": "math-inner-product"
+        }
+      ],
+      "absent": {}
+    },
+    "math-jacobian": {
+      "batch": "B1",
+      "detailId": "detail-math-jacobian",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 95,
+          "role": "primary",
+          "targetId": "math-jacobian"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "math-linear-independence": {
+      "batch": "B1",
+      "detailId": "detail-math-linear-independence",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 7,
+          "role": "primary",
+          "targetId": "math-linear-independence"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "math-matrix": {
+      "batch": "B1",
+      "detailId": "detail-math-matrix",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 5,
+          "role": "primary",
+          "targetId": "math-matrix"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 3,
+          "role": "reference",
+          "targetId": "math-matrix"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 3,
+          "role": "reference",
+          "targetId": "math-matrix"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性判别分析与二次判别分析",
+          "order": 4,
+          "role": "reference",
+          "targetId": "math-matrix"
+        },
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 3,
+          "role": "reference",
+          "targetId": "math-matrix"
+        }
+      ],
+      "absent": {}
+    },
+    "math-matrix-inverse": {
+      "batch": "B1",
+      "detailId": "detail-math-matrix-inverse",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "目标函数构造",
+          "order": 87,
+          "role": "primary",
+          "targetId": "math-matrix-inverse"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 7,
+          "role": "reference",
+          "targetId": "math-matrix-inverse"
+        }
+      ],
+      "absent": {}
+    },
+    "math-norm": {
+      "batch": "B1",
+      "detailId": "detail-math-norm",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 3,
+          "role": "primary",
+          "targetId": "math-norm"
+        },
+        {
+          "dimension": "model",
+          "branch": "K 近邻",
+          "order": 4,
+          "role": "reference",
+          "targetId": "math-norm"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 4,
+          "role": "reference",
+          "targetId": "math-norm"
+        },
+        {
+          "dimension": "model",
+          "branch": "K-Means",
+          "order": 4,
+          "role": "reference",
+          "targetId": "math-norm"
+        }
+      ],
+      "absent": {}
+    },
+    "math-orthogonality": {
+      "batch": "B1",
+      "detailId": "detail-math-orthogonality",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 108,
+          "role": "primary",
+          "targetId": "math-orthogonality"
+        },
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 5,
+          "role": "reference",
+          "targetId": "math-orthogonality"
+        }
+      ],
+      "absent": {}
+    },
+    "math-projection": {
+      "batch": "B1",
+      "detailId": "detail-math-projection",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 109,
+          "role": "primary",
+          "targetId": "math-projection"
+        },
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 6,
+          "role": "reference",
+          "targetId": "math-projection"
+        }
+      ],
+      "absent": {}
+    },
+    "math-psd-matrix": {
+      "batch": "B1",
+      "detailId": "detail-math-psd-matrix",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "目标函数构造",
+          "order": 84,
+          "role": "primary",
+          "targetId": "math-psd-matrix"
+        },
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 11,
+          "role": "reference",
+          "targetId": "math-psd-matrix"
+        }
+      ],
+      "absent": {}
+    },
+    "math-pseudoinverse": {
+      "batch": "B1",
+      "detailId": "detail-math-pseudoinverse",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "目标函数构造",
+          "order": 88,
+          "role": "primary",
+          "targetId": "math-pseudoinverse"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 8,
+          "role": "reference",
+          "targetId": "math-pseudoinverse"
+        }
+      ],
+      "absent": {}
+    },
+    "math-quadratic-form": {
+      "batch": "B1",
+      "detailId": "detail-math-quadratic-form",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "目标函数构造",
+          "order": 83,
+          "role": "primary",
+          "targetId": "math-quadratic-form"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "math-rank": {
+      "batch": "B1",
+      "detailId": "detail-math-rank",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 8,
+          "role": "primary",
+          "targetId": "math-rank"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 6,
+          "role": "reference",
+          "targetId": "math-rank"
+        },
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 12,
+          "role": "reference",
+          "targetId": "math-rank"
+        }
+      ],
+      "absent": {}
+    },
+    "math-svd": {
+      "batch": "B1",
+      "detailId": "detail-math-svd",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 110,
+          "role": "primary",
+          "targetId": "math-svd"
+        },
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 9,
+          "role": "reference",
+          "targetId": "math-svd"
+        }
+      ],
+      "absent": {}
+    },
+    "math-taylor-expansion": {
+      "batch": "B1",
+      "detailId": "detail-math-taylor-expansion",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 97,
+          "role": "primary",
+          "targetId": "math-taylor-expansion"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "math-trace": {
+      "batch": "B1",
+      "detailId": "detail-math-trace",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "目标函数构造",
+          "order": 85,
+          "role": "primary",
+          "targetId": "math-trace"
+        },
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 13,
+          "role": "reference",
+          "targetId": "math-trace"
+        }
+      ],
+      "absent": {}
+    },
+    "math-vector": {
+      "batch": "B1",
+      "detailId": "detail-math-vector",
+      "sourceIds": [
+        "SRC-MML",
+        "SRC-STRANG"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 1,
+          "role": "primary",
+          "targetId": "math-vector"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 2,
+          "role": "reference",
+          "targetId": "math-vector"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 2,
+          "role": "reference",
+          "targetId": "math-vector"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性判别分析与二次判别分析",
+          "order": 3,
+          "role": "reference",
+          "targetId": "math-vector"
+        },
+        {
+          "dimension": "model",
+          "branch": "K 近邻",
+          "order": 2,
+          "role": "reference",
+          "targetId": "math-vector"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 2,
+          "role": "reference",
+          "targetId": "math-vector"
+        },
+        {
+          "dimension": "model",
+          "branch": "K-Means",
+          "order": 2,
+          "role": "reference",
+          "targetId": "math-vector"
+        },
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 2,
+          "role": "reference",
+          "targetId": "math-vector"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-basis-expansion": {
+      "batch": "B1",
+      "detailId": "detail-ml-basis-expansion",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 36,
+          "role": "primary",
+          "targetId": "ml-basis-expansion"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 9,
+          "role": "reference",
+          "targetId": "ml-basis-expansion"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-class-imbalance": {
+      "batch": "B1",
+      "detailId": "detail-ml-class-imbalance",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 34,
+          "role": "primary",
+          "targetId": "ml-class-imbalance"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "ml-confusion-matrix": {
+      "batch": "B1",
+      "detailId": "detail-ml-confusion-matrix",
+      "sourceIds": [
+        "SRC-ISLR",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "训练、验证与评估",
+          "order": 115,
+          "role": "primary",
+          "targetId": "ml-confusion-matrix"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性判别分析与二次判别分析",
+          "order": 13,
+          "role": "reference",
+          "targetId": "ml-confusion-matrix"
+        },
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 16,
+          "role": "reference",
+          "targetId": "ml-confusion-matrix"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-cross-validation": {
+      "batch": "B1",
+      "detailId": "detail-ml-cross-validation",
+      "sourceIds": [
+        "SRC-CV",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "训练、验证与评估",
+          "order": 112,
+          "role": "primary",
+          "targetId": "ml-cross-validation"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 18,
+          "role": "reference",
+          "targetId": "ml-cross-validation"
+        },
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 17,
+          "role": "reference",
+          "targetId": "ml-cross-validation"
+        },
+        {
+          "dimension": "model",
+          "branch": "K 近邻",
+          "order": 9,
+          "role": "reference",
+          "targetId": "ml-cross-validation"
+        },
+        {
+          "dimension": "model",
+          "branch": "决策树和回归树",
+          "order": 6,
+          "role": "reference",
+          "targetId": "ml-cross-validation"
+        },
+        {
+          "dimension": "model",
+          "branch": "随机森林",
+          "order": 7,
+          "role": "reference",
+          "targetId": "ml-cross-validation"
+        },
+        {
+          "dimension": "model",
+          "branch": "集成学习、AdaBoost 与梯度提升",
+          "order": 14,
+          "role": "reference",
+          "targetId": "ml-cross-validation"
+        },
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 19,
+          "role": "reference",
+          "targetId": "ml-cross-validation"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-curse-of-dimensionality": {
+      "batch": "B1",
+      "detailId": "detail-ml-curse-of-dimensionality",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 38,
+          "role": "primary",
+          "targetId": "ml-curse-of-dimensionality"
+        },
+        {
+          "dimension": "model",
+          "branch": "K 近邻",
+          "order": 8,
+          "role": "reference",
+          "targetId": "ml-curse-of-dimensionality"
+        },
+        {
+          "dimension": "model",
+          "branch": "K-Means",
+          "order": 8,
+          "role": "reference",
+          "targetId": "ml-curse-of-dimensionality"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-data-leakage": {
+      "batch": "B1",
+      "detailId": "detail-ml-data-leakage",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 33,
+          "role": "primary",
+          "targetId": "ml-data-leakage"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "ml-error-analysis": {
+      "batch": "B1",
+      "detailId": "detail-ml-error-analysis",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "误差分析与模型比较",
+          "order": 127,
+          "role": "primary",
+          "targetId": "ml-error-analysis"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "ml-feature-representation": {
+      "batch": "B1",
+      "detailId": "detail-ml-feature-representation",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 27,
+          "role": "primary",
+          "targetId": "ml-feature-representation"
+        },
+        {
+          "dimension": "model",
+          "branch": "K 近邻",
+          "order": 5,
+          "role": "reference",
+          "targetId": "ml-feature-representation"
+        },
+        {
+          "dimension": "model",
+          "branch": "K-Means",
+          "order": 5,
+          "role": "reference",
+          "targetId": "ml-feature-representation"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-feature-selection": {
+      "batch": "B1",
+      "detailId": "detail-ml-feature-selection",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 35,
+          "role": "primary",
+          "targetId": "ml-feature-selection"
+        },
+        {
+          "dimension": "model",
+          "branch": "决策树和回归树",
+          "order": 5,
+          "role": "reference",
+          "targetId": "ml-feature-selection"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-generalization-error": {
+      "batch": "B1",
+      "detailId": "detail-ml-generalization-error",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "误差分析与模型比较",
+          "order": 128,
+          "role": "primary",
+          "targetId": "ml-generalization-error"
+        },
+        {
+          "dimension": "model",
+          "branch": "集成学习、AdaBoost 与梯度提升",
+          "order": 13,
+          "role": "reference",
+          "targetId": "ml-generalization-error"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-hinge-loss": {
+      "batch": "B1",
+      "detailId": "detail-ml-hinge-loss",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "损失函数与似然",
+          "order": 67,
+          "role": "primary",
+          "targetId": "ml-hinge-loss"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 5,
+          "role": "reference",
+          "targetId": "ml-hinge-loss"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-hyperparameter-tuning": {
+      "batch": "B1",
+      "detailId": "detail-ml-hyperparameter-tuning",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "训练、验证与评估",
+          "order": 113,
+          "role": "primary",
+          "targetId": "ml-hyperparameter-tuning"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "ml-least-squares-loss": {
+      "batch": "B1",
+      "detailId": "detail-ml-least-squares-loss",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "损失函数与似然",
+          "order": 65,
+          "role": "primary",
+          "targetId": "ml-least-squares-loss"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 10,
+          "role": "reference",
+          "targetId": "ml-least-squares-loss"
+        },
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 4,
+          "role": "reference",
+          "targetId": "ml-least-squares-loss"
+        },
+        {
+          "dimension": "model",
+          "branch": "决策树和回归树",
+          "order": 4,
+          "role": "reference",
+          "targetId": "ml-least-squares-loss"
+        },
+        {
+          "dimension": "model",
+          "branch": "集成学习、AdaBoost 与梯度提升",
+          "order": 5,
+          "role": "reference",
+          "targetId": "ml-least-squares-loss"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-logistic-loss": {
+      "batch": "B1",
+      "detailId": "detail-ml-logistic-loss",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "损失函数与似然",
+          "order": 66,
+          "role": "primary",
+          "targetId": "ml-logistic-loss"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 9,
+          "role": "reference",
+          "targetId": "ml-logistic-loss"
+        },
+        {
+          "dimension": "model",
+          "branch": "集成学习、AdaBoost 与梯度提升",
+          "order": 6,
+          "role": "reference",
+          "targetId": "ml-logistic-loss"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-loss-function": {
+      "batch": "B1",
+      "detailId": "detail-ml-loss-function",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "损失函数与似然",
+          "order": 64,
+          "role": "primary",
+          "targetId": "ml-loss-function"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "ml-missing-imputation": {
+      "batch": "B1",
+      "detailId": "detail-ml-missing-imputation",
+      "sourceIds": [
+        "SRC-ISLR",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 29,
+          "role": "primary",
+          "targetId": "ml-missing-imputation"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "ml-model-comparison": {
+      "batch": "B1",
+      "detailId": "detail-ml-model-comparison",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "误差分析与模型比较",
+          "order": 129,
+          "role": "primary",
+          "targetId": "ml-model-comparison"
+        },
+        {
+          "dimension": "model",
+          "branch": "随机森林",
+          "order": 8,
+          "role": "reference",
+          "targetId": "ml-model-comparison"
+        },
+        {
+          "dimension": "model",
+          "branch": "集成学习、AdaBoost 与梯度提升",
+          "order": 15,
+          "role": "reference",
+          "targetId": "ml-model-comparison"
+        },
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 20,
+          "role": "reference",
+          "targetId": "ml-model-comparison"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-mse-mae-r2": {
+      "batch": "B1",
+      "detailId": "detail-ml-mse-mae-r2",
+      "sourceIds": [
+        "SRC-ISLR",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "训练、验证与评估",
+          "order": 114,
+          "role": "primary",
+          "targetId": "ml-mse-mae-r2"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 17,
+          "role": "reference",
+          "targetId": "ml-mse-mae-r2"
+        },
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 16,
+          "role": "reference",
+          "targetId": "ml-mse-mae-r2"
+        },
+        {
+          "dimension": "model",
+          "branch": "K 近邻",
+          "order": 10,
+          "role": "reference",
+          "targetId": "ml-mse-mae-r2"
+        },
+        {
+          "dimension": "model",
+          "branch": "决策树和回归树",
+          "order": 13,
+          "role": "reference",
+          "targetId": "ml-mse-mae-r2"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-normalization": {
+      "batch": "B1",
+      "detailId": "detail-ml-normalization",
+      "sourceIds": [
+        "SRC-ISLR",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 31,
+          "role": "primary",
+          "targetId": "ml-normalization"
+        },
+        {
+          "dimension": "model",
+          "branch": "K 近邻",
+          "order": 6,
+          "role": "reference",
+          "targetId": "ml-normalization"
+        },
+        {
+          "dimension": "model",
+          "branch": "K-Means",
+          "order": 6,
+          "role": "reference",
+          "targetId": "ml-normalization"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-one-hot-encoding": {
+      "batch": "B1",
+      "detailId": "detail-ml-one-hot-encoding",
+      "sourceIds": [
+        "SRC-ISLR",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 28,
+          "role": "primary",
+          "targetId": "ml-one-hot-encoding"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "ml-outlier-handling": {
+      "batch": "B1",
+      "detailId": "detail-ml-outlier-handling",
+      "sourceIds": [
+        "SRC-ISLR",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 30,
+          "role": "primary",
+          "targetId": "ml-outlier-handling"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "ml-overfitting-underfitting": {
+      "batch": "B1",
+      "detailId": "detail-ml-overfitting-underfitting",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "正则化与约束",
+          "order": 75,
+          "role": "primary",
+          "targetId": "ml-overfitting-underfitting"
+        },
+        {
+          "dimension": "model",
+          "branch": "随机森林",
+          "order": 5,
+          "role": "reference",
+          "targetId": "ml-overfitting-underfitting"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-pr-curve-ap": {
+      "batch": "B1",
+      "detailId": "detail-ml-pr-curve-ap",
+      "sourceIds": [
+        "SRC-ISLR",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "训练、验证与评估",
+          "order": 118,
+          "role": "primary",
+          "targetId": "ml-pr-curve-ap"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "ml-precision-recall-f1": {
+      "batch": "B1",
+      "detailId": "detail-ml-precision-recall-f1",
+      "sourceIds": [
+        "SRC-ISLR",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "训练、验证与评估",
+          "order": 116,
+          "role": "primary",
+          "targetId": "ml-precision-recall-f1"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 23,
+          "role": "reference",
+          "targetId": "ml-precision-recall-f1"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性判别分析与二次判别分析",
+          "order": 14,
+          "role": "reference",
+          "targetId": "ml-precision-recall-f1"
+        },
+        {
+          "dimension": "model",
+          "branch": "K 近邻",
+          "order": 11,
+          "role": "reference",
+          "targetId": "ml-precision-recall-f1"
+        },
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 17,
+          "role": "reference",
+          "targetId": "ml-precision-recall-f1"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 23,
+          "role": "reference",
+          "targetId": "ml-precision-recall-f1"
+        },
+        {
+          "dimension": "model",
+          "branch": "决策树和回归树",
+          "order": 14,
+          "role": "reference",
+          "targetId": "ml-precision-recall-f1"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-probability-calibration": {
+      "batch": "B1",
+      "detailId": "detail-ml-probability-calibration",
+      "sourceIds": [
+        "SRC-ISLR",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "训练、验证与评估",
+          "order": 119,
+          "role": "primary",
+          "targetId": "ml-probability-calibration"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 21,
+          "role": "reference",
+          "targetId": "ml-probability-calibration"
+        },
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 15,
+          "role": "reference",
+          "targetId": "ml-probability-calibration"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-problem-formulation": {
+      "batch": "B1",
+      "detailId": "detail-ml-problem-formulation",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 24,
+          "role": "primary",
+          "targetId": "ml-problem-formulation"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "ml-roc-auc": {
+      "batch": "B1",
+      "detailId": "detail-ml-roc-auc",
+      "sourceIds": [
+        "SRC-ISLR",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "训练、验证与评估",
+          "order": 117,
+          "role": "primary",
+          "targetId": "ml-roc-auc"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 22,
+          "role": "reference",
+          "targetId": "ml-roc-auc"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 22,
+          "role": "reference",
+          "targetId": "ml-roc-auc"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-standardization": {
+      "batch": "B1",
+      "detailId": "detail-ml-standardization",
+      "sourceIds": [
+        "SRC-ISLR",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 32,
+          "role": "primary",
+          "targetId": "ml-standardization"
+        },
+        {
+          "dimension": "model",
+          "branch": "K 近邻",
+          "order": 7,
+          "role": "reference",
+          "targetId": "ml-standardization"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 21,
+          "role": "reference",
+          "targetId": "ml-standardization"
+        },
+        {
+          "dimension": "model",
+          "branch": "K-Means",
+          "order": 7,
+          "role": "reference",
+          "targetId": "ml-standardization"
+        },
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 14,
+          "role": "reference",
+          "targetId": "ml-standardization"
+        }
+      ],
+      "absent": {}
+    },
+    "ml-structural-risk-minimization": {
+      "batch": "B1",
+      "detailId": "detail-ml-structural-risk-minimization",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "正则化与约束",
+          "order": 74,
+          "role": "primary",
+          "targetId": "ml-structural-risk-minimization"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "ml-supervised-learning": {
+      "batch": "B1",
+      "detailId": "detail-ml-supervised-learning",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 25,
+          "role": "primary",
+          "targetId": "ml-supervised-learning"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "ml-train-validation-test": {
+      "batch": "B1",
+      "detailId": "detail-ml-train-validation-test",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 37,
+          "role": "primary",
+          "targetId": "ml-train-validation-test"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "ml-unsupervised-learning": {
+      "batch": "B1",
+      "detailId": "detail-ml-unsupervised-learning",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 26,
+          "role": "primary",
+          "targetId": "ml-unsupervised-learning"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "opt-constrained-optimization": {
+      "batch": "B1",
+      "detailId": "detail-opt-constrained-optimization",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "正则化与约束",
+          "order": 78,
+          "role": "primary",
+          "targetId": "opt-constrained-optimization"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 7,
+          "role": "reference",
+          "targetId": "opt-constrained-optimization"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-convex-function": {
+      "batch": "B1",
+      "detailId": "detail-opt-convex-function",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "目标函数构造",
+          "order": 90,
+          "role": "primary",
+          "targetId": "opt-convex-function"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 6,
+          "role": "reference",
+          "targetId": "opt-convex-function"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-convex-set": {
+      "batch": "B1",
+      "detailId": "detail-opt-convex-set",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "目标函数构造",
+          "order": 89,
+          "role": "primary",
+          "targetId": "opt-convex-set"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "opt-coordinate-descent": {
+      "batch": "B1",
+      "detailId": "detail-opt-coordinate-descent",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 104,
+          "role": "primary",
+          "targetId": "opt-coordinate-descent"
+        },
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 9,
+          "role": "reference",
+          "targetId": "opt-coordinate-descent"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 20,
+          "role": "reference",
+          "targetId": "opt-coordinate-descent"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-duality": {
+      "batch": "B1",
+      "detailId": "detail-opt-duality",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "正则化与约束",
+          "order": 80,
+          "role": "primary",
+          "targetId": "opt-duality"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 9,
+          "role": "reference",
+          "targetId": "opt-duality"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-gradient-descent": {
+      "batch": "B1",
+      "detailId": "detail-opt-gradient-descent",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 98,
+          "role": "primary",
+          "targetId": "opt-gradient-descent"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 12,
+          "role": "reference",
+          "targetId": "opt-gradient-descent"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 14,
+          "role": "reference",
+          "targetId": "opt-gradient-descent"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 19,
+          "role": "reference",
+          "targetId": "opt-gradient-descent"
+        },
+        {
+          "dimension": "model",
+          "branch": "集成学习、AdaBoost 与梯度提升",
+          "order": 7,
+          "role": "reference",
+          "targetId": "opt-gradient-descent"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-kkt": {
+      "batch": "B1",
+      "detailId": "detail-opt-kkt",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "正则化与约束",
+          "order": 81,
+          "role": "primary",
+          "targetId": "opt-kkt"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 10,
+          "role": "reference",
+          "targetId": "opt-kkt"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-l1-regularization": {
+      "batch": "B1",
+      "detailId": "detail-opt-l1-regularization",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "正则化与约束",
+          "order": 72,
+          "role": "primary",
+          "targetId": "opt-l1-regularization"
+        },
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 7,
+          "role": "reference",
+          "targetId": "opt-l1-regularization"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-l2-regularization": {
+      "batch": "B1",
+      "detailId": "detail-opt-l2-regularization",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "正则化与约束",
+          "order": 73,
+          "role": "primary",
+          "targetId": "opt-l2-regularization"
+        },
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 6,
+          "role": "reference",
+          "targetId": "opt-l2-regularization"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-lagrange-multiplier": {
+      "batch": "B1",
+      "detailId": "detail-opt-lagrange-multiplier",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "正则化与约束",
+          "order": 79,
+          "role": "primary",
+          "targetId": "opt-lagrange-multiplier"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 8,
+          "role": "reference",
+          "targetId": "opt-lagrange-multiplier"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-mini-batch": {
+      "batch": "B1",
+      "detailId": "detail-opt-mini-batch",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 100,
+          "role": "primary",
+          "targetId": "opt-mini-batch"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "opt-momentum": {
+      "batch": "B1",
+      "detailId": "detail-opt-momentum",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 101,
+          "role": "primary",
+          "targetId": "opt-momentum"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "opt-newton-method": {
+      "batch": "B1",
+      "detailId": "detail-opt-newton-method",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 102,
+          "role": "primary",
+          "targetId": "opt-newton-method"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 15,
+          "role": "reference",
+          "targetId": "opt-newton-method"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-objective-function": {
+      "batch": "B1",
+      "detailId": "detail-opt-objective-function",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "目标函数构造",
+          "order": 82,
+          "role": "primary",
+          "targetId": "opt-objective-function"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 11,
+          "role": "reference",
+          "targetId": "opt-objective-function"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 13,
+          "role": "reference",
+          "targetId": "opt-objective-function"
+        },
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 8,
+          "role": "reference",
+          "targetId": "opt-objective-function"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 11,
+          "role": "reference",
+          "targetId": "opt-objective-function"
+        },
+        {
+          "dimension": "model",
+          "branch": "K-Means",
+          "order": 9,
+          "role": "reference",
+          "targetId": "opt-objective-function"
+        },
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 13,
+          "role": "reference",
+          "targetId": "opt-objective-function"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-proximal-gradient": {
+      "batch": "B1",
+      "detailId": "detail-opt-proximal-gradient",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 105,
+          "role": "primary",
+          "targetId": "opt-proximal-gradient"
+        },
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 10,
+          "role": "reference",
+          "targetId": "opt-proximal-gradient"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-quasi-newton": {
+      "batch": "B1",
+      "detailId": "detail-opt-quasi-newton",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 103,
+          "role": "primary",
+          "targetId": "opt-quasi-newton"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 16,
+          "role": "reference",
+          "targetId": "opt-quasi-newton"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-regularization": {
+      "batch": "B1",
+      "detailId": "detail-opt-regularization",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "正则化与约束",
+          "order": 71,
+          "role": "primary",
+          "targetId": "opt-regularization"
+        },
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 5,
+          "role": "reference",
+          "targetId": "opt-regularization"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-regularization-path": {
+      "batch": "B1",
+      "detailId": "detail-opt-regularization-path",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "正则化与约束",
+          "order": 77,
+          "role": "primary",
+          "targetId": "opt-regularization-path"
+        },
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 11,
+          "role": "reference",
+          "targetId": "opt-regularization-path"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-stochastic-gradient": {
+      "batch": "B1",
+      "detailId": "detail-opt-stochastic-gradient",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "优化与求解",
+          "order": 99,
+          "role": "primary",
+          "targetId": "opt-stochastic-gradient"
+        },
+        {
+          "dimension": "model",
+          "branch": "集成学习、AdaBoost 与梯度提升",
+          "order": 8,
+          "role": "reference",
+          "targetId": "opt-stochastic-gradient"
+        }
+      ],
+      "absent": {}
+    },
+    "opt-strong-convexity": {
+      "batch": "B1",
+      "detailId": "detail-opt-strong-convexity",
+      "sourceIds": [
+        "SRC-BOYD",
+        "SRC-NW"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "目标函数构造",
+          "order": 91,
+          "role": "primary",
+          "targetId": "opt-strong-convexity"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "stat-bayes-theorem": {
+      "batch": "B1",
+      "detailId": "detail-stat-bayes-theorem",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 23,
+          "role": "primary",
+          "targetId": "stat-bayes-theorem"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性判别分析与二次判别分析",
+          "order": 10,
+          "role": "reference",
+          "targetId": "stat-bayes-theorem"
+        },
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 2,
+          "role": "reference",
+          "targetId": "stat-bayes-theorem"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-bernoulli": {
+      "batch": "B1",
+      "detailId": "detail-stat-bernoulli",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 21,
+          "role": "primary",
+          "targetId": "stat-bernoulli"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 4,
+          "role": "reference",
+          "targetId": "stat-bernoulli"
+        },
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 8,
+          "role": "reference",
+          "targetId": "stat-bernoulli"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-bias-variance": {
+      "batch": "B1",
+      "detailId": "detail-stat-bias-variance",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "正则化与约束",
+          "order": 76,
+          "role": "primary",
+          "targetId": "stat-bias-variance"
+        },
+        {
+          "dimension": "model",
+          "branch": "随机森林",
+          "order": 4,
+          "role": "reference",
+          "targetId": "stat-bias-variance"
+        },
+        {
+          "dimension": "model",
+          "branch": "集成学习、AdaBoost 与梯度提升",
+          "order": 4,
+          "role": "reference",
+          "targetId": "stat-bias-variance"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-central-limit-theorem": {
+      "batch": "B1",
+      "detailId": "detail-stat-central-limit-theorem",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "训练、验证与评估",
+          "order": 121,
+          "role": "primary",
+          "targetId": "stat-central-limit-theorem"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "stat-conditional-probability": {
+      "batch": "B1",
+      "detailId": "detail-stat-conditional-probability",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 15,
+          "role": "primary",
+          "targetId": "stat-conditional-probability"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 5,
+          "role": "reference",
+          "targetId": "stat-conditional-probability"
+        },
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 3,
+          "role": "reference",
+          "targetId": "stat-conditional-probability"
+        },
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 7,
+          "role": "reference",
+          "targetId": "stat-conditional-probability"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-confidence-interval": {
+      "batch": "B1",
+      "detailId": "detail-stat-confidence-interval",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "训练、验证与评估",
+          "order": 122,
+          "role": "primary",
+          "targetId": "stat-confidence-interval"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "stat-correlation": {
+      "batch": "B1",
+      "detailId": "detail-stat-correlation",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 14,
+          "role": "primary",
+          "targetId": "stat-correlation"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "stat-covariance": {
+      "batch": "B1",
+      "detailId": "detail-stat-covariance",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 13,
+          "role": "primary",
+          "targetId": "stat-covariance"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性判别分析与二次判别分析",
+          "order": 7,
+          "role": "reference",
+          "targetId": "stat-covariance"
+        },
+        {
+          "dimension": "model",
+          "branch": "K-Means",
+          "order": 11,
+          "role": "reference",
+          "targetId": "stat-covariance"
+        },
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 10,
+          "role": "reference",
+          "targetId": "stat-covariance"
+        },
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 12,
+          "role": "reference",
+          "targetId": "stat-covariance"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-cross-entropy": {
+      "batch": "B1",
+      "detailId": "detail-stat-cross-entropy",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "损失函数与似然",
+          "order": 57,
+          "role": "primary",
+          "targetId": "stat-cross-entropy"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 8,
+          "role": "reference",
+          "targetId": "stat-cross-entropy"
+        },
+        {
+          "dimension": "model",
+          "branch": "决策树和回归树",
+          "order": 3,
+          "role": "reference",
+          "targetId": "stat-cross-entropy"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-empirical-risk": {
+      "batch": "B1",
+      "detailId": "detail-stat-empirical-risk",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "损失函数与似然",
+          "order": 68,
+          "role": "primary",
+          "targetId": "stat-empirical-risk"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "stat-entropy": {
+      "batch": "B1",
+      "detailId": "detail-stat-entropy",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "损失函数与似然",
+          "order": 56,
+          "role": "primary",
+          "targetId": "stat-entropy"
+        },
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 14,
+          "role": "reference",
+          "targetId": "stat-entropy"
+        },
+        {
+          "dimension": "model",
+          "branch": "决策树和回归树",
+          "order": 2,
+          "role": "reference",
+          "targetId": "stat-entropy"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-expectation": {
+      "batch": "B1",
+      "detailId": "detail-stat-expectation",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 11,
+          "role": "primary",
+          "targetId": "stat-expectation"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 15,
+          "role": "reference",
+          "targetId": "stat-expectation"
+        },
+        {
+          "dimension": "model",
+          "branch": "K-Means",
+          "order": 10,
+          "role": "reference",
+          "targetId": "stat-expectation"
+        },
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 11,
+          "role": "reference",
+          "targetId": "stat-expectation"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-exponential-family": {
+      "batch": "B1",
+      "detailId": "detail-stat-exponential-family",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "损失函数与似然",
+          "order": 62,
+          "role": "primary",
+          "targetId": "stat-exponential-family"
+        },
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 10,
+          "role": "reference",
+          "targetId": "stat-exponential-family"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-gaussian": {
+      "batch": "B1",
+      "detailId": "detail-stat-gaussian",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 19,
+          "role": "primary",
+          "targetId": "stat-gaussian"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 14,
+          "role": "reference",
+          "targetId": "stat-gaussian"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性判别分析与二次判别分析",
+          "order": 5,
+          "role": "reference",
+          "targetId": "stat-gaussian"
+        },
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 9,
+          "role": "reference",
+          "targetId": "stat-gaussian"
+        },
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 5,
+          "role": "reference",
+          "targetId": "stat-gaussian"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-hypothesis-test": {
+      "batch": "B1",
+      "detailId": "detail-stat-hypothesis-test",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "训练、验证与评估",
+          "order": 123,
+          "role": "primary",
+          "targetId": "stat-hypothesis-test"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "stat-iid": {
+      "batch": "B1",
+      "detailId": "detail-stat-iid",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 17,
+          "role": "primary",
+          "targetId": "stat-iid"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "stat-independence": {
+      "batch": "B1",
+      "detailId": "detail-stat-independence",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 16,
+          "role": "primary",
+          "targetId": "stat-independence"
+        },
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 4,
+          "role": "reference",
+          "targetId": "stat-independence"
+        },
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 8,
+          "role": "reference",
+          "targetId": "stat-independence"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-kl-divergence": {
+      "batch": "B1",
+      "detailId": "detail-stat-kl-divergence",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "损失函数与似然",
+          "order": 58,
+          "role": "primary",
+          "targetId": "stat-kl-divergence"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "stat-laplace-smoothing": {
+      "batch": "B1",
+      "detailId": "detail-stat-laplace-smoothing",
+      "sourceIds": [
+        "SRC-PRML",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "损失函数与似然",
+          "order": 63,
+          "role": "primary",
+          "targetId": "stat-laplace-smoothing"
+        },
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 7,
+          "role": "reference",
+          "targetId": "stat-laplace-smoothing"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-law-large-numbers": {
+      "batch": "B1",
+      "detailId": "detail-stat-law-large-numbers",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "训练、验证与评估",
+          "order": 120,
+          "role": "primary",
+          "targetId": "stat-law-large-numbers"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "stat-law-total-probability": {
+      "batch": "B1",
+      "detailId": "detail-stat-law-total-probability",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 22,
+          "role": "primary",
+          "targetId": "stat-law-total-probability"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "stat-likelihood": {
+      "batch": "B1",
+      "detailId": "detail-stat-likelihood",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "损失函数与似然",
+          "order": 59,
+          "role": "primary",
+          "targetId": "stat-likelihood"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 6,
+          "role": "reference",
+          "targetId": "stat-likelihood"
+        },
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 5,
+          "role": "reference",
+          "targetId": "stat-likelihood"
+        },
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 9,
+          "role": "reference",
+          "targetId": "stat-likelihood"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-map": {
+      "batch": "B1",
+      "detailId": "detail-stat-map",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "损失函数与似然",
+          "order": 61,
+          "role": "primary",
+          "targetId": "stat-map"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "stat-mle": {
+      "batch": "B1",
+      "detailId": "detail-stat-mle",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "损失函数与似然",
+          "order": 60,
+          "role": "primary",
+          "targetId": "stat-mle"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 7,
+          "role": "reference",
+          "targetId": "stat-mle"
+        },
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 6,
+          "role": "reference",
+          "targetId": "stat-mle"
+        },
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 10,
+          "role": "reference",
+          "targetId": "stat-mle"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-multicollinearity": {
+      "batch": "B1",
+      "detailId": "detail-stat-multicollinearity",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 39,
+          "role": "primary",
+          "targetId": "stat-multicollinearity"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 16,
+          "role": "reference",
+          "targetId": "stat-multicollinearity"
+        },
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 3,
+          "role": "reference",
+          "targetId": "stat-multicollinearity"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-multivariate-gaussian": {
+      "batch": "B1",
+      "detailId": "detail-stat-multivariate-gaussian",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 20,
+          "role": "primary",
+          "targetId": "stat-multivariate-gaussian"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性判别分析与二次判别分析",
+          "order": 6,
+          "role": "reference",
+          "targetId": "stat-multivariate-gaussian"
+        },
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 6,
+          "role": "reference",
+          "targetId": "stat-multivariate-gaussian"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-probability-density-mass": {
+      "batch": "B1",
+      "detailId": "detail-stat-probability-density-mass",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 10,
+          "role": "primary",
+          "targetId": "stat-probability-density-mass"
+        },
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 4,
+          "role": "reference",
+          "targetId": "stat-probability-density-mass"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-random-variable": {
+      "batch": "B1",
+      "detailId": "detail-stat-random-variable",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 9,
+          "role": "primary",
+          "targetId": "stat-random-variable"
+        },
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 3,
+          "role": "reference",
+          "targetId": "stat-random-variable"
+        }
+      ],
+      "absent": {}
+    },
+    "stat-sampling": {
+      "batch": "B1",
+      "detailId": "detail-stat-sampling",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 18,
+          "role": "primary",
+          "targetId": "stat-sampling"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "stat-variance": {
+      "batch": "B1",
+      "detailId": "detail-stat-variance",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-WASS"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "问题定义与数据准备",
+          "order": 12,
+          "role": "primary",
+          "targetId": "stat-variance"
+        }
+      ],
+      "absent": {
+        "model": "确认不出现：本维度没有独立教学作用，已由另一维度的主要归属覆盖。"
+      }
+    },
+    "model-adaboost": {
+      "batch": "B2",
+      "detailId": "detail-model-adaboost",
+      "sourceIds": [
+        "SRC-ADA",
+        "SRC-ESL"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "集成学习、AdaBoost 与梯度提升",
+          "order": 10,
+          "role": "primary",
+          "targetId": "model-adaboost"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：AdaBoost是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-bagging": {
+      "batch": "B2",
+      "detailId": "detail-model-bagging",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "随机森林",
+          "order": 9,
+          "role": "primary",
+          "targetId": "model-bagging"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：Bagging是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-bernoulli-naive-bayes": {
+      "batch": "B2",
+      "detailId": "detail-model-bernoulli-naive-bayes",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-PRML"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 11,
+          "role": "primary",
+          "targetId": "model-bernoulli-naive-bayes"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：伯努利朴素贝叶斯是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-boosting": {
+      "batch": "B2",
+      "detailId": "detail-model-boosting",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-GBM"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 52,
+          "role": "reference",
+          "targetId": "model-boosting"
+        },
+        {
+          "dimension": "model",
+          "branch": "集成学习、AdaBoost 与梯度提升",
+          "order": 9,
+          "role": "primary",
+          "targetId": "model-boosting"
+        }
+      ],
+      "absent": {}
+    },
+    "model-boosting-shrinkage": {
+      "batch": "B2",
+      "detailId": "detail-model-boosting-shrinkage",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-GBM"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "集成学习、AdaBoost 与梯度提升",
+          "order": 12,
+          "role": "primary",
+          "targetId": "model-boosting-shrinkage"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：提升收缩是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-decision-tree": {
+      "batch": "B2",
+      "detailId": "detail-model-decision-tree",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 49,
+          "role": "reference",
+          "targetId": "model-decision-tree"
+        },
+        {
+          "dimension": "model",
+          "branch": "决策树和回归树",
+          "order": 1,
+          "role": "primary",
+          "targetId": "model-decision-tree"
+        },
+        {
+          "dimension": "model",
+          "branch": "随机森林",
+          "order": 2,
+          "role": "reference",
+          "targetId": "model-decision-tree"
+        },
+        {
+          "dimension": "model",
+          "branch": "集成学习、AdaBoost 与梯度提升",
+          "order": 3,
+          "role": "reference",
+          "targetId": "model-decision-tree"
+        }
+      ],
+      "absent": {}
+    },
+    "model-elastic-net": {
+      "batch": "B2",
+      "detailId": "detail-model-elastic-net",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 13,
+          "role": "primary",
+          "targetId": "model-elastic-net"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：Elastic Net是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-ensemble-bias-variance": {
+      "batch": "B2",
+      "detailId": "detail-model-ensemble-bias-variance",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "误差分析与模型比较",
+          "order": 131,
+          "role": "reference",
+          "targetId": "model-ensemble-bias-variance"
+        },
+        {
+          "dimension": "model",
+          "branch": "集成学习、AdaBoost 与梯度提升",
+          "order": 2,
+          "role": "primary",
+          "targetId": "model-ensemble-bias-variance"
+        }
+      ],
+      "absent": {}
+    },
+    "model-ensemble-learning": {
+      "batch": "B2",
+      "detailId": "detail-model-ensemble-learning",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 50,
+          "role": "reference",
+          "targetId": "model-ensemble-learning"
+        },
+        {
+          "dimension": "model",
+          "branch": "随机森林",
+          "order": 3,
+          "role": "reference",
+          "targetId": "model-ensemble-learning"
+        },
+        {
+          "dimension": "model",
+          "branch": "集成学习、AdaBoost 与梯度提升",
+          "order": 1,
+          "role": "primary",
+          "targetId": "model-ensemble-learning"
+        }
+      ],
+      "absent": {}
+    },
+    "model-feature-importance": {
+      "batch": "B2",
+      "detailId": "detail-model-feature-importance",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "决策树和回归树",
+          "order": 12,
+          "role": "primary",
+          "targetId": "model-feature-importance"
+        },
+        {
+          "dimension": "model",
+          "branch": "随机森林",
+          "order": 6,
+          "role": "reference",
+          "targetId": "model-feature-importance"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：树模型特征重要性是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-gaussian-naive-bayes": {
+      "batch": "B2",
+      "detailId": "detail-model-gaussian-naive-bayes",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-PRML"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 12,
+          "role": "primary",
+          "targetId": "model-gaussian-naive-bayes"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：高斯朴素贝叶斯是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-gradient-boosting": {
+      "batch": "B2",
+      "detailId": "detail-model-gradient-boosting",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-GBM"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "集成学习、AdaBoost 与梯度提升",
+          "order": 11,
+          "role": "primary",
+          "targetId": "model-gradient-boosting"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：梯度提升是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-hard-margin-svm": {
+      "batch": "B2",
+      "detailId": "detail-model-hard-margin-svm",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-SVM"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 14,
+          "role": "primary",
+          "targetId": "model-hard-margin-svm"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：硬间隔 SVM是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-kernel-ridge": {
+      "batch": "B2",
+      "detailId": "detail-model-kernel-ridge",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-RIDGE"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 15,
+          "role": "primary",
+          "targetId": "model-kernel-ridge"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：核岭回归是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-kernel-trick": {
+      "batch": "B2",
+      "detailId": "detail-model-kernel-trick",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-SVM"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 14,
+          "role": "reference",
+          "targetId": "model-kernel-trick"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 16,
+          "role": "primary",
+          "targetId": "model-kernel-trick"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：核技巧是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-knn": {
+      "batch": "B2",
+      "detailId": "detail-model-knn",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 46,
+          "role": "reference",
+          "targetId": "model-knn"
+        },
+        {
+          "dimension": "model",
+          "branch": "K 近邻",
+          "order": 1,
+          "role": "primary",
+          "targetId": "model-knn"
+        }
+      ],
+      "absent": {}
+    },
+    "model-lasso-regression": {
+      "batch": "B2",
+      "detailId": "detail-model-lasso-regression",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-LASSO"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 12,
+          "role": "primary",
+          "targetId": "model-lasso-regression"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：Lasso 回归是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-lda": {
+      "batch": "B2",
+      "detailId": "detail-model-lda",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 44,
+          "role": "reference",
+          "targetId": "model-lda"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性判别分析与二次判别分析",
+          "order": 1,
+          "role": "primary",
+          "targetId": "model-lda"
+        }
+      ],
+      "absent": {}
+    },
+    "model-linear-regression": {
+      "batch": "B2",
+      "detailId": "detail-model-linear-regression",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 41,
+          "role": "reference",
+          "targetId": "model-linear-regression"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 1,
+          "role": "primary",
+          "targetId": "model-linear-regression"
+        },
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 2,
+          "role": "reference",
+          "targetId": "model-linear-regression"
+        }
+      ],
+      "absent": {}
+    },
+    "model-logistic-likelihood": {
+      "batch": "B2",
+      "detailId": "detail-model-logistic-likelihood",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "损失函数与似然",
+          "order": 69,
+          "role": "reference",
+          "targetId": "model-logistic-likelihood"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 17,
+          "role": "primary",
+          "targetId": "model-logistic-likelihood"
+        }
+      ],
+      "absent": {}
+    },
+    "model-logistic-regression": {
+      "batch": "B2",
+      "detailId": "detail-model-logistic-regression",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 42,
+          "role": "reference",
+          "targetId": "model-logistic-regression"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 1,
+          "role": "primary",
+          "targetId": "model-logistic-regression"
+        }
+      ],
+      "absent": {}
+    },
+    "model-multiclass-strategy": {
+      "batch": "B2",
+      "detailId": "detail-model-multiclass-strategy",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 20,
+          "role": "primary",
+          "targetId": "model-multiclass-strategy"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：多分类策略是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-multinomial-naive-bayes": {
+      "batch": "B2",
+      "detailId": "detail-model-multinomial-naive-bayes",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-PRML"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 13,
+          "role": "primary",
+          "targetId": "model-multinomial-naive-bayes"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：多项式朴素贝叶斯是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-naive-bayes": {
+      "batch": "B2",
+      "detailId": "detail-model-naive-bayes",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-PRML"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 47,
+          "role": "reference",
+          "targetId": "model-naive-bayes"
+        },
+        {
+          "dimension": "model",
+          "branch": "朴素贝叶斯",
+          "order": 1,
+          "role": "primary",
+          "targetId": "model-naive-bayes"
+        }
+      ],
+      "absent": {}
+    },
+    "model-normal-equation": {
+      "batch": "B2",
+      "detailId": "detail-model-normal-equation",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "线性回归",
+          "order": 13,
+          "role": "primary",
+          "targetId": "model-normal-equation"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：正规方程是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-polynomial-kernel": {
+      "batch": "B2",
+      "detailId": "detail-model-polynomial-kernel",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-SVM"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 17,
+          "role": "primary",
+          "targetId": "model-polynomial-kernel"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：多项式核是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-probability-threshold": {
+      "batch": "B2",
+      "detailId": "detail-model-probability-threshold",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "训练、验证与评估",
+          "order": 124,
+          "role": "reference",
+          "targetId": "model-probability-threshold"
+        },
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 18,
+          "role": "primary",
+          "targetId": "model-probability-threshold"
+        }
+      ],
+      "absent": {}
+    },
+    "model-qda": {
+      "batch": "B2",
+      "detailId": "detail-model-qda",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 45,
+          "role": "reference",
+          "targetId": "model-qda"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性判别分析与二次判别分析",
+          "order": 11,
+          "role": "primary",
+          "targetId": "model-qda"
+        }
+      ],
+      "absent": {}
+    },
+    "model-random-forest": {
+      "batch": "B2",
+      "detailId": "detail-model-random-forest",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-RF"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 51,
+          "role": "reference",
+          "targetId": "model-random-forest"
+        },
+        {
+          "dimension": "model",
+          "branch": "随机森林",
+          "order": 1,
+          "role": "primary",
+          "targetId": "model-random-forest"
+        }
+      ],
+      "absent": {}
+    },
+    "model-random-subspace": {
+      "batch": "B2",
+      "detailId": "detail-model-random-subspace",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "随机森林",
+          "order": 10,
+          "role": "primary",
+          "targetId": "model-random-subspace"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：随机子空间是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-rbf-kernel": {
+      "batch": "B2",
+      "detailId": "detail-model-rbf-kernel",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-SVM"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 18,
+          "role": "primary",
+          "targetId": "model-rbf-kernel"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：径向基函数核是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-regression-tree-split": {
+      "batch": "B2",
+      "detailId": "detail-model-regression-tree-split",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "损失函数与似然",
+          "order": 70,
+          "role": "reference",
+          "targetId": "model-regression-tree-split"
+        },
+        {
+          "dimension": "model",
+          "branch": "决策树和回归树",
+          "order": 9,
+          "role": "primary",
+          "targetId": "model-regression-tree-split"
+        }
+      ],
+      "absent": {}
+    },
+    "model-ridge-regression": {
+      "batch": "B2",
+      "detailId": "detail-model-ridge-regression",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-RIDGE"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 43,
+          "role": "reference",
+          "targetId": "model-ridge-regression"
+        },
+        {
+          "dimension": "model",
+          "branch": "岭回归、Lasso 与 Elastic Net",
+          "order": 1,
+          "role": "primary",
+          "targetId": "model-ridge-regression"
+        }
+      ],
+      "absent": {}
+    },
+    "model-soft-margin-svm": {
+      "batch": "B2",
+      "detailId": "detail-model-soft-margin-svm",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-SVM"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 15,
+          "role": "primary",
+          "targetId": "model-soft-margin-svm"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：软间隔 SVM是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-softmax-regression": {
+      "batch": "B2",
+      "detailId": "detail-model-softmax-regression",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "逻辑回归",
+          "order": 19,
+          "role": "primary",
+          "targetId": "model-softmax-regression"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：多项逻辑回归是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-support-vector-machine": {
+      "batch": "B2",
+      "detailId": "detail-model-support-vector-machine",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-SVM"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 48,
+          "role": "reference",
+          "targetId": "model-support-vector-machine"
+        },
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 1,
+          "role": "primary",
+          "targetId": "model-support-vector-machine"
+        }
+      ],
+      "absent": {}
+    },
+    "model-support-vectors": {
+      "batch": "B2",
+      "detailId": "detail-model-support-vectors",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-SVM"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 12,
+          "role": "primary",
+          "targetId": "model-support-vectors"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：支持向量是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-svm-margin": {
+      "batch": "B2",
+      "detailId": "detail-model-svm-margin",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-SVM"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "支持向量机与核方法",
+          "order": 13,
+          "role": "primary",
+          "targetId": "model-svm-margin"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：支持向量机间隔是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-tree-entropy": {
+      "batch": "B2",
+      "detailId": "detail-model-tree-entropy",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "决策树和回归树",
+          "order": 7,
+          "role": "primary",
+          "targetId": "model-tree-entropy"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：树模型信息增益是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-tree-gini": {
+      "batch": "B2",
+      "detailId": "detail-model-tree-gini",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "决策树和回归树",
+          "order": 8,
+          "role": "primary",
+          "targetId": "model-tree-gini"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：基尼不纯度是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-tree-overfitting": {
+      "batch": "B2",
+      "detailId": "detail-model-tree-overfitting",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "误差分析与模型比较",
+          "order": 130,
+          "role": "reference",
+          "targetId": "model-tree-overfitting"
+        },
+        {
+          "dimension": "model",
+          "branch": "决策树和回归树",
+          "order": 10,
+          "role": "primary",
+          "targetId": "model-tree-overfitting"
+        }
+      ],
+      "absent": {}
+    },
+    "model-tree-pruning": {
+      "batch": "B2",
+      "detailId": "detail-model-tree-pruning",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "决策树和回归树",
+          "order": 11,
+          "role": "primary",
+          "targetId": "model-tree-pruning"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：决策树剪枝是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-bayes-decision": {
+      "batch": "B3",
+      "detailId": "detail-model-bayes-decision",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-PRML"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "线性判别分析与二次判别分析",
+          "order": 2,
+          "role": "primary",
+          "targetId": "model-bayes-decision"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：贝叶斯决策规则是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-cluster-validation": {
+      "batch": "B3",
+      "detailId": "detail-model-cluster-validation",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "训练、验证与评估",
+          "order": 125,
+          "role": "reference",
+          "targetId": "model-cluster-validation"
+        },
+        {
+          "dimension": "model",
+          "branch": "K-Means",
+          "order": 14,
+          "role": "primary",
+          "targetId": "model-cluster-validation"
+        }
+      ],
+      "absent": {}
+    },
+    "model-em-algorithm": {
+      "batch": "B3",
+      "detailId": "detail-model-em-algorithm",
+      "sourceIds": [
+        "SRC-EM",
+        "SRC-PML",
+        "SRC-PRML"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 16,
+          "role": "primary",
+          "targetId": "model-em-algorithm"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：EM 算法是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-em-local-optimum": {
+      "batch": "B3",
+      "detailId": "detail-model-em-local-optimum",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-PRML"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 18,
+          "role": "primary",
+          "targetId": "model-em-local-optimum"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：EM 局部最优是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-em-monotonicity": {
+      "batch": "B3",
+      "detailId": "detail-model-em-monotonicity",
+      "sourceIds": [
+        "SRC-EM",
+        "SRC-PML",
+        "SRC-PRML"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 17,
+          "role": "primary",
+          "targetId": "model-em-monotonicity"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：EM 单调性是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-explained-variance": {
+      "batch": "B3",
+      "detailId": "detail-model-explained-variance",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "训练、验证与评估",
+          "order": 126,
+          "role": "reference",
+          "targetId": "model-explained-variance"
+        },
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 18,
+          "role": "primary",
+          "targetId": "model-explained-variance"
+        }
+      ],
+      "absent": {}
+    },
+    "model-generative-discriminative": {
+      "batch": "B3",
+      "detailId": "detail-model-generative-discriminative",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-ISLR"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 40,
+          "role": "reference",
+          "targetId": "model-generative-discriminative"
+        },
+        {
+          "dimension": "model",
+          "branch": "线性判别分析与二次判别分析",
+          "order": 12,
+          "role": "reference",
+          "targetId": "model-generative-discriminative"
+        },
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 1,
+          "role": "primary",
+          "targetId": "model-generative-discriminative"
+        }
+      ],
+      "absent": {}
+    },
+    "model-gmm": {
+      "batch": "B3",
+      "detailId": "detail-model-gmm",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-PRML"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 55,
+          "role": "reference",
+          "targetId": "model-gmm"
+        },
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 2,
+          "role": "primary",
+          "targetId": "model-gmm"
+        }
+      ],
+      "absent": {}
+    },
+    "model-gmm-covariance": {
+      "batch": "B3",
+      "detailId": "detail-model-gmm-covariance",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-PRML"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 14,
+          "role": "primary",
+          "targetId": "model-gmm-covariance"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：GMM 协方差结构是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-gmm-likelihood": {
+      "batch": "B3",
+      "detailId": "detail-model-gmm-likelihood",
+      "sourceIds": [
+        "SRC-PML",
+        "SRC-PRML"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "混合高斯模型与 EM",
+          "order": 15,
+          "role": "primary",
+          "targetId": "model-gmm-likelihood"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：混合模型似然是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-kmeans": {
+      "batch": "B3",
+      "detailId": "detail-model-kmeans",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 53,
+          "role": "reference",
+          "targetId": "model-kmeans"
+        },
+        {
+          "dimension": "model",
+          "branch": "K-Means",
+          "order": 1,
+          "role": "primary",
+          "targetId": "model-kmeans"
+        }
+      ],
+      "absent": {}
+    },
+    "model-kmeans-inertia": {
+      "batch": "B3",
+      "detailId": "detail-model-kmeans-inertia",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "K-Means",
+          "order": 13,
+          "role": "primary",
+          "targetId": "model-kmeans-inertia"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：簇内平方和是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-kmeans-initialization": {
+      "batch": "B3",
+      "detailId": "detail-model-kmeans-initialization",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-SK"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "K-Means",
+          "order": 12,
+          "role": "primary",
+          "targetId": "model-kmeans-initialization"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：K-Means 初始化是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-pca": {
+      "batch": "B3",
+      "detailId": "detail-model-pca",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-PCA"
+      ],
+      "locations": [
+        {
+          "dimension": "flow",
+          "branch": "模型选择",
+          "order": 54,
+          "role": "reference",
+          "targetId": "model-pca"
+        },
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 1,
+          "role": "primary",
+          "targetId": "model-pca"
+        }
+      ],
+      "absent": {}
+    },
+    "model-pca-covariance": {
+      "batch": "B3",
+      "detailId": "detail-model-pca-covariance",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-PCA"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 15,
+          "role": "primary",
+          "targetId": "model-pca-covariance"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：协方差矩阵 PCA是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-pca-reconstruction": {
+      "batch": "B3",
+      "detailId": "detail-model-pca-reconstruction",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-PCA"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 17,
+          "role": "primary",
+          "targetId": "model-pca-reconstruction"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：PCA 重构误差是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    },
+    "model-pca-svd": {
+      "batch": "B3",
+      "detailId": "detail-model-pca-svd",
+      "sourceIds": [
+        "SRC-ESL",
+        "SRC-PCA"
+      ],
+      "locations": [
+        {
+          "dimension": "model",
+          "branch": "PCA",
+          "order": 16,
+          "role": "primary",
+          "targetId": "model-pca-svd"
+        }
+      ],
+      "absent": {
+        "flow": "确认不出现：SVD 实现 PCA是模型分支专属知识点，主要教学位置在模型维度，流程维度不承担其细节展开。"
+      }
+    }
+  }
+}

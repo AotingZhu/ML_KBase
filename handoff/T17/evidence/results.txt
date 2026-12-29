@@ -1,0 +1,78 @@
+T03 v1 01051eaf06b0293a1b50b42704e189ded963ed23 runtime/assets/data/identity.js 713765c3e7b65fe5217cc68e5bb24d76618d7c51fe0c5330414ed5429b216991
+T04 v1 eb61841fed97eea2595e2c97324dbf82b10b1c51 runtime/assets/data/relations.js 757f19e361c4dec6c100ec1b9b9d06aa4f523e4a72c69ce61a5443709d56b819
+T05 v1 36f9700cf33cf06499a60038db2ad68d3cdef76c runtime/assets/data/ratings.js 7d2e008afecc2a0fd15b23282556e4c859f1df9d8ca5975452b27fa2b5bab38d
+05-01～09 版本一致 7ea8826955eed9ecc8c11b1177e046afada9c5e8
+身份与批次 167 { B1: 108, B2: 42, B3: 17 } 流程 8 131 模型 13 214
+位置角色 {
+  'flow/primary': 108,
+  'flow/reference': 23,
+  'model/primary': 59,
+  'model/reference': 155
+} 确认不出现 { model: 37, flow: 36 }
+主题来源 19 336 逐点章节定位未核实
+显式 451 推导 244 有效 693 {
+  'REQ-058': 244,
+  'REQ-064': 102,
+  'REQ-059': 250,
+  'REQ-060': 33,
+  'REQ-061': 12,
+  'REQ-062': 15,
+  'REQ-063': 10,
+  'REQ-066': 8,
+  'REQ-065': 19
+}
+合并 [ 'E233', 'E236' ] 来源差异 [
+  {
+    eid: 'E384',
+    rid: 'R384',
+    indexed: [ 'SRC-ESL', 'SRC-ISLR' ],
+    refs05: [ 'SRC-ESL', 'SRC-ISLR', 'SRC-SK' ]
+  }
+]
+严格跨维度 { 'REQ-058': 3, 'REQ-064': 8, 'REQ-059': 3 }
+REQ-058 拓扑节点 167 汇聚 55 跨维边 [ 'E152', 'E183', 'E452' ]
+REQ-059 拓扑节点 167 汇聚 70 跨维边 [ 'E599', 'E628', 'E694' ]
+跨维前置汇聚 [
+  'E066', 'E092',
+  'E093', 'E095',
+  'E096', 'E107',
+  'E114', 'E183',
+  'E452'
+] 继续沿 ml-loss-function/ml-problem-formulation/REQ-058
+维度依据 261 因素 1002 难度高分 13 调级 0
+复算一致 167 { '一般': 49, '重要': 104, '核心': 14 }
+高分范围同义措辞 [
+  'math-gradient',
+  'math-hessian',
+  'math-matrix-inverse',
+  'math-projection',
+  'math-svd',
+  'opt-newton-method',
+  'stat-multivariate-gaussian',
+  'model-kernel-trick'
+]
+primary primary 接受
+primary primary 接受
+primary reference 接受
+reference primary 接受
+primary null 接受
+null primary 接受
+reference reference 拒收
+reference reference 拒收
+reference null 拒收
+null reference 拒收
+null null 拒收
+null null 拒收
+同维多主 两维均拒收
+共同引用、同分支、流程先后和单向进阶均未额外生成边
+单条前置及反推通过，前置环和显式与推导进阶并集环分别拒收
+30 档受控取值和加权复算一致
+2.95 一般
+3 重要
+3.95 重要
+4 核心
+四项调级约束、同向不叠加和双向冲突符合预期
+source/catalog.json b58246f402998c6c4badffe36da06210bcb9e3223e96285b3fba3ac9c7daa0d2
+handoff/T17/index.json 6700616e0c590d85b7bccc3dbc7b66d6ed8121b916ac20d8d4c1b8c1bd8233c7
+handoff/T17/relations.json 80d56d4d3b6d67f3fe5dab50bd8fa70c53d1d1a40a1771b93de46c1acd9a8948
+handoff/T17/ratings.json 873aebe6d169e10587392341d076756b9a24d4aefa2164d6b61e7a99919a408f

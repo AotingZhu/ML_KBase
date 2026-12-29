@@ -1,33 +1,169 @@
 {
   "task_id": "T17",
-  "status": "not_started",
+  "status": "completed_with_open_issues",
   "task_title": "正式基础数据与评分审计",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "01 V1.1 @ 7ea8826955eed9ecc8c11b1177e046afada9c5e8",
+    "review": "02 @ 7ea8826955eed9ecc8c11b1177e046afada9c5e8",
+    "technical": "03 V1.3 @ 7ea8826955eed9ecc8c11b1177e046afada9c5e8",
+    "execution": "04 @ 7ea8826955eed9ecc8c11b1177e046afada9c5e8",
+    "tests": "05 测试用例及审核报告 @ 7ea8826955eed9ecc8c11b1177e046afada9c5e8"
   },
   "direct_dependencies": [
     "T03",
     "T04",
     "T05"
   ],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "handoff/T17/T17-交接摘要.md",
+    "source/catalog.json",
+    "handoff/T17/index.json",
+    "handoff/T17/relations.json",
+    "handoff/T17/ratings.json",
+    "handoff/T17/input/05-01-机器学习知识体系规划方案.md",
+    "handoff/T17/input/05-02-知识点基础信息表.xlsx",
+    "handoff/T17/input/05-03-流程维度知识目录.xlsx",
+    "handoff/T17/input/05-04-模型维度知识目录.xlsx",
+    "handoff/T17/input/05-05-知识关系及依据表.xlsx",
+    "handoff/T17/input/05-06-六因素评分及调级依据表.xlsx",
+    "handoff/T17/input/05-07-知识来源索引.xlsx",
+    "handoff/T17/input/05-08-业务材料质量审核报告.md",
+    "handoff/T17/input/05-09-T17业务材料交接说明.md"
+  ],
+  "exported_files": [
+    "source/catalog.json",
+    "handoff/T17/index.json",
+    "handoff/T17/relations.json",
+    "handoff/T17/ratings.json"
+  ],
+  "changed_files": [
+    "handoff/T17/T17-交接摘要.md",
+    "handoff/T17/T17-交接清单.json",
+    "handoff/T17/T17-证据索引.md",
+    "handoff/T17/evidence/check.cjs",
+    "handoff/T17/evidence/read.py",
+    "handoff/T17/evidence/results.txt",
+    "handoff/T17/index.json",
+    "handoff/T17/ratings.json",
+    "handoff/T17/relations.json",
+    "source/catalog.json"
+  ],
   "acceptance": {
-    "status": "not_verified",
-    "items": []
+    "status": "completed_with_open_issues",
+    "scope": "05-09 B1～B3 正式数据层",
+    "primary": [
+      "005",
+      "152",
+      "155",
+      "163"
+    ],
+    "items": [
+      {
+        "scene": "01",
+        "req_ac": "005、007～009",
+        "evidence": "E2"
+      },
+      {
+        "scene": "03",
+        "req_ac": "030、030-01～06、031～035",
+        "evidence": "E6、C2"
+      },
+      {
+        "scene": "04",
+        "req_ac": "036～041",
+        "evidence": "E7、C2"
+      },
+      {
+        "scene": "07",
+        "req_ac": "058～067、067-01～02、068～070",
+        "evidence": "E3、E4、E6、C1"
+      },
+      {
+        "scene": "08",
+        "req_ac": "078～083、085",
+        "evidence": "E4、E5、C1"
+      },
+      {
+        "scene": "16",
+        "req_ac": "151、152",
+        "evidence": "E3、E5、E8、C1"
+      },
+      {
+        "scene": "17",
+        "req_ac": "155、159、162、163、EX-001～008",
+        "evidence": "E2、E6、E7、E8、C2"
+      }
+    ]
   },
   "evidence": {
     "index_file": "handoff/T17/T17-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T17/evidence/check.cjs",
+      "handoff/T17/evidence/read.py",
+      "handoff/T17/evidence/results.txt"
+    ]
   },
-  "known_issues": [],
+  "known_issues": [
+    "05-07 的 336 条映射未逐条核实原著章节，SRC-SK 版本未固定",
+    "E384 的辅助来源索引比 R384 少列 SRC-SK，详见 relations.json 的 diffs",
+    "05C 历史审核早于 PR #39，按 05D-B 与 05-09 核对",
+    "8 条难度依据的范围措辞差异已保留在 ratings.json 的 scopeNotes"
+  ],
   "downstream_tasks": [
     "T18A",
     "T18D"
-  ]
+  ],
+  "task_version": "T17-v1",
+  "branch": "task/T17",
+  "input_commit": "7ea8826955eed9ecc8c11b1177e046afada9c5e8",
+  "batches": {
+    "B1": 108,
+    "B2": 42,
+    "B3": 17
+  },
+  "material_versions": {
+    "planning": "05A-R2",
+    "positions": "05B",
+    "relations_and_ratings": "05C + PR #39",
+    "source_index": "05D-B",
+    "handover": "05E-B 复审通过"
+  },
+  "input_files": [
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-基线索引.md",
+    "execution/cards/T17.md",
+    "execution/excerpts/T17-01-需求依据.md",
+    "execution/excerpts/T17-03-技术依据.md",
+    "baseline/01-需求规格书-冻结版.md",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md",
+    "build/README.md",
+    "build/compile.cjs",
+    "handoff/T03/T03-交接清单.json",
+    "handoff/T03/T03-交接摘要.md",
+    "runtime/assets/data/identity.js",
+    "handoff/T04/T04-交接清单.json",
+    "handoff/T04/T04-交接摘要.md",
+    "runtime/assets/data/relations.js",
+    "handoff/T05/T05-交接清单.json",
+    "handoff/T05/T05-交接摘要.md",
+    "runtime/assets/data/ratings.js",
+    "handoff/T17/input/05-01-机器学习知识体系规划方案.md",
+    "handoff/T17/input/05-02-知识点基础信息表.xlsx",
+    "handoff/T17/input/05-03-流程维度知识目录.xlsx",
+    "handoff/T17/input/05-04-模型维度知识目录.xlsx",
+    "handoff/T17/input/05-05-知识关系及依据表.xlsx",
+    "handoff/T17/input/05-06-六因素评分及调级依据表.xlsx",
+    "handoff/T17/input/05-07-知识来源索引.xlsx",
+    "handoff/T17/input/05-08-业务材料质量审核报告.md",
+    "handoff/T17/input/05-09-T17业务材料交接说明.md",
+    "handoff/T17/input/05E-T17业务材料交接审核报告.md"
+  ],
+  "sha256": {
+    "source/catalog.json": "b58246f402998c6c4badffe36da06210bcb9e3223e96285b3fba3ac9c7daa0d2",
+    "handoff/T17/index.json": "6700616e0c590d85b7bccc3dbc7b66d6ed8121b916ac20d8d4c1b8c1bd8233c7",
+    "handoff/T17/relations.json": "80d56d4d3b6d67f3fe5dab50bd8fa70c53d1d1a40a1771b93de46c1acd9a8948",
+    "handoff/T17/ratings.json": "873aebe6d169e10587392341d076756b9a24d4aefa2164d6b61e7a99919a408f"
+  }
 }
