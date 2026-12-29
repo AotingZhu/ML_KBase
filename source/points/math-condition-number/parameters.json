@@ -1,0 +1,52 @@
+{
+  "parameters": [
+    {
+      "id": "stretchRatio",
+      "label": "主轴伸缩比 s（强轴 / 弱轴）",
+      "default": 10,
+      "min": 1,
+      "max": 100,
+      "precision": 2,
+      "step": 0.01
+    },
+    {
+      "id": "angleDeg",
+      "label": "右端扰动方向角 θ（从正横轴逆时针，度）",
+      "default": 30,
+      "min": 0,
+      "max": 360,
+      "precision": 1,
+      "step": 0.1
+    }
+  ],
+  "presets": [
+    {
+      "label": "各向同性（30°）",
+      "values": {
+        "stretchRatio": 1,
+        "angleDeg": 30
+      }
+    },
+    {
+      "label": "沿强伸缩轴（0°）",
+      "values": {
+        "stretchRatio": 100,
+        "angleDeg": 0
+      }
+    },
+    {
+      "label": "沿弱伸缩轴（90°）",
+      "values": {
+        "stretchRatio": 100,
+        "angleDeg": 90
+      }
+    },
+    {
+      "label": "斜向扰动（30°）",
+      "values": {
+        "stretchRatio": 100,
+        "angleDeg": 30
+      }
+    }
+  ]
+}
