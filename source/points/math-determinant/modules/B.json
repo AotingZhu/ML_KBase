@@ -15,6 +15,15 @@
             "detail",
             "math-vector"
           ]
+        },
+        {
+          "start": 14,
+          "end": 17,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-basis"
+          ]
         }
       ]
     },
@@ -22,13 +31,33 @@
       "kind": "text",
       "anchor": "b-mechanism",
       "source": "计算和推理可以沿三条等价线索进行。几何上看体积倍率和取向，代数上看行列式是否为零，线性方程上看矩阵是否可逆。交换两列会翻转符号，缩放一列会按同一比例缩放行列式，列相关会使行列式为零。这些性质共同连接局部计算与全局判据。",
-      "marks": []
+      "marks": [
+        {
+          "start": 51,
+          "end": 53,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-matrix-inverse"
+          ]
+        }
+      ]
     },
     {
       "kind": "text",
       "anchor": "b-prerequisite",
-      "source": "适用前提是 A 为 n×n 方阵，并且涉及体积时各列在同一个 n 维空间中表示。特征值乘积要按代数重数计入全部 n 个特征值。正定协方差的密度解释还需要协方差对称且正定，不能只因行列式非零就声称它是正定。",
-      "marks": []
+      "source": "适用前提是 A 为 n×n 方阵，并且涉及体积时各列在同一个 n 维空间中表示。特征值乘积要按代数重数计入全部 n 个特征值。对一般实对称矩阵，行列式非零并不能保证正定，例如 diag(1,−1)。合法的实协方差矩阵还天然对称半正定，特征值非负；在这个额外前提下，行列式非零才意味着所有特征值都严格为正，从而协方差矩阵正定。多元高斯的常规全维密度仍要求协方差正定。",
+      "marks": [
+        {
+          "start": 40,
+          "end": 43,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-eigenvalue"
+          ]
+        }
+      ]
     },
     {
       "kind": "text",
@@ -36,12 +65,12 @@
       "source": "常见误解包括把 |det(A)| 和 det(A) 混为一谈，把零行列式解释成“所有元素为零”，以及把行列式绝对值很小直接当成数值算法一定不稳定。行列式为零等价于列相关和不可逆；数值敏感性还要结合尺度、奇异值或条件数判断。",
       "marks": [
         {
-          "start": 85,
-          "end": 88,
+          "start": 105,
+          "end": 108,
           "type": "mention",
           "target": [
             "detail",
-            "math-matrix-inverse"
+            "math-condition-number"
           ]
         }
       ]
@@ -67,15 +96,6 @@
           "target": [
             "detail",
             "math-rank"
-          ]
-        },
-        {
-          "start": 101,
-          "end": 104,
-          "type": "mention",
-          "target": [
-            "detail",
-            "math-condition-number"
           ]
         }
       ]

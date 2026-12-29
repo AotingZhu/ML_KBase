@@ -5,8 +5,18 @@
     {
       "kind": "text",
       "anchor": "a-definition",
-      "source": "行列式是方阵对应的一个标量。它的绝对值表示该方阵作为线性变换时把单位面积或单位体积缩放了多少，符号还记录取向是否翻转。只有方阵才有这里讨论的行列式。",
-      "marks": []
+      "source": "行列式是方阵（矩阵的一种）对应的一个标量。它的绝对值表示该方阵作为线性变换时把单位面积或单位体积缩放了多少，符号还记录取向是否翻转。只有方阵才有这里讨论的行列式。",
+      "marks": [
+        {
+          "start": 7,
+          "end": 9,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-matrix"
+          ]
+        }
+      ]
     },
     {
       "kind": "text",
@@ -17,15 +27,24 @@
     {
       "kind": "text",
       "anchor": "a-ml-connection",
-      "source": "在机器学习中，多元高斯密度的归一化项含有协方差矩阵行列式。协方差正定时行列式为正并可使用全维密度；协方差奇异时体积退化，常规全维公式失效。对数行列式还常用于稳定地表达乘积型项。",
+      "source": "在机器学习中，多元高斯密度的归一化项含有协方差矩阵的行列式。协方差正定时行列式为正并可使用全维密度；协方差奇异时体积退化，常规全维公式失效。对数行列式还常用于稳定地表达乘积型项。",
       "marks": [
         {
-          "start": 20,
-          "end": 25,
+          "start": 7,
+          "end": 13,
           "type": "mention",
           "target": [
             "detail",
-            "math-matrix"
+            "stat-multivariate-gaussian"
+          ]
+        },
+        {
+          "start": 20,
+          "end": 23,
+          "type": "mention",
+          "target": [
+            "detail",
+            "stat-covariance"
           ]
         }
       ]
