@@ -51,7 +51,9 @@
     "D": "modules/D.json",
     "E": "modules/E.json",
     "F": "modules/F.json",
-    "G": "modules/G.json"
+    "G": "modules/G.json",
+    "H": "modules/H.json",
+    "I": "modules/I.json"
   },
   "facts": {
     "staticInsufficient": {
