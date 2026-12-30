@@ -1,0 +1,124 @@
+{
+  "legacy_coverage": {
+    "source_sha": "5b9497b71e8473be4cd17cbe95c1ce30f39a03fc",
+    "source": "https://github.com/AotingZhu/ML_KBase/pull/47",
+    "sha256": {
+      "math-basis": "0d1e035222272905279ef9a32b58a40d6a452639f67c62b056bc352fe04dc820",
+      "math-chain-rule": "0cc28e2f42fcd37651e7bba046fa3a0dfd9a00b09a1be7e9d95b8258c7699cb9",
+      "math-condition-number": "2e591af1e3be3c2f82c0942dc9cf8fc6fd3e780419f8bcdbe0b1432068327b63",
+      "math-derivative": "afb1535d04615dfc257d8b4ad21bccbbb5736976425f114ae8d90513bd290ec3",
+      "math-determinant": "84689c118c7018126b65c51d1627cd2484873a6fc3afb0ebfacb99243206690c"
+    },
+    "reason": "首批 06-1 随 #47 合入，PR 说明记录其已审核。未找到单独的 06-1 B 轮链接，按原始提交核实覆盖依据未变。仅作历史输入，T18A 仍须复核。",
+    "checked_at_sha": "22b69d095ecafc7a945289f0f1c251c906063892"
+  },
+  "points": {
+    "math-basis": {
+      "approved": {
+        "06-2": {
+          "decision": "通过",
+          "reviewed_sha": "654f70399346916b0e7447990ce0b023918d5d7e",
+          "review": "https://github.com/AotingZhu/ML_KBase/pull/47#issuecomment-8194263651",
+          "sha256": "940cb8cc8904fc5db96ee8e86cda574f44aee2a79cc8fea4ac5ffa6a363bd591"
+        }
+      }
+    },
+    "math-chain-rule": {
+      "approved": {
+        "06-2": {
+          "decision": "通过",
+          "reviewed_sha": "710063fb89d79f7b738c73ddfea25698947cf3bd",
+          "review": "https://github.com/AotingZhu/ML_KBase/pull/47#pullrequestreview-6548579495",
+          "sha256": "d5d362227621003198865661b00d0e509dbf97a366d7ae52a3a6e7dead12ec72",
+          "confirmed": "https://github.com/AotingZhu/ML_KBase/pull/47#issuecomment-8194263651"
+        },
+        "06-3.1": {
+          "decision": "通过",
+          "reviewed_sha": "8fd6e44b6cfb304effcd76b5d190854c7bb730f2",
+          "review": "https://github.com/AotingZhu/ML_KBase/pull/48#issuecomment-8194311463",
+          "sha256": "8917a316a8be9f17bf4726d3409c51ef929596220a0337130f67c4ec17aedc5b"
+        },
+        "06-3.3": {
+          "decision": "通过",
+          "reviewed_sha": "92600933cce35839572e2f47921d639d0c4feb19",
+          "review": "https://github.com/AotingZhu/ML_KBase/pull/47#issuecomment-8198957041",
+          "sha256": "392d19ecd6d277bde0ee93a2cc2f0676a858d782414d7849138304a0af39242b",
+          "original": "https://github.com/AotingZhu/ML_KBase/pull/47#issuecomment-8198864357",
+          "version": "06-3.3-A-R1 v1",
+          "updated_at": "2026-12-29T20:27:15Z",
+          "archive": "handoff/T18A/input/math-chain-rule/06-3.3.md"
+        },
+        "06-3.4": {
+          "decision": "通过",
+          "reviewed_sha": "94d8623661d950fc69db3773615157e083bd2174",
+          "review": "https://github.com/AotingZhu/ML_KBase/pull/51#issuecomment-8203172482",
+          "sha256": "bad406ec178ab423cf5b08aa0b60ad7db11c71842e3fecd2be6c207974d773ac",
+          "note": "历史 P2 涉及 PR 描述中的本地提交号。按实际审核 SHA 定位。"
+        },
+        "06-4": {
+          "decision": "通过",
+          "reviewed_sha": "2a81a19e5dc8f4ebbef92e2d0e02f00cacb2954b",
+          "review": "https://github.com/AotingZhu/ML_KBase/pull/52#issuecomment-8203920416",
+          "sha256": "438790a59e6c6413ac8b0202b9aabef61203746de760b09de78a20bf0a6aa5cf",
+          "archive": "handoff/T18A/input/math-chain-rule/06-4.md",
+          "note": "AUD-06-4-math-chain-rule-002 非阻断 P2 部分关闭。实测值可查本点 06-4.md，正文未修改。",
+          "original": "https://github.com/AotingZhu/ML_KBase/pull/52"
+        },
+        "06-5": {
+          "decision": "通过",
+          "reviewed_sha": "44a8d63ec4e7789d853c6f345ca5ffac0d2fad4b",
+          "review": "https://github.com/AotingZhu/ML_KBase/pull/53#issuecomment-8216619244",
+          "sha256": "f27a40ea713e2807b99563e641f9c032bee22831bf6779e8cb605fb7f96823e0"
+        }
+      }
+    },
+    "math-condition-number": {
+      "approved": {
+        "06-3.2": {
+          "decision": "通过",
+          "reviewed_sha": "ddce282ef00a615b37f7e1edf19fc260c7ff27af",
+          "review": "https://github.com/AotingZhu/ML_KBase/pull/50#pullrequestreview-6552531575",
+          "sha256": "f1c9fe42432623239950310626db5dea407a9fea2186ed5dd5b5d3329bb9cb77",
+          "original": "https://github.com/AotingZhu/ML_KBase/pull/50",
+          "archive": "handoff/T18A/input/math-condition-number/06-3.2.md"
+        }
+      },
+      "notice": {
+        "stage": "06-2",
+        "issue": "AUD-06-2-math-condition-number-001",
+        "review": "https://github.com/AotingZhu/ML_KBase/pull/49#issuecomment-8200044933",
+        "correction": "https://github.com/AotingZhu/ML_KBase/pull/49#issuecomment-8201958330",
+        "corrected_sha": "a1fc44c4ed0d1b9d2d142b49f0596e15a8ed2baa",
+        "note": "复审确认其余两点通过。条件数 b-core 已改为 [58,61)，未找到该修订的独立复验通过记录。仅复核此项及差异后再登记。"
+      }
+    },
+    "math-derivative": {
+      "approved": {
+        "06-2": {
+          "decision": "通过",
+          "reviewed_sha": "afe6e2cf761425875ee6419547d70a2bcfbe98e3",
+          "review": "https://github.com/AotingZhu/ML_KBase/pull/49#issuecomment-8200044933",
+          "sha256": "fcebb38d3d83e21a7bbe450093c4007b130a3cf84ca07dc5d226200e21b7bdda"
+        },
+        "06-3.2": {
+          "decision": "通过",
+          "reviewed_sha": "ddce282ef00a615b37f7e1edf19fc260c7ff27af",
+          "review": "https://github.com/AotingZhu/ML_KBase/pull/50#pullrequestreview-6552531575",
+          "sha256": "0789763ed6b161068fa8fc2acc2e039e2a0cceb2fc2fd0b0236c793d0ea70e0d",
+          "original": "https://github.com/AotingZhu/ML_KBase/pull/50",
+          "archive": "handoff/T18A/input/math-derivative/06-3.2.md"
+        }
+      }
+    },
+    "math-determinant": {
+      "approved": {
+        "06-2": {
+          "decision": "通过",
+          "reviewed_sha": "afe6e2cf761425875ee6419547d70a2bcfbe98e3",
+          "review": "https://github.com/AotingZhu/ML_KBase/pull/49#issuecomment-8200044933",
+          "sha256": "f8e3eeed6daf82b1a893efbfe39ac7ff9e531c39d98b636d2dbe1b4dff5e11c6"
+        }
+      }
+    }
+  }
+}
