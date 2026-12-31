@@ -1,0 +1,24 @@
+{
+  "id": "ml-logistic-loss",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-definition",
+      "source": "逻辑损失是二元交叉熵。对 y∈{0,1} 和 p∈(0,1)，ℓ=−[y log p+(1−y)log(1−p)]。真实为 1 时关注 p，真实为 0 时关注 1−p。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-mechanism",
+      "source": "逻辑回归先算 z=x^T w+b，再经 sigmoid 得 p=1/(1+e^(−z))。sigmoid 把分数变成 0 到 1 之间的概率。最大化真实标签的对数概率等价于最小化平均逻辑损失。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-condition",
+      "source": "标签应采用二分类编码，概率解释依赖训练样本与目标分布相符。极端概率下应使用稳定的 logits 计算。损失低表示概率预测与标签更一致，不直接保证阈值 0.5 下准确率最高。",
+      "marks": []
+    }
+  ]
+}
