@@ -1,0 +1,60 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-sample",
+      "source": "设 n≥2 次观测各有 d 个实数特征，xᵢ 是第 i 次观测的 d 维列向量，x̄ 为各列样本均值组成的向量。以下讨论未白化的线性 PCA，所有方差取自同一训练集。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-cov",
+      "file": "cov.tex",
+      "display": "cov"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-shape",
+      "source": "X_c 是 n 行 d 列的中心化矩阵，上标 ⊤ 表示转置。S 是 d 阶实对称半正定样本协方差矩阵。对角元为各列样本方差，非对角元为两列的样本协方差。它估计总体协方差，会随样本改变。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-axes",
+      "file": "axes.tex",
+      "display": "axes"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-spectrum",
+      "source": "j、k 从 1 到 d。取一组正交归一的特征向量 vⱼ，δⱼₖ 在下标相等时为 1，其余为 0。非负特征值 λⱼ 按降序排列。X_c vⱼ 是 n 个投影得分组成的列向量，二范数平方是它们的平方和。重根对应的子空间内，具体轴的选择可不唯一。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-ratio",
+      "file": "ratio.tex",
+      "display": "ratio"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "迹 tr 是对角元之和。rⱼ 为单项比，Rₘ 为前 m 项累计比，m 是 1 至 d 的整数。全部样本相同时总方差为零，比值无定义。若 S 两行分别为 (5,4)、(4,5)，沿 (1,1)/√2 和 (1,−1)/√2 的特征值为 9、1。于是 r₁＝0.9，r₂＝0.1，R₂＝1。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-error",
+      "file": "error.tex",
+      "display": "error"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-projection",
+      "source": "Vₘ 为 d 行 m 列，VₘVₘᵀ 是投到保留子空间的正交投影矩阵。F 下标表示 Frobenius 范数，平方后把所有元素的平方相加。此式对拟合所用中心化样本成立。取 m＝1 得 0.1，这是相对平方误差，开平方后数值会改变。",
+      "marks": []
+    }
+  ]
+}

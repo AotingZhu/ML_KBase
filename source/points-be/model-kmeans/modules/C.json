@@ -1,0 +1,60 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-data",
+      "source": "给定 n 个无标签样本 xᵢ，每个是 d 维实列向量，i 从 1 到 n。超参数 K 是 1 到 n 的整数。待求变量为 K 个 d 维中心 μₖ 和每个样本的离散簇号 zᵢ。簇号由训练过程产生，不是预先给出的类别。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-objective",
+      "file": "objective.tex",
+      "display": "objective"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-distance",
+      "source": "z、μ 分别汇集全部簇号和中心，二范数平方是 d 个坐标差的平方和。目标是将总和 J 最小化。取 d＝1，样本为 0、2、3、9、12，初始中心为 0、2，按最近中心分组后 J＝0＋0＋1＋49＋100＝150，单位为分钟²。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-assign",
+      "file": "assign.tex",
+      "display": "assign"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-set",
+      "source": "arg min 给出达到最小值的下标集合，距离并列时可固定取最小编号。Cₖ 为分给第 k 簇的样本下标集。固定中心 0、6.5 时，中点为 3.25，得到左组 0、2、3 和右组 9、12，J＝4＋9＋6.25＋30.25＝49.5。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-update",
+      "file": "update.tex",
+      "display": "update"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-empty",
+      "source": "井号表示集合元素个数，nₖ 是本簇样本数，x̄ₖ 为逐坐标算术均值，左箭头表示更新。若出现空簇，均值无定义，可选误差较大的样本重设空中心并再次分配。初次更新右组均值为 26/4＝6.5，更新后按原分组计算 J＝69。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-identity",
+      "file": "identity.tex",
+      "display": "identity"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-result",
+      "source": "u 是任意 d 维候选中心。固定非空簇后第一项与 u 无关，第二项非负且仅在 u 等于均值时为零。最终两簇均值为 5/3 和 21/2，代价分别为 14/3 和 9/2，总和 55/6。两中心的中点为 73/12，分配不再改变。这保证当前两步都无法单独改进，并不保证所有数据上都能找到全局最优解。",
+      "marks": []
+    }
+  ]
+}

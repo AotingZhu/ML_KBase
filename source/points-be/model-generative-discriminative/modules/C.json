@@ -1,0 +1,60 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-data",
+      "source": "随机变量 X 取 1 表示含「优惠」，取 0 表示不含。Y 取 1 表示推广，取 0 表示普通。小写 x、y 是具体取值。训练集有 n 对独立同分布观测 (xᵢ,yᵢ)，每对含一个特征和一个标签。以下均为离散概率。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-factor",
+      "file": "factor.tex",
+      "display": "factor"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-events",
+      "source": "P 表示总体概率，竖线右边是给定条件，条件事件须有正概率。把联合概率按类别求和得到特征的边缘概率。设 πᵧ 为类别 y 的概率，qᵧ 为该类含词的条件概率。两类先验之和为 1，q₀、q₁ 各在 [0,1] 内。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-posterior",
+      "file": "posterior.tex",
+      "display": "posterior"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-estimate",
+      "source": "分母是含词总概率，须大于零。用第一批频率代入，π₁、π₀、q₁、q₀ 的估计值依次为 0.2、0.8、0.6、0.1，得到 0.12/0.20＝0.6。q₁ 的估计也碰巧为 0.6，两者条件方向不同。换到第二批，推广信中含词比例为 36/40＝0.9。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-objectives",
+      "file": "objectives.tex",
+      "display": "objectives"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-params",
+      "source": "左边在归一化的联合概率模型中选参数 θ，如正概率四格表中的类别先验和两类含词率。右边在条件概率模型中选参数 w，如逻辑回归的截距和一个系数组成的二维实向量。log 为自然对数，帽号表示极大似然估计，固定观测后各自最大化对数似然。这里假设观察项概率为正且最大值可取到，仅比较无正则的概率模型。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-margin",
+      "file": "margin.tex",
+      "display": "margin"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-change",
+      "source": "s₁、s₀ 为两组推广率，t 为含词率，取 0<t<1。将样本比例 0.6、0.1 固定，t 分别代入 0.2 和 0.6，得到 0.20 和 0.40。判别所需的条件概率一样，联合分布仍可不同。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-setup",
+      "source": "设 x₁ 至 xₙ 为 n 个独立同分布的 d 维连续观测，Zᵢ 为第 i 件独立抽取的成分号，取值 1 至 K。θ 包含权重 πₖ、d 维均值 μₖ 和 d 阶正定协方差 Σₖ。权重非负、总和为 1。φₖ 是相应高斯条件密度，线号未观测。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-observed",
+      "file": "observed.tex",
+      "display": "observed"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-units",
+      "source": "aᵢₖ 是成分 k 对观测 i 的加权密度贡献。pθ 是边缘密度，∏ 为连乘符号。固定数据后 L 是似然，无须对 θ 积分为 1。一维毫米读数的单件密度单位为 mm⁻¹，两件的联合密度单位为 mm⁻²。比较时保持数据、单位和参考测度一致。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-paths",
+      "file": "paths.tex",
+      "display": "paths"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-shared",
+      "source": "此处 n＝K＝2，四项依次为甲甲、甲乙、乙甲、乙乙的贡献。若整箱共用一次抽签且给定线号后两件独立，就改用每条线的两件条件密度之积乘一次该线权重，再对线号求和。仅删除两个交叉项会错误地把权重算两次。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-profile",
+      "file": "profile.tex",
+      "display": "profile"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-check",
+      "source": "一维读数为 0、2，均值为 0、2，标准差同为 1。a、b 分别为本线中心和距中心两个标准差处的条件密度，不带下标以区别于加权项。π 是圆周率，exp 是自然指数。只优化甲权重 w，乙权重为 1−w。因 w(1−w) 最大为 1/4 且 a≠b，极大似然估计为 1/2。代入 0.75 与 0.5 分别得 0.043850 和 0.051287。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-logsum",
+      "file": "logsum.tex",
+      "display": "logsum"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-stable",
+      "source": "log 为自然对数，ℓ 是待最大化的对数似然。只对正权重项计算 tᵢₖ，零权重项直接略去。mᵢ 是同一样本内最大的对数贡献。减去它后指数项至多为 1，至少一项等于 1。取对数后加回 mᵢ，数值上更稳定，代数上仍是原式。",
+      "marks": []
+    }
+  ]
+}

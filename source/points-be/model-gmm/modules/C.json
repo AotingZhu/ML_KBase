@@ -1,0 +1,60 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-setup",
+      "source": "n 个独立同分布样本 xᵢ 是 d 维实列向量，i 从 1 到 n。X 为随机特征向量，Z 为未观测的成分编号。预先指定正整数 K 为成分数，k 从 1 到 K。每个样本只选一个成分，训练时不提供类别标签。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-model",
+      "file": "model.tex",
+      "display": "model"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-normal",
+      "source": "只列活跃成分。πₖ 是先验权重，μₖ 是 d 维均值列向量，Σₖ 是 d×d 对称正定协方差矩阵。𝒩 表示高斯分布。记所有参数为 θ，第 k 个条件密度为 φₖ。单一特征时方差记为 σₖ²，σₖ 为正标准差。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-density",
+      "file": "density.tex",
+      "display": "density"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-height",
+      "source": "exp 为自然指数函数，无下标的 π 为圆周率。左式针对标量 x，右侧的加权求和也适用于多维条件密度。读数单位为 mm 时，一维密度的单位为 mm⁻¹。混合密度 pθ 对整个空间积分为 1。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-posterior",
+      "file": "posterior.tex",
+      "display": "posterior"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "Zᵢ、Xᵢ 对应第 i 件。连续条件分布用密度比定义，分母在这里恒正。权重为 0.75、0.25，均值为 0、2，标准差都是 1。xᵢ＝1 时责任度为 (0.75,0.25)，xᵢ＝2 时第二项为 1/(1＋3 exp(−2))≈0.7112。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-update",
+      "file": "update.tex",
+      "display": "update"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-conditions",
+      "source": "责任度由旧参数算出，撇号表示新估计。Nₖ 是有效样本数，各项之和为 n。⊤ 表示转置，列向量与其转置的外积给出 d×d 矩阵。这里固定责任度，最大化完整数据对数似然的条件期望，取自由的逐成分协方差，要求 Nₖ>0 且更新后正定。加入方差约束或共享结构时须相应修改。",
+      "marks": []
+    }
+  ]
+}

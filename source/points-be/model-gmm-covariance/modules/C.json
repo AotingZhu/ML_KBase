@@ -1,0 +1,60 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-setup",
+      "source": "对 n 个无标签的 d 维实列向量拟合 K 个高斯成分。随机向量 X 给定隐藏编号 Z＝k 时，均值 μₖ 为 d 维列向量。各成分权重 πₖ 为正且总和为 1。K 和结构类型预先指定，k 从 1 到 K。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-cov",
+      "file": "cov.tex",
+      "display": "cov"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-meaning",
+      "source": "期望在成分内部计算，⊤ 为转置。Σₖ 是 d 阶对称正定矩阵，给定的两个二维矩阵是模型参数示例，单位 mm²。取均值 (−4,0)ᵀ、(4,0)ᵀ mm，权重均为 1/2。两矩阵特征值均为 7、1，沿 (1,1)ᵀ/√2 的方差在甲为 7，在乙为 1。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-density",
+      "file": "density.tex",
+      "display": "density"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-distance",
+      "source": "给定 d 维观测 x，uₖ 为相对中心的位移，Dₖ² 是无量纲的马氏距离平方。逆矩阵按各主方向方差的倒数加权。det 是行列式，π 为圆周率，exp 是自然指数。φₖ 为条件密度，固定成分时 Dₖ² 相同则密度相同。甲内位移 (1,1)ᵀ 与 (1,−1)ᵀ 的 D₁² 为 2/7 与 2。后验归属要把 πₖφₖ(x) 除以全部 K 项的和。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-types",
+      "file": "types.tex",
+      "display": "types"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-count",
+      "source": "I_d 是 d 阶单位矩阵，sₖ² 和各 vₖⱼ 是正方差，j 为特征下标。diag 把所列元素放在对角线上。S 是共用的正定对称矩阵，Sₖ 为各自的正定对称矩阵。仅计算协方差参数，未加均值和权重。d＝K＝2 时依次为 2、4、3、6。共享和对角的限制不同，不能只按数量判定谁能表达谁。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-scatter",
+      "file": "scatter.tex",
+      "display": "scatter"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-update",
+      "source": "rᵢₖ 为第 i 个观测对成分 k 的当前责任度，各行和为 1。Nₖ>0 为有效样本数，μ̂ₖ 是按责任度计算的新均值。Aₖ 是加权散布估计。无正则且估计满足正定条件时，完整结构取 Aₖ，共享取合并的 Ŝ，对角只留 Aₖ 的对角元，球形用其对角元平均值乘单位矩阵。",
+      "marks": []
+    }
+  ]
+}
