@@ -1,0 +1,49 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-definition",
+      "source": "令 A∈R^{m×n}。rank(A) 是列空间 Col(A) 的维度，也等于行空间的维度。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-rank",
+      "file": "rank-definition.tex",
+      "display": "rank-definition"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-rank-note",
+      "source": "秩的最大值是 min(m,n)。满列秩表示 rank(A)=n，满行秩表示 rank(A)=m。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-nullity",
+      "file": "rank-nullity.tex",
+      "display": "rank-nullity"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-nullity-note",
+      "source": "零空间 N(A) 是满足 Ax=0 的所有 x 的集合，维度为 n−rank(A)。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-svd",
+      "file": "rank-svd.tex",
+      "display": "rank-svd"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-svd-note",
+      "source": "精确秩等于非零奇异值数量。数值秩通常采用 σ_i>τ 的阈值规则，τ 必须记录。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

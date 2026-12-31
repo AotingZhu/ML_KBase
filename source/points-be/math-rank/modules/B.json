@@ -1,0 +1,31 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-definition",
+      "source": "矩阵 A 的列秩是列空间的维度，行秩是行空间的维度。对任意矩阵二者相等，统称 rank(A)。秩也等于线性映射 A 的像空间维度。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-nullity",
+      "source": "秩与零空间维度满足秩—零度定理 rank(A)+nullity(A)=n，其中 n 是 A 的列数。零空间描述哪些输入方向被 A 完全压成零，秩描述剩余输出方向的数量。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-systems",
+      "source": "线性方程 Ax=b 有解的必要条件是 b 属于 A 的列空间。满列秩意味着列向量独立，最小二乘解的参数表示更稳定；秩不足时可能存在无穷多个参数解。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-svd",
+      "source": "奇异值分解中非零奇异值的个数等于秩。数值秩依赖阈值，因此接近零的奇异值代表近似秩亏，而非绝对的精确结论。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}
