@@ -1,0 +1,48 @@
+{
+  "id": "ml-generalization-error",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-setup",
+      "source": "设 Z=(X,Y) 服从分布 P，训练集 S={Z_i}_{i=1}^n，训练算法输出 f_S。X 是特征，Y 是标签，L 是固定的损失函数。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-risk",
+      "source": "总体风险 R(f_S)=E[L(f_S(X),Y)]，期望对一个未参与训练的新样本取。它是目标概念，通常不能直接计算。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-empirical",
+      "source": "经验风险 R_S(f_S)=(1/n)∑ L(f_S(X_i),Y_i)，其中 n 是训练样本数。泛化差距可写为 R(f_S)−R_S(f_S)，实践中常用独立验证或测试平均损失近似 R。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "训练集损失为 0.5、独立测试集平均损失为 1.2 时，可把 1.2 当作风险的经验估计，把 0.7 当作观察到的差距。差距会随测试集抽样波动。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-risk",
+      "file": "risk.tex",
+      "display": "risk"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-empirical-risk",
+      "file": "empirical-risk.tex",
+      "display": "empirical-risk"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-gap",
+      "file": "gap.tex",
+      "display": "gap"
+    }
+  ]
+}
