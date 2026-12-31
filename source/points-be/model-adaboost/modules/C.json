@@ -10,7 +10,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-error",
+      "anchor": "c-error-formula",
       "source": "",
       "marks": [],
       "file": "weighted-error.tex",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-update",
+      "anchor": "c-update-formula",
       "source": "",
       "marks": [],
       "file": "weight-update.tex",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-final",
+      "anchor": "c-final-formula",
       "source": "",
       "marks": [],
       "file": "final-vote.tex",
