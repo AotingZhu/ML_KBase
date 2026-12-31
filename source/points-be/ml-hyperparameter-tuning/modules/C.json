@@ -1,0 +1,48 @@
+{
+  "id": "ml-hyperparameter-tuning",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-notation",
+      "source": "记超参数为 λ∈Λ。给定训练子集，训练算法输出参数 θ̂_λ=A(S_train;λ)，再在验证集 S_val 上计算损失。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-validation",
+      "source": "验证经验风险为 (1/m)∑ L(f_{θ̂_λ}(x_j^val),y_j^val)，m 是验证样本数。选择规则 λ̂=argmin_{λ∈Λ} 验证风险，argmin 返回使表达式最小的候选。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-kfold",
+      "source": "K 折交叉验证把数据分为 D_1,…,D_K。第 k 折用 D\\D_k 训练、D_k 验证，得到 R_k(λ)，再取 (1/K)∑R_k(λ)。选定 λ 后在全部开发数据上重训，测试集只做最终评估。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "三个候选设置的验证损失为 0.82、0.76、0.79 时选择第二个。这个结论只针对当前验证样本和指标，不表示它在所有未来分布上必然最优。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-validation-risk",
+      "file": "validation-risk.tex",
+      "display": "validation-risk"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-argmin",
+      "file": "argmin.tex",
+      "display": "argmin"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-cv",
+      "file": "cv.tex",
+      "display": "cv"
+    }
+  ]
+}
