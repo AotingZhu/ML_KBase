@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-data",
+      "source": "设 n 个样本各有 p 个实数特征，用列向量 xᵢ 表示第 i 个样本。n 和 p 为正整数。给定整数 K，介于 1 和 n 之间。标准 K 均值希望用 K 个非空组尽量准确地代表这些样本。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-objective",
+      "file": "objective.tex",
+      "display": "objective"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-vars",
+      "source": "z 是 n 个待定组号组成的向量，每个组号至少出现一次。μ 表示 K 个待定的 p 维中心。下标 zᵢ 选中第 i 个样本所属的中心。双竖线下标 2 表示欧氏长度，平方后即各坐标差的平方和。组号由算法给出，训练前没有提供真实类别。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-assign",
+      "file": "assign.tex",
+      "display": "assign"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-nearest",
+      "source": "固定中心，k 遍历组号。取使距离最小的一个组号，等距时采用固定规则。逐个就近分配若导致某组为空，需要先处理空组才能按下式更新。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-centers",
+      "file": "centers.tex",
+      "display": "centers"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-average",
+      "source": "固定分组，I 的下标 k 表示第 k 组的成员索引，竖线内的集合有多少成员，分母就是多少。按坐标取平均。对一维的 1、2、8、9 公里，分成前后两组后中心是 1.5 和 8.5 公里，目标为 4×0.5²=1 平方公里。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-data",
+      "source": "设有 n 个已签收的训练样本，每个样本有 p 个数值特征和一个实数标签。n、p 均为正整数。用带截距的线性回归说明从输入到预测的映射。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-predict",
+      "file": "predict.tex",
+      "display": "predict"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-terms",
+      "source": "i 从 1 到 n。列向量 xᵢ 是第 i 单的特征，yᵢ 是实际耗时，ŷᵢ 是模型 f 的预测。待学习的权重 w 与 xᵢ 逐项相乘再求和，得到标量内积，最后加上待学习的截距 b。把每个 xᵢ 转置成一行叠起来，设计矩阵有 n 行、p 列。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-fit",
+      "file": "fit.tex",
+      "display": "fit"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-score",
+      "source": "固定训练数据，求和覆盖所有训练单。arg min 给出使平均平方损失最小的参数组合，帽号表示选取的一组拟合值。这里没有额外约束。选用直线是建模决定，若另加正则化，其强度才是需要另定的超参数，不能和斜率混为一谈。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "n=3、p=1 时，距离为 1、2、3 公里，耗时为 8、12、16 分钟。斜率 4 分钟/公里、截距 4 分钟可令非负损失达到 0。斜率 2、截距 8 时损失为 (4+0+4)/3。给新单预测时固定拟合值，仅替换输入距离。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-risk",
+      "file": "risk.tex",
+      "display": "risk"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-pop",
+      "source": "对固定的预测规则 f，X 是未来订单的随机特征向量，Y 是随机耗时，P 是二者的联合分布。期望对可能的新订单按其分布取平均，假设平方误差可积。R 是总体风险，训练单上的平均损失是样本统计量，经过最小化后可能偏乐观。",
+      "marks": []
+    }
+  ]
+}

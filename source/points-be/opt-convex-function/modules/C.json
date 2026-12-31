@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-domain",
+      "source": "令 D 是 d 维实空间中非空的凸集合，f 给 D 中每个点赋一个实数。判断凸性要对所有端点和所有允许的权重检验同一关系。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-chord",
+      "file": "chord.tex",
+      "display": "chord"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-weights",
+      "source": "x、y 是两个 d 维输入，t 是从 x 朝 y 走的比例。两个非负系数之和为 1。左边是混合点的函数值，右边是对应的弦高。若 x 与 y 不同且 t 严格介于 0 与 1 时总有严格不等式，则 f 严格凸。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-gap",
+      "file": "gap.tex",
+      "display": "gap"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-square",
+      "source": "这个恒等式只针对给定的一维平方损失，x、y 为实数。右侧在允许范围内非负，因而一次说明所有弦都满足要求。取 x=1、y=5，t 为 1/2 时高度差为 4，t 为 1/4 时为 3。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-support",
+      "file": "support.tex",
+      "display": "support"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-tangent",
+      "source": "在开凸域上可微时，对所有 x、y 成立的这条不等式等价于凸性。∇f(x) 是 d 维梯度列向量，转置后与位移做内积，得到切平面预测的变化。弦在图像上方，切平面在图像下方。一维平方损失在 x=3 处斜率为 0，水平切线就给出了全局下界 0。",
+      "marks": []
+    }
+  ]
+}

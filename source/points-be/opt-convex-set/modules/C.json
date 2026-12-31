@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-set",
+      "source": "设 S 是 d 维实向量空间的一个子集。给定两个属于 S 的向量 x、y，沿着从 x 到 y 的线段取点。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-segment",
+      "file": "segment.tex",
+      "display": "segment"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-member",
+      "source": "实数 t 是第二个向量的权重，z(t) 仍为 d 维向量。t 取 0、1 时分别回到 x、y。对任意这样的端点和 t 都有 z(t) 属于 S，正是凸集的定义。t 超出区间的外推不在要求之内。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-recipe",
+      "file": "recipe.tex",
+      "display": "recipe"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-band",
+      "source": "a、b 为一批中甲、乙两种原料的连续用量。四个线性不等式各自给出一个半空间。由于每个半空间都保留两端点间的线段，同时满足全部条件的交集也保留它。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-total",
+      "file": "total.tex",
+      "display": "total"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-result",
+      "source": "两项相加得到混合总量，随 t 从 0 到 1 由 6 降至 4。t=3/4 时得到 (1.5,3)。若再加乘积 ab=0 的互斥条件，t=1/2 时得到 (3,2)，乘积为 6，直接构成非凸反例。",
+      "marks": []
+    }
+  ]
+}

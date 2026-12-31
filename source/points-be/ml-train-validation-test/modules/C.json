@@ -1,0 +1,54 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-sets",
+      "source": "设 n 张订单按时间编号，T、V、S 分别为训练、验证、测试索引集，均非空。一次留出划分要求每个索引恰好出现一次。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-split",
+      "file": "split.tex",
+      "display": "split"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-count",
+      "source": "带点的并集表示各组两两不交，竖线表示元素个数。n=100 时可取 1 到 60、61 到 80、81 到 100 三段。索引不重复仍可能有共同客户或重复记录，需要结合评价目标处理。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-mae",
+      "file": "mae.tex",
+      "display": "mae"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-loss",
+      "source": "I 是任一非空评估索引集。第 i 单的 p 维特征向量 xᵢ 经固定模型 f 得到标量预测，yᵢ 是真实耗时。差值外的竖线取绝对值，M 是以分钟计的平均绝对误差。越小越好。验证集上两项结果是 60/20 和 44/20。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-select",
+      "file": "select.tex",
+      "display": "select"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-refit",
+      "source": "H 是预先给出的有限候选集合，h 指模型类型、树深等设置。f 的第一个下标标明用哪些样本拟合内部参数，第二个标明所用设置。星号标记按验证误差选中的设置，平局按预定规则处理。右式对应合并训练和验证数据重训后的测试结果。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-uncertainty",
+      "source": "若测试单独立同分布且独立于最终规则，绝对误差期望有限，则对固定规则，测试均值是其总体平均绝对误差的无偏估计量。2.6 是一次观测值。按时间留出的订单可能相关，未来分布也可能变化，此时该数直接描述的是留出时段的表现。",
+      "marks": []
+    }
+  ]
+}
