@@ -1,0 +1,60 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-goal",
+      "source": "设可微目标函数 f 从 d 维实向量映射到实数，优化变量为 x，不加约束。给定起点和正步长，用全梯度迭代最小化目标。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-update",
+      "file": "update.tex",
+      "display": "update"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-terms",
+      "source": "t 是迭代编号，xₜ 为 d 维列向量。∇f 把对 d 个坐标的一阶偏导排成同形列向量。η 是固定的标量超参数，乘积与 xₜ 同维。求模型参数时，x 在此指参数向量，训练样本固定在目标函数中。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-quadratic",
+      "file": "quadratic.tex",
+      "display": "quadratic"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-factor",
+      "source": "这里降为一维，撇号表示导数，3 是固定最优刻度。每步把带符号的偏差乘以同一因子。初值为 0 时，步长 0.25 对应因子 0.5，步长 0.75 对应 −0.5，因此两步后偏差都为 −0.75。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-range",
+      "file": "range.tex",
+      "display": "range"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-stability",
+      "source": "竖线取绝对值，双箭头表示等价。从非最优初值出发，只有在该开区间内才收敛到 3。步长 0.5 一步到达，步长 1 等幅振荡，步长 1.1 使损失逐步乘以 1.44。区间取决于曲率，只适用于这里的二次函数。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-direction",
+      "file": "direction.tex",
+      "display": "direction"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-local",
+      "source": "v 是 d 维欧氏单位方向，s 是趋向零的正移动距离。转置后的梯度与 v 做内积，给出方向导数。余项 o(s) 除以 s 后趋于零。梯度非零时，取与梯度相反的单位方向使内积最小，这个局部比较没有保证任意有限步长都下降。",
+      "marks": []
+    }
+  ]
+}

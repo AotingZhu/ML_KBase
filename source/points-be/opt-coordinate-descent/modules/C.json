@@ -1,0 +1,60 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-goal",
+      "source": "两个无约束实变量 x、y 表示两路增益，3 和 1 是固定目标，两项权重都为 1。要求使总损失最小。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-loss",
+      "file": "loss.tex",
+      "display": "loss"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-target",
+      "source": "第一项衡量总量偏差，第二项只衡量第一路偏差。两个平方都非负且同时为零仅在 (1,2) 成立，故最小值为 0。初始点 (0,0) 的损失为 10。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-sweep",
+      "file": "sweep.tex",
+      "display": "sweep"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-order",
+      "source": "下标 t 是已经完成的轮数，从 0 起算。第一式是在 y 固定为旧值时取 3−y 和 1 的均值。第二式必须代入刚更新的 x。先后得到 (2,1)、(1.5,1.5)。若两式都用旧值，就改变了更新规则。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-rate",
+      "file": "rate.tex",
+      "display": "rate"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-error",
+      "source": "完成至少一轮后，yₜ=3−xₜ，总量误差消失，所以以上关系从 t=1 才适用。每轮第一路偏差减半，损失变为上一轮的四分之一，不能把此比例推广到任意目标。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-check",
+      "file": "check.tex",
+      "display": "check"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-gradient",
+      "source": "∇f 是由 x、y 两个偏导按顺序组成的列向量，右上角转置把行写法变成列。在 (2,1) 得到 (2,0) 的列向量，第二项为零，第一路仍有下降空间。可用两个分量绝对值的最大值与预设正容差比较。",
+      "marks": []
+    }
+  ]
+}

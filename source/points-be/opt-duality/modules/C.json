@@ -1,0 +1,60 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-setup",
+      "source": "设 x 是实数刻度，目标是让平方损失尽量小，固定上限为 1。星号表示最优值，p* 表示原问题的最小值。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-primal",
+      "file": "primal.tex",
+      "display": "primal"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-price",
+      "source": "L 是拉格朗日函数，标量 λ 为非负乘子。约束写成 x−1≤0，配合加号保证可行时 L 不大于原目标。若把约束方向反写，就必须相应调整符号。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-lower",
+      "file": "lower.tex",
+      "display": "lower"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-inner",
+      "source": "q 是对偶函数。inf 取固定 λ 时所有实数刻度对应的下确界，本例在 x 的下标 λ 所示位置取得。该位置未必可行。代入 λ=0、2、4、6，所得下界分别为 0、3、4、3。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-dual",
+      "file": "dual.tex",
+      "display": "dual"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-outer",
+      "source": "d* 是对偶问题的值。sup 在允许的乘子上取上确界，本例能取到。最后的不等式表示弱对偶，本例取等号。一般最小化问题可把多个非正约束分别乘以非负乘子，等式约束的乘子则不限制符号。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-gap",
+      "file": "gap.tex",
+      "display": "gap"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-bound",
+      "source": "u 是任一可行刻度。中间项为这项方案相对最优值的实际差距，右边为可计算的上界。例如 u=1、λ=2 时，上界为 1，只能保证改进空间至多为 1。把 λ 换成 4 才将上界压到 0。",
+      "marks": []
+    }
+  ]
+}

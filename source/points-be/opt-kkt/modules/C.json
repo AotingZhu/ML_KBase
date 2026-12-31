@@ -1,0 +1,66 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-problem",
+      "source": "设实向量 x 有 d 个分量，目标 f、各约束函数均为实值且在考察点附近可微。m 个不等式和 r 个等式统一采用如下方向。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-model",
+      "file": "model.tex",
+      "display": "model"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-index",
+      "source": "i 遍历不等式，j 遍历等式。λ 是 m 维不等式乘子向量，ν 是 r 维等式乘子向量。将约束乘上相应乘子后加进目标，所得函数记为 L。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-lagrange",
+      "file": "lagrange.tex",
+      "display": "lagrange"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-sign",
+      "source": "乘子与相应的约束值均为标量。没有某类约束时，对应的和按零计。检查候选点 x 和一组乘子时，以下四项必须同时成立。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-conditions",
+      "file": "conditions.tex",
+      "display": "conditions"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-four",
+      "source": "各行依次是原始可行、对偶可行、互补松弛和驻点条件，适用于全部对应下标。等式乘子可正可负，无须另加互补限制。最后一行仅对 x 求梯度，乘子固定，右边是 d 维零向量。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-dial",
+      "file": "dial.tex",
+      "display": "dial"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-values",
+      "source": "一维例子里，u 为固定上限，另须 x≤u 且 λ≥0。u 分别为 1、3、4 时，满足条件的 (x,λ) 依次为 (1,4)、(3,0)、(3,0)。这里有严格可行点且问题为凸，KKT 可同时用作必要和充分条件。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-failure",
+      "source": "为什么要检查约束资格？把同一例子的上限 1 改写为 (x−1)³≤0，可行集和最优点都没变，但在 1 处约束导数变成 0，任何有限乘子都抵消不了目标导数 −4。原来成立的约束资格条件在这种表示下失效了。",
+      "marks": []
+    }
+  ]
+}

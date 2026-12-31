@@ -1,0 +1,60 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-problem",
+      "source": "设 x 是 d 维实决策向量，f 是待最小化的实值目标，约束函数在求解时固定。用可行集 F 把所有限制合并。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-feasible",
+      "file": "feasible.tex",
+      "display": "feasible"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-constraints",
+      "source": "m 个标量函数 gᵢ 给出不等式，r 个标量函数 hⱼ 给出等式。两类数量都可为零。所有条件须同时满足。F 为空时无可行解，非空时也需检查最小值能否取得。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-cap",
+      "file": "cap.tex",
+      "display": "cap"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-answer",
+      "source": "一维时 u 是固定实数上限，唯一约束为 x−u≤0。星号标记最优刻度。取 u=1，最优值为 4。取 u=4，最优值为 0。右端方括号表示允许取到上限。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-project",
+      "file": "project.tex",
+      "display": "project"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-iterate",
+      "source": "t 从 0 开始计步，η 是正步长，撇号表示标量导数。先算试探点 vₜ，再取它和上限中的较小者，正是投影到这个闭半直线的结果。取初值 0、η=0.25、u=1，前两次试探为 1.5 和 2，接受值均为 1。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-residual",
+      "file": "residual.tex",
+      "display": "residual"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-test",
+      "source": "在非空闭凸集上，Π 表示欧氏距离最近点映射，∇f 是目标的梯度向量。若 f 可微且凸，对可行 x，梯度映射 G 为零等价于全局最优。数值上可用其欧氏长度与给定容差比较。非凸目标下，即使映射为零也一般不能保证全局最优。",
+      "marks": []
+    }
+  ]
+}
