@@ -1,0 +1,30 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-posterior-explain",
+      "source": "x_j 是第 j 个特征，p 是特征数，P(c) 是类别先验。乘积来自给定类别后的条件独立假设，比例号表示还需除以对所有类别求和的证据。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-posterior",
+      "file": "posterior.tex",
+      "display": "c-posterior"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-gaussian-explain",
+      "source": "mu_jc 和 sigma^2_jc 分别是类别 c 内第 j 个特征的均值和方差。方差必须为正，实际估计时可加入平滑常数。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-gaussian",
+      "file": "gaussian.tex",
+      "display": "c-gaussian"
+    }
+  ]
+}

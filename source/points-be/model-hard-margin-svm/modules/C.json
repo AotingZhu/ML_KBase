@@ -1,0 +1,30 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-primal-explain",
+      "source": "w 是法向量，b 是截距，x_i 是特征向量，y_i 属于 {-1,+1}。约束中的 1 是固定函数间隔，优化变量只有 w 和 b。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-primal",
+      "file": "primal.tex",
+      "display": "c-primal"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-margin-explain",
+      "source": "分母 ||w|| 把函数值换成几何距离。两条支持超平面的函数间隔分别为 +1 和 -1，因此总几何间隔是 2/||w||。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-margin",
+      "file": "margin.tex",
+      "display": "c-margin"
+    }
+  ]
+}

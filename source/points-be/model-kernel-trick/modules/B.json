@@ -1,0 +1,18 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-definition",
+      "source": "核函数 k(x,z) 若可写为某个特征映射的内积 phi(x)^T phi(z)，就能替代许多算法中的内积。对称且正半定的 Gram 矩阵是关键条件，它保证相似度来自某个内积空间并支持凸优化中的稳定性质。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-gram",
+      "source": "训练集产生 K_ij=k(x_i,x_j)。算法只需把原来出现 x_i^T x_j 的位置替换成 K_ij。核方法的代价转为存储和分解 n×n 矩阵，样本数很大时会成为瓶颈。",
+      "marks": []
+    }
+  ]
+}

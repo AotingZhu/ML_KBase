@@ -1,0 +1,18 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-kernel",
+      "source": "给定正定核 k(x,z)=phi(x)^T phi(z)，模型等价于在特征映射 phi(x) 的空间进行岭回归。核矩阵 K 收集训练样本两两相似度，既表达非线性，又避免显式存储 phi。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-dual",
+      "source": "训练解写成 alpha=(K+lambda I)^{-1}y，预测为对新点与每个训练点的核值加权和。lambda 必须为正以保证数值稳定并控制复杂度。核的尺度与 lambda 共同决定平滑程度，需在验证集选择。",
+      "marks": []
+    }
+  ]
+}
