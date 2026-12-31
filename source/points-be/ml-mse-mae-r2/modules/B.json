@@ -1,0 +1,24 @@
+{
+  "id": "ml-mse-mae-r2",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-definition",
+      "source": "MSE 是残差平方的平均，MAE 是残差绝对值的平均。R²=1−SS_res/SS_tot，其中 SS_res 是残差平方和，SS_tot 是标签相对评价集均值的总平方和。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-meaning",
+      "source": "MSE 的单位是目标单位的平方，MAE 与目标同单位。MSE 对异常值敏感，MAE 更稳但零点不可导。R² 衡量相对于均值基线的平方误差改进，可能为负，不能当作百分比准确率。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-condition",
+      "source": "R² 要求 SS_tot>0，跨数据集比较需谨慎。不同目标尺度下 MSE 不能直接比较。指标选择应结合误差代价、异常值和是否需要原单位解释。",
+      "marks": []
+    }
+  ]
+}
