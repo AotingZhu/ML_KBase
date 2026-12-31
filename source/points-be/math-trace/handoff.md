@@ -8,7 +8,7 @@
 
 1. A：`a-diagonal` → `a-variance` → `a-judgment`
 2. B：`b-definition` → `b-cyclic` → `b-eigen` → `b-ml`
-3. C：`c-definition` → `c-definition`（`latex/trace-definition.tex`）→ `c-definition-note` → `c-cyclic`（`latex/trace-cyclic.tex`）→ `c-cyclic-note` → `c-quadratic`（`latex/trace-quadratic.tex`）→ `c-quadratic-note` → `c-frobenius`（`latex/trace-frobenius.tex`）→ `c-frobenius-note`
+3. C：`modules/C.json` blocks[0]（文本块，原锚点为 `c-definition`）→ blocks[1]（公式块，原锚点同为 `c-definition`，对应 `latex/trace-definition.tex`）→ `c-definition-note` → `c-cyclic`（`latex/trace-cyclic.tex`）→ `c-cyclic-note` → `c-quadratic`（`latex/trace-quadratic.tex`）→ `c-quadratic-note` → `c-frobenius`（`latex/trace-frobenius.tex`）→ `c-frobenius-note`
 
 ## 三、逐图衔接
 

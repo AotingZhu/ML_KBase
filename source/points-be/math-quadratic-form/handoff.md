@@ -8,7 +8,7 @@
 
 1. A：`a-energy` → `a-ellipse` → `a-judgment`
 2. B：`b-definition` → `b-cross` → `b-optimization` → `b-boundary`
-3. C：`c-form` → `c-form`（`latex/quadratic-form.tex`）→ `c-form-note` → `c-symmetric`（`latex/symmetric-part.tex`）→ `c-symmetric-note` → `c-gradient`（`latex/quadratic-gradient.tex`）→ `c-gradient-note` → `c-eigen`（`latex/quadratic-eigen.tex`）→ `c-eigen-note`
+3. C：`modules/C.json` blocks[0]（文本块，原锚点为 `c-form`）→ blocks[1]（公式块，原锚点同为 `c-form`，对应 `latex/quadratic-form.tex`）→ `c-form-note` → `c-symmetric`（`latex/symmetric-part.tex`）→ `c-symmetric-note` → `c-gradient`（`latex/quadratic-gradient.tex`）→ `c-gradient-note` → `c-eigen`（`latex/quadratic-eigen.tex`）→ `c-eigen-note`
 
 ## 三、逐图衔接
 
