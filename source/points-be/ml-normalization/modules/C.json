@@ -28,19 +28,19 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-minmax",
+      "anchor": "formula-minmax",
       "file": "minmax.tex",
       "display": "minmax"
     },
     {
       "kind": "latex",
-      "anchor": "c-standard",
+      "anchor": "formula-standard",
       "file": "standard.tex",
       "display": "standard"
     },
     {
       "kind": "latex",
-      "anchor": "c-target-range",
+      "anchor": "formula-target-range",
       "file": "target-range.tex",
       "display": "target-range"
     }
