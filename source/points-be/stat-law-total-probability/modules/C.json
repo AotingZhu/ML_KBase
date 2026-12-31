@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-events",
+      "source": "A 是要计算的事件，B_1,…,B_K 是互斥且完备的划分。P(B_k) 是进入第 k 类的先验权重，P(A|B_k) 是在该类中发生 A 的条件概率。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-formula",
+      "source": "全概率公式为 P(A)=\\sum_{k=1}^{K}P(A\\mid B_k)P(B_k)。每一项是路径 B_k 对 A 的加权贡献。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formulas",
+      "file": "formulas.tex",
+      "display": "formulas"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "若通道比例为 P(B_1)=0.6、P(B_2)=0.4，抽查率分别为 0.1 与 0.3，则 P(A)=0.1×0.6+0.3×0.4=0.18。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-two-case",
+      "source": "二划分时写作 P(A)=P(A|B)P(B)+P(A|B^c)P(B^c)，其中 B^c 是 B 的补集，两个权重相加为 1。",
+      "marks": []
+    }
+  ]
+}

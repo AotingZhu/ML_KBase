@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-counts",
+      "source": "设 K 个类别的计数为 c_1,…,c_K，N=Σ_{k=1}^K c_k。α 是每类加入的正伪计数，取值必须大于零。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-formula",
+      "source": "加性平滑公式为 \\hat p_k=\\frac{c_k+\\alpha}{N+alpha K}。当 α=1 时得到拉普拉斯平滑。分母是平滑后全部计数之和。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formulas",
+      "file": "formulas.tex",
+      "display": "formulas"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "若 K=4、计数为 (3,1,0,0)，N=4，α=1，则估计为 (4/8,2/8,1/8,1/8)=(0.5,0.25,0.125,0.125)。未出现的两类得到正概率。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-limit",
+      "source": "当 N 增大而 α 固定时，\\hat p_k-c_k/N 的影响会减小。α 不是观测样本数，不能把它与 N 混为一谈。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-discrete",
+      "source": "设 X 的取值为有限或可数集合 𝒳，p(x)=P(X=x)，q(x)=Q(X=x)。下面的表达式把每个结果的对数概率比按 p(x) 求平均。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-formula",
+      "source": "KL 散度的离散形式是 D_KL(P\\|Q)=\\sum_{x\\in\\mathcal X}p(x)\\log\\frac{p(x)}{q(x)}。约定 p(x)=0 的项取 0。若某个 p(x)>0 而 q(x)=0，则该项及总和为 +∞。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formulas",
+      "file": "formulas.tex",
+      "display": "formulas"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "对 P=(0.8,0.2)、Q=(0.5,0.5)，D_KL(P\\|Q)=0.8\\log(1.6)+0.2\\log(0.4)≈0.193（自然对数）。这是每个样本的平均额外自然对数编码长度。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-continuous",
+      "source": "连续情形把求和换成积分，p(x)、q(x) 是同一测度下的密度。D_KL(P\\|Q)=\\int p(x)\\log\\frac{p(x)}{q(x)}\\,dx。密度值本身不是概率，积分才给出区间概率。",
+      "marks": []
+    }
+  ]
+}

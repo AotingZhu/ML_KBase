@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-notation",
+      "source": "x 是已经观测到的数据，θ 是待比较的模型参数。p(x|θ) 对 x 是概率质量或密度，对 θ 只是一个非负评分函数。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-formula",
+      "source": "似然定义为 L(θ|x)=p(x|θ)。i.i.d. 样本下 L(θ|x_{1:n})=\\prod_{i=1}^{n}p(x_i|θ)，对数似然为 ℓ(θ|x)=\\sum_{i=1}^{n}\\log p(x_i|θ)。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formulas",
+      "file": "formulas.tex",
+      "display": "formulas"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-bernoulli",
+      "source": "若 x 次正面、n-x 次反面，Bernoulli 参数 θ 的似然（忽略与 θ 无关的组合项）为 L(θ|x)∝θ^x(1-θ)^{n-x}。n=10、x=7 时，θ=0.7 的评分高于 θ=0.2。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-distinction",
+      "source": "对连续数据，p(x|θ) 是密度，可能大于 1，不能称为观测值的概率。似然值用于同一数据下比较 θ，不要求作为 θ 的密度归一化。",
+      "marks": []
+    }
+  ]
+}

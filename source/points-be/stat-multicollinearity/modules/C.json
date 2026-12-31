@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-model",
+      "source": "线性模型写为 y=Xβ+ε，X 的列是特征，β 是系数。若某列可被其他列近似表示，X^T X 的最小特征值会变小，逆运算不稳定。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-vif",
+      "source": "对第 j 个特征用其余特征回归，得到 R_j²，则 VIF_j=1/(1-R_j²)。R_j² 越接近 1，VIF 越大，表示该特征的独立变化越少。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formulas",
+      "file": "formulas.tex",
+      "display": "formulas"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-variance",
+      "source": "在经典同方差线性模型下，\\operatorname{Var}(\\hat β\\mid X)=σ²(X^TX)^{-1}。共线性使逆矩阵某些方向的方差增大。这里的条件方差把 X 视为已给定。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "若 R_j²=0.9，则 VIF=10；若 R_j²=0.99，则 VIF=100。两者都不能单独决定是否删特征，还要看预测目的和系数解释需求。",
+      "marks": []
+    }
+  ]
+}

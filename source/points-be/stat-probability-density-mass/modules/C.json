@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-pmf",
+      "source": "离散变量的质量函数 p_X(x)=P(X=x)，满足 p_X(x)≥0 且 Σ_x p_X(x)=1。事件 A 的概率为 P(X∈A)=Σ_{x∈A}p_X(x)。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-pdf",
+      "source": "连续变量的密度 f_X(x) 满足 f_X(x)≥0 且 ∫_{-∞}^{∞}f_X(x)dx=1。区间概率为 P(a≤X≤b)=∫_a^b f_X(x)dx。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formulas",
+      "file": "formulas.tex",
+      "display": "formulas"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-cdf",
+      "source": "F_X(t)=P(X≤t)。离散变量有跳跃，跳跃大小 P(X=t)=F_X(t)-F_X(t^-)；连续变量若可微，则 F'_X(t)=f_X(t)。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "Uniform(0,2) 的密度为 f(x)=1/2（0≤x≤2），所以 P(0.5≤X≤1)=∫_{0.5}^{1}1/2 dx=0.25，而 P(X=1)=0。",
+      "marks": []
+    }
+  ]
+}

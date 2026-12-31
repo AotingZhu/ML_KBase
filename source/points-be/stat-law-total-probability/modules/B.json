@@ -1,0 +1,24 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-definition",
+      "source": "设 B_1,…,B_K 是样本空间的一个有限划分，事件互斥且并集为样本空间，且 P(B_k)>0。对任意事件 A，P(A)=Σ_k P(A|B_k)P(B_k)。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-mechanism",
+      "source": "先按划分事件分解 A：A=(A∩B_1)∪…∪(A∩B_K)，互斥性允许概率相加。条件概率定义给出 P(A∩B_k)=P(A|B_k)P(B_k)，代入即得全概率公式。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-condition",
+      "source": "划分必须覆盖所有可能情况，且不能重叠。若只列出部分路径，和式得到的是部分概率。条件概率要求 P(B_k)>0。贝叶斯公式正是把同一分解与条件概率反解结合起来。",
+      "marks": []
+    }
+  ]
+}

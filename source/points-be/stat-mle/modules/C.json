@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-definition",
+      "source": "x=(x_1,…,x_n) 是观测样本，θ 是待估参数，Θ 是参数空间。MLE 是 Θ 内让似然最大的参数。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-formula",
+      "source": "\\hat θ_{MLE}=\\arg\\max_{θ\\inΘ}L(θ|x)=\\arg\\max_{θ\\inΘ}\\ell(θ|x)，其中 ℓ=log L。对数变换不改变最大点，但要求 L>0。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formulas",
+      "file": "formulas.tex",
+      "display": "formulas"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-bernoulli",
+      "source": "Bernoulli 样本中，\\ell(θ)=x\\log θ+(n-x)\\log(1-θ)。当 0<x<n 时，一阶条件 x/θ-(n-x)/(1-θ)=0 给出 \\hat θ=x/n。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "n=10、x=7 时，\\hat θ_MLE=0.7。它是参数估计值，不是对“θ=0.7”这一命题的概率。",
+      "marks": []
+    }
+  ]
+}

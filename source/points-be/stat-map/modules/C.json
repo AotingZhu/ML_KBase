@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-formula",
+      "source": "后验为 p(θ|x)=p(x|θ)p(θ)/p(x)。因为 p(x) 不随 θ 变化，MAP 写为 \\hat θ_MAP=\\arg\\max_θ p(x|θ)p(θ)。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-log",
+      "source": "等价的对数形式为 \\hat θ_MAP=\\arg\\max_θ[\\log p(x|θ)+\\log p(θ)]。只有在两项都为正的支持集内才能直接取对数。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formulas",
+      "file": "formulas.tex",
+      "display": "formulas"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-beta",
+      "source": "Bernoulli 参数 θ 使用 Beta(a,b) 先验，观察 x 次正面、n-x 次反面后，后验为 Beta(a+x,b+n-x)。MAP 在 a+x>1 且 b+n-x>1 时为 (a+x-1)/(a+b+n-2)。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "若只观察到 n=1、x=1，先验 Beta(2,2) 给出 MAP=(2+1-1)/(2+2+1-2)=2/3，而 MLE 为 1。先验把极端估计拉回，但不会消除数据作用。",
+      "marks": []
+    }
+  ]
+}

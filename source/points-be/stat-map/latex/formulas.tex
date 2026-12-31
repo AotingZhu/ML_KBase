@@ -1,0 +1,16 @@
+% stat-map
+\[
+\hat\theta_{\mathrm{MAP}}
+=\arg\max_\theta p(\theta\mid x)
+=\arg\max_\theta p(x\mid\theta)p(\theta)
+\]
+\[
+\hat\theta_{\mathrm{MAP}}
+=\arg\max_\theta\{\log p(x\mid\theta)+\log p(\theta)\}
+\]
+\[
+\theta\sim\operatorname{Beta}(a,b),\quad
+x\text{ successes in }n:
+\quad
+\theta\mid x\sim\operatorname{Beta}(a+x,b+n-x)
+\]

@@ -1,0 +1,30 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-definition",
+      "source": "最大似然估计定义为 \\hat θ_MLE=argmax_θ L(θ|x)=argmax_θ p(x|θ)。参数空间、数据和概率模型必须先固定。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-log",
+      "source": "由于对数函数严格递增，最大化正似然等价于最大化对数似然。i.i.d. 数据下对数似然是各观测对数概率的和，便于求导、数值优化与比较。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-bernoulli",
+      "source": "Bernoulli 模型中，x 次成功、n-x 次失败的对数似然为 x log θ+(n-x)log(1-θ) 加上与 θ 无关的项。对 θ 求导并令其为零得到 θ=x/n，边界情况要结合参数空间检查。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-properties",
+      "source": "在正确模型和常见正则条件下，MLE 具有一致性和渐近正态性等性质，但小样本偏差、非存在或多个极值仍可能出现。",
+      "marks": []
+    }
+  ]
+}

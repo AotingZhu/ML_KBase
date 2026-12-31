@@ -1,0 +1,24 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-definition",
+      "source": "MAP 估计选择后验密度最大的参数：\\hat θ_MAP=argmax_θ p(θ|x)。由贝叶斯公式，在 x 固定时等价于最大化 p(x|θ)p(θ)，因为证据 p(x) 与 θ 无关。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-mechanism",
+      "source": "似然项表达数据对参数的支持，先验项表达观测前的偏好。取对数后，最大化 log-likelihood 加 log-prior。先验可以产生正则化效果，但这种对应依赖具体先验和参数化。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-scope",
+      "source": "MAP 需要明确先验、参数空间和密度相对于哪个测度定义。后验有多个峰时，MAP 只报告最高峰，可能忽略不确定性。大样本下，在合适正则条件下似然通常更主导。",
+      "marks": []
+    }
+  ]
+}
