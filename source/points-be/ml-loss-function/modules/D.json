@@ -1,0 +1,120 @@
+{
+  "id": "ml-loss-function",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "问题：单样本损失如何变成可优化的训练目标，并与总体风险区分开？设样本为 (x_i,y_i)，模型为 f_θ，损失函数 L 固定。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-formula-sample-loss",
+      "file": "d-sample-loss.tex",
+      "display": "d-sample-loss"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-body",
+          "source": "对单个样本，把预测 f_θ(x_i) 与真实目标 y_i 代入损失函数，得到关于参数 θ 的标量 ℓ_i(θ)。不同任务可使用不同 L，但必须明确其量纲和取值范围。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-formula",
+          "file": "d-sample-loss.tex",
+          "display": "d-sample-loss"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "损失函数先比较一个样本，尚未涉及样本平均或参数更新。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-body",
+          "source": "对 n 个训练样本取平均，得到经验风险 J(θ)。平均而不是总和只差一个与 θ 无关的正比例因子，因此在同一数据集上通常有相同的最优参数，但梯度尺度不同。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-formula",
+          "file": "d-empirical-risk.tex",
+          "display": "d-empirical-risk"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "逐项相加后除以 n。正比例缩放不改变 argmin，但会影响学习率等数值优化设置。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-body",
+          "source": "若每个 ℓ_i 对 θ 可微，则经验风险的梯度是各单样本梯度的平均。优化算法依据这个梯度改变 θ，样本、标签和损失定义在该次训练中视为固定。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-formula",
+          "file": "d-loss-gradient.tex",
+          "display": "d-loss-gradient"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "有限和的求导可以逐项进行。不可微损失需要改用次梯度或其他适合的优化规则。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-body",
+          "source": "加入正则化项 Ω(θ) 后，训练目标同时惩罚数据拟合误差和参数复杂度。λ≥0 控制两者权衡，λ 是超参数而不是单样本损失的一部分。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d4-formula",
+          "file": "d-regularized-risk.tex",
+          "display": "d-regularized-risk"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "正则化是对经验风险的额外项。若 λ=0，目标退化为经验风险；λ>0 时，优化目标发生改变。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

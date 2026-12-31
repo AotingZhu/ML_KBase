@@ -1,0 +1,120 @@
+{
+  "id": "ml-generalization-error",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "问题：训练误差与新样本风险之间的差异怎样写成可估计、可复算的量？设训练算法在训练集 S 上输出 f_S，损失函数 L 固定，测试集独立于 S。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-formula-risk",
+      "file": "d-risk-definition.tex",
+      "display": "d-risk-definition"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-body",
+          "source": "对已经由 S 固定的模型 f_S，定义总体风险为对新样本 Z=(X,Y)∼P 的期望损失，定义训练集经验风险为 n 个训练损失的平均。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-formula",
+          "file": "d-risk-definition.tex",
+          "display": "d-risk-definition"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "期望中的样本来自目标分布 P，经验风险中的样本来自已经参与训练的 S。两者的抽样角色不同。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-body",
+          "source": "泛化误差或泛化差距定义为总体风险减去经验风险。它为正表示训练集上的平均损失低于目标分布上的平均损失，但有限样本下也可能出现负值。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-formula",
+          "file": "d-generalization-gap.tex",
+          "display": "d-generalization-gap"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "这是两个标量风险定义的差，不把“泛化误差”误写成绝对值或单个测试样本的损失。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-body",
+          "source": "设独立测试集 T={Z'_j}_{j=1}^m 不参与 f_S 的训练。给定 S 后，每个测试损失同分布且期望为 R(f_S)，所以测试平均损失的条件期望等于总体风险。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-formula",
+          "file": "d-test-unbiased.tex",
+          "display": "d-test-unbiased"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "独立性使 f_S 在对测试集取条件期望时视为固定，线性期望再把 m 项平均还原为同一个期望。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-body",
+          "source": "因此测试平均损失可以估计 R(f_S)，再与训练经验风险作差得到观察到的泛化差距。估计仍有抽样波动，测试集越小，单次差距越不稳定。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d4-formula",
+          "file": "d-test-gap-estimate.tex",
+          "display": "d-test-gap-estimate"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "无偏性只说明条件期望正确，不表示每次测试平均损失都等于风险，也不替代独立性和同分布假设。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

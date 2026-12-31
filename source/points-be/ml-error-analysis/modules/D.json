@@ -1,0 +1,120 @@
+{
+  "id": "ml-error-analysis",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "问题：怎样把总体错误率分解成可定位的样本子群错误率？设测试样本被互斥且完备的群组 G_1,…,G_K 划分，先定义每个样本是否出错，再按群组汇总。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-formula-partition",
+      "file": "d-error-partition.tex",
+      "display": "d-error-partition"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-body",
+          "source": "对测试样本 i 定义错误指示量 e_i=1[f(x_i)≠y_i]，否则 e_i=0。测试集总错误率是所有指示量的平均。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-formula",
+          "file": "d-overall-error.tex",
+          "display": "d-overall-error"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "0–1 错误的定义把分类结果转换成可加的数值。平均值等于错误样本数除以样本总数。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-body",
+          "source": "令 n_k=|G_k|，并令群组错误率为该组错误指示量的平均。由于群组互斥且覆盖测试集，所有群组的错误计数相加正好得到总错误计数。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-formula",
+          "file": "d-error-partition.tex",
+          "display": "d-error-partition"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "集合划分保证每个样本恰好属于一个 G_k，因此可以把总和拆成各群组总和。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-body",
+          "source": "将群组错误计数除以 n，并乘除以 n_k，可得总体错误率是各群组错误率按群组占比加权的平均。这说明高错误率群组未必贡献最大，总样本占比也决定总体影响。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-formula",
+          "file": "d-error-weighted.tex",
+          "display": "d-error-weighted"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "只是对每一项使用 n_k/n_k=1。n_k>0 是群组错误率有定义的条件。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-body",
+          "source": "因此误差分析可以同时查看 e_k 和 n_k/n。若某群组错误率高但样本很少，应检查是否为局部数据问题；若占比大且错误率高，则它对总体错误率的可改善空间更大。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d4-formula",
+          "file": "d-error-probability.tex",
+          "display": "d-error-probability"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "这是总体概率公式 P(E)=ΣP(G_k)P(E|G_k) 在有限测试集上的对应形式。它支持定位与排序，但不自动证明因果关系。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}
