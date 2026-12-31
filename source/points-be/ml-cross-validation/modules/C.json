@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-index",
+      "source": "设数据集 D 被划为 F_1,…,F_K，且各折互不重叠、并集为 D。第 k 折的训练集是 D\\F_k，验证集是 F_k。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-fold",
+      "file": "cv_fold.tex",
+      "display": "cv-fold"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-mean",
+      "source": "令 s_k 是第 k 折上的验证分数。简单汇总使用均值，样本标准差可用于描述折间波动。若各折大小不同且指标可加，需明确是按折等权还是按样本数加权。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-summary",
+      "file": "cv_summary.tex",
+      "display": "cv-summary"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-pipeline",
+      "source": "标准化、特征选择、过采样等会从数据估计参数，必须在每个训练折内拟合，再作用于对应验证折。否则验证折参与了变换参数的估计，s_k 不再代表真正未见数据。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-notation",
+      "source": "设 x,y\\in\\mathbb{R}^p。\\mathbb{R}^p 表示有 p 个实数坐标的向量集合，\\top 表示转置。向量的形状是 p\\times1，只有形状兼容时，逐项加法和内积才有定义。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-operations",
+      "file": "vector_operations.tex",
+      "display": "vector-operations"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-operations-note",
+      "source": "x+y 的第 j 个坐标是 x_j+y_j，\\alpha x 的第 j 个坐标是 \\alpha x_j。内积 x^\\top y 是标量，要求两者维度相同。\\|x\\|_2 是非负长度，x=0 时为 0。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-norm",
+      "file": "vector_norm.tex",
+      "display": "vector-norm"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "x=(3,4)^\\top 时，\\|x\\|_2=5。若 y=(1,2)^\\top，则 x^\\top y=11。内积为正只说明夹角小于 90 度，并不等于两个向量相同。",
+      "marks": []
+    }
+  ]
+}

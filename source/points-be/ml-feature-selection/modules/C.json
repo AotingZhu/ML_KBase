@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-subset",
+      "source": "令全部特征索引为 {1,…,d}，S 是被选中的索引子集，|S| 是选择的特征数。样本 x 的子向量 x_S 只保留 S 中的坐标，维度为 |S|。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-subset-formula",
+      "file": "feature_subset.tex",
+      "display": "feature-subset"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-objective",
+      "source": "特征选择可写成验证损失与子集大小的权衡。L_S 表示只使用 x_S 训练后得到的验证损失，\\lambda 控制复杂度惩罚。这个目标中的 L_S 必须由训练流程内的验证方案得到，不能直接用测试集调参。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-objective-formula",
+      "file": "selection_objective.tex",
+      "display": "selection-objective"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-filter",
+      "source": "过滤法常用互信息等统计量衡量特征与标签的依赖，但互信息估计受样本量和离散化影响。高分特征仍可能冗余，低分特征在联合条件下也可能有用，因此筛选结果需要用最终模型验证。",
+      "marks": []
+    }
+  ]
+}

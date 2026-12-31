@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-random",
+      "source": "把训练数据记为 D_train，测试数据记为 D_test。预处理参数应写成 \\theta=g(D_train)，测试变换为 T(X_test;\\theta)。若 \\theta=g(D_train\\cup D_test)，测试分布已进入模型流程。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-pipeline",
+      "file": "leakage_pipeline.tex",
+      "display": "leakage-pipeline"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-target",
+      "source": "目标泄漏尤其危险。若特征 Z 在标签 Y 之后产生，虽然训练数据中可能有很强相关性，但在预测时刻 Z 不可观测。相关性高不等于特征可用，关键是信息发生的时间和方向。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-temporal",
+      "file": "temporal_split.tex",
+      "display": "temporal-split"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-validation",
+      "source": "交叉验证中，任何依赖样本统计量的步骤都应写成每折训练数据上的函数。只有这样，验证分数才近似回答“模型遇到一条真正未参与拟合的数据会怎样”。",
+      "marks": []
+    }
+  ]
+}
