@@ -1,0 +1,24 @@
+{
+  "id": "model-support-vectors",
+  "title": "支持向量",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-kkt",
+      "source": "在硬间隔 SVM 中，支持向量满足 y_i f(x_i)=1。软间隔中，间隔内、边界上或错分点通常具有 α_i>0，并在 w=Σ_i α_i y_i x_i 中贡献方向。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-non-support",
+      "source": "若样本严格位于间隔外且约束有余量，互补松弛条件使 α_i=0。它仍可用于评估训练误差，但不会直接决定分隔超平面。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-kernel",
+      "source": "核 SVM 中 w 不必显式构造，决策函数写成 Σ_i α_i y_i K(x_i,x)+b。支持向量数量影响预测计算量，也反映边界复杂度，不能简单等同于类别代表样本。",
+      "marks": []
+    }
+  ]
+}

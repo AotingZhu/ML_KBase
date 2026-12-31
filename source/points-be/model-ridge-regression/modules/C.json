@@ -1,0 +1,51 @@
+{
+  "id": "model-ridge-regression",
+  "title": "岭回归",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-objective",
+      "source": "\\hat\\beta=\\arg\\min_\\beta\\{\\lVert y-X\\beta\\rVert_2^2+\\lambda\\lVert\\beta\\rVert_2^2\\},\\qquad \\lambda\\ge0。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "source": "",
+      "file": "objective.tex",
+      "display": "objective"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-normal",
+      "source": "对目标求梯度并令其为零： (X^TX+\\lambda I)\\hat\\beta=X^Ty。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "source": "",
+      "file": "solution.tex",
+      "display": "solution"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-solution",
+      "source": "\\hat\\beta=(X^TX+\\lambda I)^{-1}X^Ty。I 是 p×p 单位矩阵。实际计算常用线性方程求解而非显式求逆。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-3",
+      "source": "",
+      "file": "shrinkage.tex",
+      "display": "shrinkage"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-eigen",
+      "source": "若 X^TX 的特征值为 d_j，岭回归沿对应方向的缩放因子为 d_j/(d_j+λ)。小特征值方向收缩更明显，正是病态方向受到的稳定化。",
+      "marks": []
+    }
+  ]
+}

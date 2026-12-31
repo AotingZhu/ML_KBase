@@ -1,0 +1,51 @@
+{
+  "id": "model-rbf-kernel",
+  "title": "径向基函数核",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-rbf",
+      "source": "K(x,z)=\\exp\\left(-\\gamma\\lVert x-z\\rVert_2^2\\right),\\qquad \\gamma>0。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "source": "",
+      "file": "rbf.tex",
+      "display": "rbf"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-bandwidth",
+      "source": "若写成 K=exp[-||x-z||²/(2σ²)]，则 γ=1/(2σ²)。σ 越大，作用范围越宽；γ 越大，作用范围越窄。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "source": "",
+      "file": "bandwidth.tex",
+      "display": "bandwidth"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-matrix",
+      "source": "给 n 个样本构造核矩阵 K∈R^{n×n}，K_{ij}=K(x_i,x_j)。对称核矩阵在合法核下为半正定，可作为许多核算法的输入。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-3",
+      "source": "",
+      "file": "kernel-matrix.tex",
+      "display": "kernel-matrix"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "一维 x=0,z=1。γ=0.5 时 K=e^{-0.5}≈0.607，γ=2 时 K=e^{-2}≈0.135。同样的距离在较大 γ 下被视为更不相似。",
+      "marks": []
+    }
+  ]
+}

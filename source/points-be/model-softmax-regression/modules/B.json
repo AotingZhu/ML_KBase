@@ -1,0 +1,24 @@
+{
+  "id": "model-softmax-regression",
+  "title": "多项逻辑回归",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-softmax",
+      "source": "Softmax 概率 p_k=exp(z_k)/Σ_j exp(z_j)。指数保证非负，公共分母保证总和为 1。预测选择最大概率等价于选择最大线性得分。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-crossentropy",
+      "source": "给定 one-hot 标签 y，交叉熵损失为 -Σ_k y_k log p_k，正确类别概率越小惩罚越大。梯度对得分的形式为 p_k-y_k，便于用梯度法训练。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-invariance",
+      "source": "对所有得分加同一常数 c，概率不变，因为分子分母都乘 e^c。实现时通常减去最大得分后再指数化，避免溢出。线性决策边界来自任意两类得分相等。",
+      "marks": []
+    }
+  ]
+}

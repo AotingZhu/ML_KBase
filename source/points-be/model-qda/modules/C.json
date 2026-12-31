@@ -1,0 +1,51 @@
+{
+  "id": "model-qda",
+  "title": "二次判别分析",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-model",
+      "source": "设 x∈R^p。类别 k 的高斯密度为 p(x|k)=(2π)^(-p/2)|Σ_k|^(-1/2) exp[-1/2(x-μ_k)^TΣ_k^{-1}(x-μ_k)]。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "source": "",
+      "file": "gaussian-density.tex",
+      "display": "gaussian-density"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-density",
+      "source": "后验最大化等价于最大化 g_k(x)=log π_k - 1/2 log|Σ_k| - 1/2(x-μ_k)^TΣ_k^{-1}(x-μ_k)。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "source": "",
+      "file": "qda-discriminant.tex",
+      "display": "qda-discriminant"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-expand",
+      "source": "比较类别 k 与 l 时，若 Σ_k≠Σ_l，x^T(Σ_l^{-1}-Σ_k^{-1})x 的二次项一般不为零。若 Σ_k=Σ_l=Σ，二次项抵消，剩下线性项 (μ_k-μ_l)^TΣ^{-1}x。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-3",
+      "source": "",
+      "file": "shared-covariance.tex",
+      "display": "shared-covariance"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "二维例子取 μ_1=(0,0)、μ_2=(2,0)，Σ_1=diag(1,4)、Σ_2=diag(4,1)。同一个横向偏移在两类中的标准化代价不同，因此边界不会只由到两个均值的欧氏距离决定。",
+      "marks": []
+    }
+  ]
+}

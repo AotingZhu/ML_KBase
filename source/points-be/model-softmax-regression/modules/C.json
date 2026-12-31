@@ -1,0 +1,51 @@
+{
+  "id": "model-softmax-regression",
+  "title": "多项逻辑回归",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-probability",
+      "source": "p_k=\\frac{e^{z_k}}{\\sum_{j=1}^{K}e^{z_j}},\\qquad z_k=W_k^Tx+b_k。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "source": "",
+      "file": "softmax.tex",
+      "display": "softmax"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-normalization",
+      "source": "\\sum_{k=1}^{K}p_k=1，且 p_k>0。预测类别为 \\arg\\max_k p_k=\\arg\\max_k z_k。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "source": "",
+      "file": "cross-entropy.tex",
+      "display": "cross-entropy"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-loss",
+      "source": "L=-\\sum_{k=1}^{K}y_k\\log p_k，\\qquad \\frac{\\partial L}{\\partial z_k}=p_k-y_k。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-3",
+      "source": "",
+      "file": "boundary.tex",
+      "display": "boundary"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-boundary",
+      "source": "类别 a 与 b 的边界满足 z_a=z_b，即 (W_a-W_b)^Tx+(b_a-b_b)=0，是输入空间中的超平面。",
+      "marks": []
+    }
+  ]
+}

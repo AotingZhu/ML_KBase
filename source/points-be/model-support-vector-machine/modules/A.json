@@ -1,0 +1,18 @@
+{
+  "id": "model-support-vector-machine",
+  "title": "支持向量机",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "a-road",
+      "source": "在两群人之间画隔离线。只要线不穿过人群就能分类，但离最近的人太近时，轻微测量误差就会改变结果。SVM 把线放在两群最近成员之间的中间，并尽量扩大两侧安全距离。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "a-support",
+      "source": "真正决定这条线位置的是离安全带最近的少数点。把远处点移得更远，边界可能不动。那些关键点就是支持向量。",
+      "marks": []
+    }
+  ]
+}

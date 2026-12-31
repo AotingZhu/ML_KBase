@@ -1,0 +1,51 @@
+{
+  "id": "model-soft-margin-svm",
+  "title": "软间隔 SVM",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-primal",
+      "source": "\\min_{w,b,\\xi}\\ \\frac12\\lVert w\\rVert_2^2+C\\sum_{i=1}^{n}\\xi_i，\\quad y_i(w^Tx_i+b)\\ge1-\\xi_i，\\quad \\xi_i\\ge0。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "source": "",
+      "file": "primal.tex",
+      "display": "primal"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-hinge",
+      "source": "\\min_{w,b}\\ \\frac12\\lVert w\\rVert_2^2+C\\sum_{i=1}^{n}\\max\\{0,1-y_i(w^Tx_i+b)\\}。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "source": "",
+      "file": "hinge.tex",
+      "display": "hinge"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-margin",
+      "source": "分类超平面为 w^Tx+b=0，几何间隔宽度为 2/||w||。最小化 ||w||² 等价于在满足约束时最大化间隔。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-3",
+      "source": "",
+      "file": "margin.tex",
+      "display": "margin"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-case",
+      "source": "若 y_i f(x_i)=1.4，则 ξ_i=0；若为 0.6，则至少 ξ_i=0.4；若为 -0.2，则至少 ξ_i=1.2，表示样本跨过边界并被错分。",
+      "marks": []
+    }
+  ]
+}

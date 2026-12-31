@@ -1,0 +1,51 @@
+{
+  "id": "model-random-subspace",
+  "title": "随机子空间",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-subspace",
+      "source": "S_b\\subseteq\\{1,\\ldots,p\\},\\quad |S_b|=m。模型 b 的输入为 x_{S_b}。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "source": "",
+      "file": "subspace.tex",
+      "display": "subspace"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-aggregate",
+      "source": "分类：\\hat y=\\operatorname{mode}_{b}f_b(x_{S_b})；回归：\\hat y=B^{-1}\\sum_b f_b(x_{S_b})。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "source": "",
+      "file": "aggregate.tex",
+      "display": "aggregate"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-error",
+      "source": "若模型误差方差为 σ²、两模型相关系数为 ρ，平均集成方差近似为 σ²[ρ+(1-ρ)/B]。随机子空间通过改变 S_b 影响 ρ，同时也可能增大单模型偏差。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-3",
+      "source": "",
+      "file": "correlation.tex",
+      "display": "correlation"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-choice",
+      "source": "m=p 时没有特征层面的随机化；m 很小则每个模型只见到少数变量。实际应通过验证集或 OOB 误差选择 m，而非把“更随机”当成总是更好。",
+      "marks": []
+    }
+  ]
+}

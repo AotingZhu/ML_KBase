@@ -1,0 +1,51 @@
+{
+  "id": "model-support-vector-machine",
+  "title": "支持向量机",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-primal",
+      "source": "\\min_{w,b}\\frac12\\lVert w\\rVert_2^2，\\quad y_i(w^Tx_i+b)\\ge1。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "source": "",
+      "file": "hard-margin.tex",
+      "display": "hard-margin"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-margin",
+      "source": "超平面 w^Tx+b=0，两条规范边界为 w^Tx+b=±1，几何间隔总宽度为 2/||w||。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "source": "",
+      "file": "margin.tex",
+      "display": "margin"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-dual",
+      "source": "\\max_{\\alpha}\\sum_i\\alpha_i-\\frac12\\sum_{i,j}\\alpha_i\\alpha_jy_iy_jx_i^Tx_j，\\quad \\alpha_i\\ge0，\\quad \\sum_i\\alpha_i y_i=0。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-3",
+      "source": "",
+      "file": "dual.tex",
+      "display": "dual"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-decision",
+      "source": "f(x)=\\sum_i\\alpha_i y_i x_i^Tx+b。只有 α_i>0 的训练样本直接出现在求和中。",
+      "marks": []
+    }
+  ]
+}

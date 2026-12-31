@@ -1,0 +1,24 @@
+{
+  "id": "model-support-vector-machine",
+  "title": "支持向量机",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-hard",
+      "source": "在线性可分且标签编码为 ±1 时，约束 y_i(w^Tx_i+b)≥1。因为同一条几何边界可按比例表示，固定两侧函数值为 ±1 后，最大化几何间隔等价于最小化 1/2||w||²。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-dual",
+      "source": "对偶表示把 w 写成训练样本的加权和 w=Σ_i α_i y_i x_i。α_i>0 的样本出现在最优边界表达中，它们是支持向量。核化时只需把 x_i^Tx_j 换成 K(x_i,x_j)。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-scope",
+      "source": "硬间隔要求完全可分。噪声、重叠类别或异常点需要软间隔版本。SVM 对特征尺度敏感，概率输出也不是原生结果，需额外校准。",
+      "marks": []
+    }
+  ]
+}

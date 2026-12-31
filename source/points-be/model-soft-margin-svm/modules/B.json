@@ -1,0 +1,24 @@
+{
+  "id": "model-soft-margin-svm",
+  "title": "软间隔 SVM",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-primal",
+      "source": "软间隔 SVM 最小化 1/2||w||²+CΣξ_i，约束 y_i(w^Tx_i+b)≥1-ξ_i 且 ξ_i≥0。几何间隔与 ||w|| 成反比，松弛变量记录样本违反安全带的程度。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-hinge",
+      "source": "消去 ξ_i 后得到合页损失 max(0,1-y_i f(x_i)) 与 L2 范数正则化的组合。满足 y_i f(x_i)≥1 的样本损失为零，即使它离边界更远也不再增加奖励。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-support",
+      "source": "位于间隔边界、间隔内或被错分的样本会影响最优解，成为支持向量候选。远离间隔的样本通常对边界没有直接作用。特征缩放和 C 的选择会改变结果。",
+      "marks": []
+    }
+  ]
+}

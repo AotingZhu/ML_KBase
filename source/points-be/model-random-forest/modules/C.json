@@ -1,0 +1,51 @@
+{
+  "id": "model-random-forest",
+  "title": "随机森林",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-bootstrap",
+      "source": "第 b 棵树的训练集 S_b 是从 n 个样本中有放回抽取 n 次得到的多重集合。未被抽中的样本可作为该树的 OOB 集。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "source": "",
+      "file": "ensemble.tex",
+      "display": "ensemble"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-vote",
+      "source": "分类集成：\\hat y=\\operatorname{mode}_{b=1}^{B}T_b(x)。回归集成：\\hat y=\\frac1B\\sum_{b=1}^{B}T_b(x)。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "source": "",
+      "file": "variance.tex",
+      "display": "variance"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-variance",
+      "source": "若每棵树方差为 σ²，任意两棵树相关系数为 ρ，则平均输出的方差近似为 σ²[ρ+(1-ρ)/B]。B 增大只能消除不相关部分，降低 ρ 比单纯增加 B 更关键。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-3",
+      "source": "",
+      "file": "bootstrap.tex",
+      "display": "bootstrap"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-feature-subsampling",
+      "source": "每个节点只从 m 个候选特征中寻找分裂，m<p 时可让强特征不会支配所有树，同时保留每棵树的随机差异。",
+      "marks": []
+    }
+  ]
+}

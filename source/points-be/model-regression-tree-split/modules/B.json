@@ -1,0 +1,24 @@
+{
+  "id": "model-regression-tree-split",
+  "title": "回归树分裂准则",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-criterion",
+      "source": "对候选分裂 R=R_L(t)∪R_R(t)，计算 SSE(t)=Σ_{i∈R_L}(y_i-\\bar y_L)^2+Σ_{i∈R_R}(y_i-\\bar y_R)^2。选择 SSE 最小或 SSE 减少量最大的阈值。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-mean",
+      "source": "平方损失下，一个节点内的最优常数预测是样本均值。因为均值使 Σ(y_i-c)^2 最小，所以先确定叶节点预测值，再比较不同分裂的组内平方和。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-stopping",
+      "source": "只追求训练 SSE 会倾向于继续切分并形成很小的叶节点。最大深度、最小叶样本数、最小不纯度减少量和剪枝共同限制复杂度。",
+      "marks": []
+    }
+  ]
+}

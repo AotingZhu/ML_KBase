@@ -1,0 +1,51 @@
+{
+  "id": "model-regression-tree-split",
+  "title": "回归树分裂准则",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-node-mean",
+      "source": "\\bar y_R=\\frac1{|R|}\\sum_{i\\in R}y_i。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "source": "",
+      "file": "node-mean.tex",
+      "display": "node-mean"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-sse",
+      "source": "\\operatorname{SSE}(R)=\\sum_{i\\in R}(y_i-\\bar y_R)^2。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "source": "",
+      "file": "sse.tex",
+      "display": "sse"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-split",
+      "source": "\\Delta(t)=\\operatorname{SSE}(R)-[\\operatorname{SSE}(R_L(t))+\\operatorname{SSE}(R_R(t))]。选择使 Δ(t) 最大的合法 t。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-3",
+      "source": "",
+      "file": "gain.tex",
+      "display": "gain"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "标签为 2、4、10、12。整体均值为 7，SSE=64。按前两项和后两项分裂后均值为 3、11，SSE=4+2=6，减少量为 58。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "model-random-subspace",
+  "title": "随机子空间",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-construction",
+      "source": "对每个基学习器 b，从 p 个特征中随机选取大小为 m 的子集 S_b，只用 X_{S_b} 训练模型 f_b。预测时把各模型输出聚合。子空间可以在整次训练固定，也可以在树的节点分裂时重新抽取。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-diversity",
+      "source": "当特征存在冗余或强相关时，全特征训练会使不同模型走向相同结构。减小 m 会降低模型相关性，但若 m 过小，重要信息常被排除，单模型偏差上升。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-usage",
+      "source": "随机子空间适合高维分类、特征冗余明显的任务。它不是自动删除无关变量，最终效果依赖子空间大小、基学习器能力和聚合方式。",
+      "marks": []
+    }
+  ]
+}
