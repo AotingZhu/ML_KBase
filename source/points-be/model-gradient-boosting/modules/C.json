@@ -3,10 +3,22 @@
   "title": "数学基础",
   "blocks": [
     {
+      "kind": "text",
+      "anchor": "c-update-explain",
+      "source": "F_m 是第 m 轮的整体预测函数，h_m 是新训练的弱学习器，eta 是学习率。每轮只增加一个缩放后的修正。",
+      "marks": []
+    },
+    {
       "kind": "latex",
       "anchor": "c-update",
       "file": "update.tex",
       "display": "c-update"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-residual-explain",
+      "source": "ell 是损失函数，负梯度在当前预测 F_{m-1} 处计算。平方损失时它退化为 y_i-F_{m-1}(x_i)，其他损失会得到不同的伪残差。",
+      "marks": []
     },
     {
       "kind": "latex",

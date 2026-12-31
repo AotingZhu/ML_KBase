@@ -3,10 +3,22 @@
   "title": "数学基础",
   "blocks": [
     {
+      "kind": "text",
+      "anchor": "c-gini-explain",
+      "source": "p_tc 是节点 t 中类别 c 的样本比例，n_t 是节点样本数，L 和 R 是分裂后的左右子节点。Delta(t) 是这次分裂带来的加权不纯度下降。",
+      "marks": []
+    },
+    {
       "kind": "latex",
       "anchor": "c-gini",
       "file": "gini.tex",
       "display": "c-gini"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-imp-explain",
+      "source": "v(t) 是节点 t 使用的特征，n_root 是根节点样本数。分子累加特征 j 贡献的加权下降，分母把所有特征贡献归一化为总和 1。",
+      "marks": []
     },
     {
       "kind": "latex",

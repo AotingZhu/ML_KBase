@@ -3,10 +3,22 @@
   "title": "数学基础",
   "blocks": [
     {
+      "kind": "text",
+      "anchor": "c-vote-explain",
+      "source": "N_k(x) 是距离 x 最近的 k 个训练样本索引，指标函数统计每个类别在邻居中的出现次数。",
+      "marks": []
+    },
+    {
       "kind": "latex",
       "anchor": "c-vote",
       "file": "vote.tex",
       "display": "c-vote"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-weight-explain",
+      "source": "w_i 是邻居权重，常随距离减小而增大。分母归一化权重，距离为零时应单独处理以避免除零。",
+      "marks": []
     },
     {
       "kind": "latex",

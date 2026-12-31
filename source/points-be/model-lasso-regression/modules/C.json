@@ -3,10 +3,22 @@
   "title": "数学基础",
   "blocks": [
     {
+      "kind": "text",
+      "anchor": "c-objective-explain",
+      "source": "X 是 n×p 设计矩阵，y 是 n 维目标，beta_0 是不惩罚的截距，beta 是 p 维系数，lambda 控制稀疏程度。",
+      "marks": []
+    },
+    {
       "kind": "latex",
       "anchor": "c-objective",
       "file": "objective.tex",
       "display": "c-objective"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-soft-explain",
+      "source": "z 是某坐标的相关量，tau 是阈值。绝对值不超过阈值时输出零，超过阈值时向零收缩 tau。",
+      "marks": []
     },
     {
       "kind": "latex",

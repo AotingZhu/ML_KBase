@@ -9,10 +9,22 @@
       "marks": []
     },
     {
+      "kind": "text",
+      "anchor": "c-mse-explain",
+      "source": "其中 sigma_epsilon^2 是不可约噪声方差，Bias(x) 是训练集平均预测与真实函数的差，Var_D 是训练集变化造成的预测波动。该分解针对固定 x 的期望平方误差。",
+      "marks": []
+    },
+    {
       "kind": "latex",
       "anchor": "c-mse",
       "file": "mse.tex",
       "display": "c-mse"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-var-explain",
+      "source": "sigma^2 是单个成员误差方差，rho 是任意两成员误差的相关系数，M 是成员数。只有不相关部分随 M 增大而衰减，相关误差不会被平均消除。",
+      "marks": []
     },
     {
       "kind": "latex",

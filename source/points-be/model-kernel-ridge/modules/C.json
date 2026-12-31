@@ -3,10 +3,22 @@
   "title": "数学基础",
   "blocks": [
     {
+      "kind": "text",
+      "anchor": "c-objective-explain",
+      "source": "phi(x_i) 是隐式特征映射，lambda 是正则化超参数。平方误差衡量拟合，范数惩罚限制模型复杂度，截距是否惩罚需明确约定。",
+      "marks": []
+    },
+    {
       "kind": "latex",
       "anchor": "c-objective",
       "file": "objective.tex",
       "display": "c-objective"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-dual-explain",
+      "source": "K 是 n×n 核矩阵，k_x 由 k(x_i,x) 组成，I_n 是单位矩阵。alpha 由线性方程确定，预测是新点与训练点相似度的加权和。",
+      "marks": []
     },
     {
       "kind": "latex",

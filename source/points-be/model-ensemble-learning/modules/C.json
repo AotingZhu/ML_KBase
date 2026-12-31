@@ -3,10 +3,22 @@
   "title": "数学基础",
   "blocks": [
     {
+      "kind": "text",
+      "anchor": "c-vote-explain",
+      "source": "h_k(x) 是第 k 个分类器的类别输出，w_k 是非负权重，指标函数只在分类器投给 c 时取 1。",
+      "marks": []
+    },
+    {
       "kind": "latex",
       "anchor": "c-vote",
       "file": "weighted-vote.tex",
       "display": "c-vote"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-reg-explain",
+      "source": "h_k(x) 是第 k 个回归器的预测，w_k 是和为 1 的组合权重。简单平均是所有权重相等的特例，权重应在独立验证预测上估计。",
+      "marks": []
     },
     {
       "kind": "latex",

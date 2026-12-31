@@ -3,10 +3,22 @@
   "title": "数学基础",
   "blocks": [
     {
+      "kind": "text",
+      "anchor": "c-map-explain",
+      "source": "X 是输入空间，H 是特征空间。内积表示映射后相似度，核函数无需显式返回 phi(x) 的坐标。",
+      "marks": []
+    },
+    {
       "kind": "latex",
       "anchor": "c-map",
       "file": "map.tex",
       "display": "c-map"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-rbf-explain",
+      "source": "gamma 控制距离衰减速度。gamma 越大，只有更近的点才相似，局部性增强但过拟合风险也上升。",
+      "marks": []
     },
     {
       "kind": "latex",
