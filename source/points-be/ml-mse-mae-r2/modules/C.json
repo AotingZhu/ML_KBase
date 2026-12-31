@@ -28,13 +28,13 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-mse-mae",
+      "anchor": "formula-mse-mae",
       "file": "mse-mae.tex",
       "display": "mse-mae"
     },
     {
       "kind": "latex",
-      "anchor": "c-r2",
+      "anchor": "formula-r2",
       "file": "r2.tex",
       "display": "r2"
     }
