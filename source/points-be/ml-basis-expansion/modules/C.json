@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-setup",
+      "source": "样本 i 的原始输入记为 x_i，展开后的特征维度为 m。\\phi_j 是固定或由训练过程确定的第 j 个基函数，\\beta\\in\\mathbb{R}^m 是模型参数。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-map",
+      "file": "basis_map.tex",
+      "display": "basis-map"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-map-note",
+      "source": "\\Phi 是把 n 个样本的展开向量按行堆叠得到的 n\\times m 设计矩阵。第 i 行是 \\phi(x_i)^\\top，故 \\Phi\\beta 的形状为 n\\times1。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-polynomial",
+      "file": "basis_polynomial.tex",
+      "display": "polynomial-basis"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-conditions",
+      "source": "多项式展开中，x^0=1 通常承担截距。高次项可能数值很大，实际使用常对 x 做中心化或缩放。展开本身不保证因果关系，也不改变样本标签，它只改变模型可用的表示。",
+      "marks": []
+    }
+  ]
+}

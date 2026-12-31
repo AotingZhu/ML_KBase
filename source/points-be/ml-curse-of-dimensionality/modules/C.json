@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-ball",
+      "source": "在 d 维欧氏空间中，半径 r 的球体积与 r^d 成正比。固定 r<1 时，d 增大一维就再乘一个 r，局部区域所占比例快速下降。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-volume",
+      "file": "dimension_volume.tex",
+      "display": "dimension-volume"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-density",
+      "source": "若每个坐标方向都要划分 q 个区间，网格单元数是 q^d。用 n 个样本覆盖这些单元时，平均每格样本数约为 n/q^d，d 增大而 n 不变时迅速变小。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-distance",
+      "file": "distance_concentration.tex",
+      "display": "distance-concentration"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-condition",
+      "source": "距离集中并非所有分布都以同样速度发生。它依赖数据分布、尺度和距离定义，因此应在实际数据上检查距离分布，而不是把某个渐近结论当作无条件定律。",
+      "marks": []
+    }
+  ]
+}

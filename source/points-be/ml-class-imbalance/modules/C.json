@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-counts",
+      "source": "二分类中令正类样本数为 n_+，负类样本数为 n_-，总数 n=n_++n_-。正类比例 \\pi=n_+/n 描述样本分布，不等于模型预测为正的概率。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-metrics",
+      "file": "imbalance_metrics.tex",
+      "display": "imbalance-metrics"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-metrics-note",
+      "source": "TP、FP、FN、TN 分别是正类真阳、负类误报、正类漏报和负类真阴。准确率把所有样本合并，召回率只关注正类被找回的比例，精确率关注预测为正的样本中有多少确实为正。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-weighted-loss",
+      "file": "weighted_loss.tex",
+      "display": "weighted-loss"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-weight-note",
+      "source": "w_+ 和 w_- 是预先设定的类别权重。权重改变训练目标中的相对惩罚，不能自动保证概率仍然校准。阈值移动后，应在独立验证数据上重新选择阈值。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-table",
+      "source": "设正类为 1，负类为 0。令 C_{ab} 表示真实标签为 a、预测标签为 b 的样本数。采用行是真实、列是预测的约定时，C_{11}=TP，C_{01}=FP，C_{10}=FN，C_{00}=TN。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-matrix",
+      "file": "confusion_matrix.tex",
+      "display": "confusion-matrix"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-rates",
+      "file": "confusion_rates.tex",
+      "display": "confusion-rates"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-rates-note",
+      "source": "分母决定指标解释。若分母为 TP+FN，得到真实正类中被找回的比例；若分母为 TP+FP，得到预测正类中正确的比例。分母为零时指标没有定义，报告中应说明处理方式。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-macro",
+      "file": "macro_recall.tex",
+      "display": "macro-recall"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-macro-note",
+      "source": "多分类宏平均先对每个类别分别计算指标，再对 K 个类别等权平均。它不会让少数类别在矩阵中消失，但也可能放大样本很少类别的波动。",
+      "marks": []
+    }
+  ]
+}

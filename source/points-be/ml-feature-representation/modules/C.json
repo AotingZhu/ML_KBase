@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-map",
+      "source": "对 n 个样本，特征表示可写成映射 R: X\\to\\mathbb{R}^d。第 i 个样本得到 x_i=R(o_i)\\in\\mathbb{R}^d，d 是表示维度，不一定等于原始对象的字段数。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-representation",
+      "file": "feature_representation.tex",
+      "display": "feature-representation"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-onehot",
+      "source": "无序类别有 K 个取值时，one-hot 编码 e_k\\in\\{0,1\\}^K 只有第 k 项为 1。它保留类别身份但不表示类别间距离。若训练和预测的类别字典不同，向量坐标就失去对应关系。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-tfidf",
+      "file": "tfidf.tex",
+      "display": "tfidf"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-scale",
+      "source": "不同表示的尺度会影响距离和正则化。把一个特征整体乘以常数会改变其在欧氏距离或惩罚项中的贡献，因此表示、缩放和模型解释应一起说明。",
+      "marks": []
+    }
+  ]
+}

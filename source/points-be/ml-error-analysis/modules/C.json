@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-residual",
+      "source": "回归中样本 i 的残差为 e_i=y_i-\\hat y_i。分类中可以用指示变量 I(\\hat y_i\\ne y_i) 表示是否错误。按切片 G 统计平均误差，可以比较不同条件下的表现。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-residual-formula",
+      "file": "error_metrics.tex",
+      "display": "error-metrics"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-slice",
+      "source": "设 G 是一个切片，n_G 是其中样本数。切片误差与总体误差的分母不同，比较时应同时报告 n_G，避免小切片的偶然波动被当成稳定差异。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-gap",
+      "file": "slice_gap.tex",
+      "display": "slice-gap"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-uncertainty",
+      "source": "误差差异可用重复抽样或置信区间评估不确定性。若两个切片样本量、标签噪声或任务难度不同，差异本身不自动说明模型存在某种因果偏差。",
+      "marks": []
+    }
+  ]
+}
