@@ -28,19 +28,19 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-sigmoid",
+      "anchor": "formula-sigmoid",
       "file": "sigmoid.tex",
       "display": "sigmoid"
     },
     {
       "kind": "latex",
-      "anchor": "c-loss",
+      "anchor": "formula-loss",
       "file": "loss.tex",
       "display": "loss"
     },
     {
       "kind": "latex",
-      "anchor": "c-average",
+      "anchor": "formula-average",
       "file": "average.tex",
       "display": "average"
     }
