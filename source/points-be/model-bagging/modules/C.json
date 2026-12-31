@@ -10,7 +10,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-ensemble",
+      "anchor": "c-ensemble-formula",
       "source": "",
       "marks": [],
       "file": "ensemble-mean.tex",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-bootstrap",
+      "anchor": "c-bootstrap-formula",
       "source": "",
       "marks": [],
       "file": "bootstrap.tex",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-vote",
+      "anchor": "c-vote-formula",
       "source": "",
       "marks": [],
       "file": "vote-variance.tex",
