@@ -1,0 +1,54 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-info",
+      "file": "info.tex",
+      "display": "info"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-info-note",
+      "source": "X是取有限个类别的离散随机变量，k是一个可能结果，p_k是它的概率。I(k)是该结果的自信息，以bit计。底数2对应二元选择；概率每除以2，自信息增加1。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-entropy",
+      "file": "entropy.tex",
+      "display": "entropy"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-entropy-note",
+      "source": "K是类别数，各概率非负且总和为1，零概率项按极限贡献0。H是整个分布的平均信息量。四出口的概率依次为1/2、1/4、1/8、1/8，代入为1/2×1+1/4×2+2×1/8×3=1.75比特。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-range",
+      "file": "range.tex",
+      "display": "range"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-range-note",
+      "source": "全部质量集中于一类时熵为0，K类均匀时达到上界。四类均匀时上界为2比特。这里讨论的是离散熵，不能把这组界直接移给连续密度。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-length",
+      "file": "length.tex",
+      "display": "length"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-length-note",
+      "source": "d_k是无误识别第k类所需的是非问题数，即决策树中的叶深。每问成本为1，叶子对应唯一结果，平均深度为L上横线。主例深度1、2、3、3恰达下界，非整数自信息通常无法逐项用整数深度实现。",
+      "marks": []
+    }
+  ]
+}

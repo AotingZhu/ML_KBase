@@ -1,0 +1,54 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-risk",
+      "file": "risk.tex",
+      "display": "risk"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-risk-note",
+      "source": "n≥1是观测数，第i条含特征向量xᵢ和真实响应yᵢ。预测规则f给出预测值，ℓ把预测和真实值映成非负标量。帽号表示用数据计算。换一批样本时统计量可变，给定三条记录和固定规则时得到具体分数。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-square",
+      "file": "square.tex",
+      "display": "square"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-square-note",
+      "source": "响应为实数，常数规则f_c对所有输入都报c，横线表示样本均值。右侧第一项与c无关，第二项是离均值的平方距离。耗时2、2、8分钟给出均值4、第一项8平方分钟。绝对损失则将每笔平方换成绝对值，单位回到分钟。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-erm",
+      "file": "erm.tex",
+      "display": "erm"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-erm-note",
+      "source": "固定样本及损失，在候选集合ℱ内改变f。arg min收集取得最小值的全部规则，存在时选其中之一为拟合结果。若只允许常数2与5，平方损失分别为12与9，故选5。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-target",
+      "file": "target.tex",
+      "display": "target"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-target-note",
+      "source": "P是目标总体中特征X与响应Y的联合分布。R按新样本加权，假设损失可积。若f事先固定且各样本来自P，经验风险的期望为R(f)。训练后依赖同一批数据的规则不能直接套用这条无偏性结论。",
+      "marks": []
+    }
+  ]
+}

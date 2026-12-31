@@ -1,0 +1,54 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-marginal",
+      "file": "marginal.tex",
+      "display": "marginal"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-marginal-note",
+      "source": "A、B为二元随机变量，取1表示延迟，0表示正常。a、b遍历所有可能取值，垂直符号表示独立。只要一个组合不满足即可否定独立。两机同时延迟为0.34，而两个边际概率相乘为0.25。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-conditional",
+      "file": "conditional.tex",
+      "display": "conditional"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-conditional-note",
+      "source": "Z是离散负载变量，竖线右边写已知条件。对每个概率为正的层z和所有a、b均要求成立。高负载内同时延迟为0.8²=0.64，低负载内为0.2²=0.04。仅验证一个层一般不够。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-mix",
+      "file": "mix.tex",
+      "display": "mix"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-mix-note",
+      "source": "在上述条件独立且甲延迟概率为正时，对甲延迟后仍可能出现的负载层求和。若高、低负载各占一半，甲延迟后高负载权重为0.5×0.8/0.5=0.8，低负载权重为0.2。加权得到0.8×0.8+0.2×0.2=0.68。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-coins",
+      "file": "coins.tex",
+      "display": "coins"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-coins-note",
+      "source": "U、V是两枚独立公平硬币的正面指示，S在两枚结果相同时为1，否则为0。给定S=1，只剩双正与双反，等可能。再知道U=1改变了V的条件概率，所以给定S后两者不独立。",
+      "marks": []
+    }
+  ]
+}

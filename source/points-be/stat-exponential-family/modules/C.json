@@ -1,0 +1,54 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-family",
+      "file": "family.tex",
+      "display": "family"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-family-note",
+      "source": "ν是固定基准测度，f是相对于它的质量函数或密度。h≥0与参数无关，支持集固定。η与统计量T(x)是同维实列向量，转置后内积为标量。u为积分变量，离散计数测度下积分即求和。只取使积分严格为正且有限的η，减去A才能归一化。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-bernoulli",
+      "file": "bernoulli.tex",
+      "display": "bernoulli"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-bernoulli-note",
+      "source": "单次伯努利观测以p表示点击概率，0<p<1，η为任意实数。计数测度下两项未归一化权重为1和e的η次方。除以两者之和后，x=1的概率为p，x=0的概率为1−p。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-joint",
+      "file": "joint.tex",
+      "display": "joint"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-joint-note",
+      "source": "n次独立同率曝光中，第i次实测为xᵢ，s是点击总数。固定序列、变化参数时L是似然。n=10、s=3时，指定序列的似然为p³(1−p)⁷。若只问总数为3的概率，还要乘以120种排列；该因子与p无关，比较似然比时抵消。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-poisson",
+      "file": "poisson.tex",
+      "display": "poisson"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-poisson-note",
+      "source": "泊松计数的均值λ>0。此时h(x)=1/x!，感叹号表示阶乘，0!=1。T(x)=x，A(η)=e的η次方即λ。它与伯努利同属指数族，取值范围和归一化函数却不同。",
+      "marks": []
+    }
+  ]
+}

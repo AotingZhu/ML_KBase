@@ -1,0 +1,54 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-score",
+      "file": "score.tex",
+      "display": "score"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-score-note",
+      "source": "固定一类输入条件，y是一次观测的类别编号，q为K维预测概率向量，K≥2，各项非负且和为1。q_y是其中实际类别的概率。s以自然对数单位nat计，q_y=0时按极限记为正无穷。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-population",
+      "file": "population.tex",
+      "display": "population"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-population-note",
+      "source": "p是同一条件下K类的真实概率向量，k遍历1到K中真实概率为正的类别。权重来自p，代价来自q；若其中任一q_k为零则结果发散。取雨、晴的p=(0.8,0.2)、q=(0.99,0.01)，得−0.8ln(0.99)−0.2ln(0.01)≈0.9291。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-mean",
+      "file": "mean.tex",
+      "display": "mean"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-mean-note",
+      "source": "n是样本数，i标记样本，xᵢ是特征向量，yᵢ是已知标签。模型参数θ决定每个输入的K类概率，取出第yᵢ项求平均负对数。训练时固定数据，在允许的参数集合内最小化该值。五天用同一张预报表时，四雨一晴才可合并成0.8与0.2两项权重。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-gap",
+      "file": "gap.tex",
+      "display": "gap"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-gap-note",
+      "source": "H(p)=H(p,p)是熵，D为相对熵，衡量按p平均时多付的代价。有限值要求p有质量处q为正。等号D=0当且仅当两分布相同。主例H(p)≈0.5004，乙多付约0.4287。",
+      "marks": []
+    }
+  ]
+}

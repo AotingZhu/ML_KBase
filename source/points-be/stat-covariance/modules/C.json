@@ -1,0 +1,42 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-cov",
+      "file": "cov.tex",
+      "display": "cov"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-cov-note",
+      "source": "X、Y是同一随机试验下具有有限二阶矩的实随机变量。μ_X、μ_Y分别是它们的总体期望，𝔼按联合分布取平均。右端先在每对内部相乘再平均，最后减去两个均值的乘积。原配对给出(2+8+18)/3−2×4=4/3。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-sample",
+      "file": "sample.tex",
+      "display": "sample"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-sample-note",
+      "source": "若有n≥2对独立同分布的观测，第i对记为(Xᵢ,Yᵢ)，横线表示各自在n对中的算术平均。S是总体协方差的无偏估计量，成对内部允许相关。同样的三对数若视为抽样结果，估计值为4/(3−1)=2。将三对视为完整等权总体时才直接除以3。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-correlation",
+      "file": "correlation.tex",
+      "display": "correlation"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-correlation-note",
+      "source": "σ_X、σ_Y分别为两个总体标准差，须有限且严格为正。ρ是无量纲的皮尔逊相关系数。原配对满足Y=2X，故ρ=1，倒序满足Y=8−2X，故ρ=−1。",
+      "marks": []
+    }
+  ]
+}
