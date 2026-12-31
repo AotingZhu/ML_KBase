@@ -1,0 +1,18 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-vote",
+      "file": "weighted-vote.tex",
+      "display": "c-vote"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-reg",
+      "file": "weighted-regression.tex",
+      "display": "c-reg"
+    }
+  ]
+}

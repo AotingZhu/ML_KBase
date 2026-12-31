@@ -1,0 +1,18 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-primal",
+      "file": "primal.tex",
+      "display": "c-primal"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-margin",
+      "file": "margin.tex",
+      "display": "c-margin"
+    }
+  ]
+}

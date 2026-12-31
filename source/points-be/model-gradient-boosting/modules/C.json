@@ -1,0 +1,18 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-update",
+      "file": "update.tex",
+      "display": "c-update"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-residual",
+      "file": "pseudoresidual.tex",
+      "display": "c-residual"
+    }
+  ]
+}

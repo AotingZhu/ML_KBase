@@ -1,0 +1,18 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-map",
+      "file": "map.tex",
+      "display": "c-map"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-rbf",
+      "file": "rbf.tex",
+      "display": "c-rbf"
+    }
+  ]
+}

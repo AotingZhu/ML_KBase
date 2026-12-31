@@ -1,0 +1,24 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "令真实回归函数为 f(x)，模型在训练集 D 上的预测为 f-hat_D(x)，观测标签还含有均值为零的噪声 epsilon。下面两个公式把主例中的稳定性与准确性写成可计算的量。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-mse",
+      "file": "mse.tex",
+      "display": "c-mse"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-var",
+      "file": "ensemble-variance.tex",
+      "display": "c-var"
+    }
+  ]
+}

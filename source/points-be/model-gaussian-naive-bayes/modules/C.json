@@ -1,0 +1,18 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-posterior",
+      "file": "posterior.tex",
+      "display": "c-posterior"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-gaussian",
+      "file": "gaussian.tex",
+      "display": "c-gaussian"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-objective",
+      "file": "objective.tex",
+      "display": "c-objective"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-dual",
+      "file": "dual.tex",
+      "display": "c-dual"
+    }
+  ]
+}

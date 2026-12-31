@@ -1,0 +1,18 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-mdi",
+      "source": "树模型的 impurity-based importance 将每次节点分裂带来的不纯度下降乘以到达该节点的样本权重，再对所有使用该特征的节点求和并归一化。随机森林通常再对树求平均。它偏好取值多或可产生许多切分的特征，且只反映模型内部的使用。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-permutation",
+      "source": "Permutation importance 在固定验证集上测量打乱一列前后的评分差。它回答的是在其他特征仍可用时，模型对这列的预测依赖度。需要重复置换估计波动，相关特征、分布外数据和评分指标都会改变解释。",
+      "marks": []
+    }
+  ]
+}
