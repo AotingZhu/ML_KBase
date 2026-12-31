@@ -28,19 +28,19 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-score",
+      "anchor": "formula-score",
       "file": "score.tex",
       "display": "score"
     },
     {
       "kind": "latex",
-      "anchor": "c-difference",
+      "anchor": "formula-difference",
       "file": "difference.tex",
       "display": "difference"
     },
     {
       "kind": "latex",
-      "anchor": "c-cv-mean",
+      "anchor": "formula-cv-mean",
       "file": "cv-mean.tex",
       "display": "cv-mean"
     }
