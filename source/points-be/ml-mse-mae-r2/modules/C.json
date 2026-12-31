@@ -1,0 +1,42 @@
+{
+  "id": "ml-mse-mae-r2",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-setup",
+      "source": "测试集有 m 个连续标签 y_i 和预测 ŷ_i，残差 e_i=y_i−ŷ_i，均值 ȳ=(1/m)∑y_i。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-metrics",
+      "source": "MSE=(1/m)∑e_i²，MAE=(1/m)∑|e_i|。MSE 使残差 2 的贡献成为残差 1 的四倍，MAE 以原单位给出平均绝对偏差。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-r2",
+      "source": "SS_res=∑e_i²，SS_tot=∑(y_i−ȳ)²，R²=1−SS_res/SS_tot。模型和均值基线一样时 R²=0，比均值基线更差时 R²<0。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "e=(−2,1,1) 时 MSE=2、MAE=4/3。计算 R² 还需要 y_i 的离均值平方和，不能只凭残差列表确定。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-mse-mae",
+      "file": "mse-mae.tex",
+      "display": "mse-mae"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-r2",
+      "file": "r2.tex",
+      "display": "r2"
+    }
+  ]
+}
