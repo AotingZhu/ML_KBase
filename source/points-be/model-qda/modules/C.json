@@ -1,5 +1,5 @@
 {
-  "id": "model-qda",
+  "id": "C",
   "title": "二次判别分析",
   "blocks": [
     {
@@ -11,7 +11,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-1",
-      "source": "",
       "file": "gaussian-density.tex",
       "display": "gaussian-density"
     },
@@ -24,7 +23,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-2",
-      "source": "",
       "file": "qda-discriminant.tex",
       "display": "qda-discriminant"
     },
@@ -37,7 +35,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-3",
-      "source": "",
       "file": "shared-covariance.tex",
       "display": "shared-covariance"
     },

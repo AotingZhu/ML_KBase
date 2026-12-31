@@ -1,5 +1,5 @@
 {
-  "id": "model-random-subspace",
+  "id": "C",
   "title": "随机子空间",
   "blocks": [
     {
@@ -11,7 +11,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-1",
-      "source": "",
       "file": "subspace.tex",
       "display": "subspace"
     },
@@ -24,7 +23,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-2",
-      "source": "",
       "file": "aggregate.tex",
       "display": "aggregate"
     },
@@ -37,7 +35,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-3",
-      "source": "",
       "file": "correlation.tex",
       "display": "correlation"
     },

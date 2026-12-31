@@ -1,5 +1,5 @@
 {
-  "id": "model-random-forest",
+  "id": "C",
   "title": "随机森林",
   "blocks": [
     {
@@ -11,7 +11,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-1",
-      "source": "",
       "file": "ensemble.tex",
       "display": "ensemble"
     },
@@ -24,7 +23,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-2",
-      "source": "",
       "file": "variance.tex",
       "display": "variance"
     },
@@ -37,7 +35,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-3",
-      "source": "",
       "file": "bootstrap.tex",
       "display": "bootstrap"
     },

@@ -1,5 +1,5 @@
 {
-  "id": "model-regression-tree-split",
+  "id": "C",
   "title": "回归树分裂准则",
   "blocks": [
     {
@@ -11,7 +11,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-1",
-      "source": "",
       "file": "node-mean.tex",
       "display": "node-mean"
     },
@@ -24,7 +23,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-2",
-      "source": "",
       "file": "sse.tex",
       "display": "sse"
     },
@@ -37,7 +35,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-3",
-      "source": "",
       "file": "gain.tex",
       "display": "gain"
     },

@@ -1,5 +1,5 @@
 {
-  "id": "model-support-vector-machine",
+  "id": "C",
   "title": "支持向量机",
   "blocks": [
     {
@@ -11,7 +11,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-1",
-      "source": "",
       "file": "hard-margin.tex",
       "display": "hard-margin"
     },
@@ -24,7 +23,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-2",
-      "source": "",
       "file": "margin.tex",
       "display": "margin"
     },
@@ -37,7 +35,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-3",
-      "source": "",
       "file": "dual.tex",
       "display": "dual"
     },

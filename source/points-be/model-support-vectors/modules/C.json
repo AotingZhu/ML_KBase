@@ -1,5 +1,5 @@
 {
-  "id": "model-support-vectors",
+  "id": "C",
   "title": "支持向量",
   "blocks": [
     {
@@ -11,7 +11,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-1",
-      "source": "",
       "file": "expansion.tex",
       "display": "expansion"
     },
@@ -24,7 +23,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-2",
-      "source": "",
       "file": "kkt.tex",
       "display": "kkt"
     },
@@ -37,7 +35,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-3",
-      "source": "",
       "file": "kernel-decision.tex",
       "display": "kernel-decision"
     },

@@ -1,5 +1,5 @@
 {
-  "id": "model-soft-margin-svm",
+  "id": "C",
   "title": "软间隔 SVM",
   "blocks": [
     {
@@ -11,7 +11,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-1",
-      "source": "",
       "file": "primal.tex",
       "display": "primal"
     },
@@ -24,7 +23,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-2",
-      "source": "",
       "file": "hinge.tex",
       "display": "hinge"
     },
@@ -37,7 +35,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-3",
-      "source": "",
       "file": "margin.tex",
       "display": "margin"
     },

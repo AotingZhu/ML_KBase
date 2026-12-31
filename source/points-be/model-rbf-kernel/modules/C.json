@@ -1,5 +1,5 @@
 {
-  "id": "model-rbf-kernel",
+  "id": "C",
   "title": "径向基函数核",
   "blocks": [
     {
@@ -11,7 +11,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-1",
-      "source": "",
       "file": "rbf.tex",
       "display": "rbf"
     },
@@ -24,7 +23,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-2",
-      "source": "",
       "file": "bandwidth.tex",
       "display": "bandwidth"
     },
@@ -37,7 +35,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-3",
-      "source": "",
       "file": "kernel-matrix.tex",
       "display": "kernel-matrix"
     },

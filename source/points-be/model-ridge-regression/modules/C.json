@@ -1,5 +1,5 @@
 {
-  "id": "model-ridge-regression",
+  "id": "C",
   "title": "岭回归",
   "blocks": [
     {
@@ -11,7 +11,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-1",
-      "source": "",
       "file": "objective.tex",
       "display": "objective"
     },
@@ -24,7 +23,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-2",
-      "source": "",
       "file": "solution.tex",
       "display": "solution"
     },
@@ -37,7 +35,6 @@
     {
       "kind": "latex",
       "anchor": "c-formula-3",
-      "source": "",
       "file": "shrinkage.tex",
       "display": "shrinkage"
     },
