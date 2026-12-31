@@ -1,0 +1,18 @@
+{
+  "id": "ml-mse-mae-r2",
+  "title": "直觉理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "a-three-views",
+      "source": "回归模型预测房价时，MSE 把大偏差平方后平均，MAE 直接平均偏差绝对值，R² 表示相对“直接预测均值”的改进程度。它们回答不同问题，数值不能互相替换。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "a-judgment",
+      "source": "残差为 −2、1、1 时，MAE 为 4/3，MSE 为 2。若残差为 −4、0、0，MAE 仍为 4/3，但 MSE 变为 16/3，说明 MSE 更在意单个大错。",
+      "marks": []
+    }
+  ]
+}
