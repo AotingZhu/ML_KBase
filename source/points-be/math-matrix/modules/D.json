@@ -1,0 +1,149 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "为什么同一张工时表既能逐列叠加工单，又能逐行计算各工位的负荷？设 p 种产品、m 个工位，m、p 均为正整数。每件用时固定，各件工作量相加，不含固定开机时间。先推一张订单，再把 q 张订单一起算，q 为正整数。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-units",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-units",
+          "source": "令 eⱼ 为只含一件第 j 种产品的 p 维订单列。用 T 表示从件数到工时的规则，把每张单位工单 T(eⱼ) 排成 A 的第 j 列。任意订单向量 x 都能逐项拆开。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-units-2",
+          "file": "d-units.tex",
+          "display": "d-units"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-units-why",
+          "source": "第 j 个单位列只有第 j 项为 1，因此求和后每项恰好取回原件数。每张工单含 m 个工位的分钟数，故 A 是 m×p 的表，Aᵢⱼ 的单位是分钟每件。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-columns",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-columns",
+          "source": "第 j 种产品做 xⱼ 件，就给各工位增加 xⱼ 份第 j 张单位工单。把这些 m 维列相加得到整张订单的输出 y。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-columns-2",
+          "file": "d-sum.tex",
+          "display": "d-sum"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-columns-why",
+          "source": "对非负整数件数，这一步直接来自重复相加。将规则线性延伸到实数输入时，同一式子适用于任意实列。若无订单也要开机 5 分钟，零输入便有非零输出，原线性规则无法单独表示它。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-rows",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-rows",
+          "source": "只读叠加工单的第 i 格，就是把各列的第 i 格按相同件数加权。于是逐行算与逐列算逐项一致，这正是乘积 Ax。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-rows-2",
+          "file": "product.tex",
+          "display": "product"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-rows-why",
+          "source": "取某一格与逐项求和可以交换。第 i 行和输入列的内积只生成一个数，m 行生成 m×1 输出。产品下标 j 被求和消去，留下工位下标 i。",
+          "marks": [
+            {
+              "start": 24,
+              "end": 26,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-inner-product"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-batch",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-batch",
+          "source": "把第 k 张订单放进 X 的第 k 列。每列单独套用上一步，就能确定批量乘积的每一格。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-batch-2",
+          "file": "batch.tex",
+          "display": "batch"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-batch-why",
+          "source": "对固定 k，把 xⱼ 换成 Xⱼₖ 即可。每项仍配对同一种产品，所以 A 的列与 X 的行必须同序。不同订单之间没有互相相加，输出保留了 k 这个下标。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-schedule",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-schedule",
+          "source": "按切割、装配的行序和甲、乙的列序，第一单是甲 3 件、乙 2 件，第二单只有乙 1 件。逐列求得两张工单。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-schedule-2",
+          "file": "orders.tex",
+          "display": "orders"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-schedule-why",
+          "source": "第一列是 3(2,1)ᵀ+2(1,3)ᵀ=(8,9)ᵀ，第二列直接复制乙的工单。按行复算，切割为 6+2=8，装配为 3+6=9。合计 17 会抹去工位分配，例如 8 和 9 对调也有同一总数。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

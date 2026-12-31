@@ -1,0 +1,178 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "跑道沿 y=(3,4)ᵀ 延伸，为什么两阵速率同为 5 米每秒的风，顺风分量却分别是 0 和 5？先令 x 为任意 p 维实风速列向量，y 为同维非零方向列，p 为正整数。寻找跑道直线上离 x 最近的点，再读出带符号的分量。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-unit",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-unit",
+          "source": "把方向缩到单位长度。跑道所在直线的任一点都可写为 tu，实数 t 直接记录它相对原点的有向长度。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-unit-2",
+          "file": "d-unit.tex",
+          "display": "d-unit"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-unit-why",
+          "source": "y 至少一个分量非零，所以欧氏范数严格为正。正数缩放保留朝向，t 为负时表示朝起点方向。",
+          "marks": [
+            {
+              "start": 15,
+              "end": 17,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-norm"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-square",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-square",
+          "source": "把 x 到 tu 的欧氏距离平方逐项展开。记 c 为 x 与 u 的点积，配方后只有一项随 t 变化。",
+          "marks": [
+            {
+              "start": 10,
+              "end": 14,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-distance"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-square-2",
+          "file": "d-complete.tex",
+          "display": "d-complete"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-square-why",
+          "source": "平方项的系数是 u 各分量的平方和 1。加上再减去 c² 不改变数值。距离非负，因此使距离平方最小也就使距离最小。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-foot",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-foot",
+          "source": "唯一的最小值在 t=c 取得。于是正交投影是向量 cu，顺风分量是标量 c。余下的风与跑道正交。",
+          "marks": [
+            {
+              "start": 17,
+              "end": 21,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-projection"
+              ]
+            },
+            {
+              "start": 45,
+              "end": 47,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-orthogonality"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-foot-2",
+          "file": "d-residual.tex",
+          "display": "d-residual"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-foot-why",
+          "source": "偏离 c 任意非零量都会增加一个严格为正的平方。把 u 换回 y 除以长度，就看出直接用原方向点积会额外乘上方向的长度。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-angle",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-angle",
+          "source": "若 x 也非零，记两向量夹角为 θ，范围从 0 到 π。有向邻边长 c 除以斜边长就是夹角余弦。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-angle-2",
+          "file": "angle.tex",
+          "display": "angle"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-angle-why",
+          "source": "在两向量张成的平面内，锐角时投影沿正向，钝角时反向，直角时为零。共线时 c 为正或负的整段长度，对应余弦 ±1。若 x=0，最优 t 仍为零，但不能除以 x 的长度来定义夹角。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-wind",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-wind",
+          "source": "取 u=(3/5,4/5)ᵀ，分别代入两阵风。第一阵全部是侧风，第二阵全部是顺风。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-wind-2",
+          "file": "d-wind.tex",
+          "display": "d-wind"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-wind-why",
+          "source": "从原风速中减掉顺风向量，第一阵仍为 (4,−3)ᵀ，第二阵余下零向量。若把跑道箭头加倍，归一化后的 u 不变，两阵风的顺风分量也不变。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

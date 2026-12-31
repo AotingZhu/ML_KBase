@@ -1,0 +1,242 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "原点沿两条坐标轴都像谷底，为什么 f(x,y)=x²+4xy+y² 仍能下降？先设实值函数 f 在 p 维实空间内点 x 的邻域内二阶连续可微，p 为正整数。沿固定单位列向量 u 走带符号的路程 t，考察切片 φ(t)=f(x+tu) 在零点的弯曲。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-slice",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-slice",
+          "source": "记 fᵢ 为第 i 个偏导。用链式法则把切片的一阶导数写成各坐标斜率的加权和。",
+          "marks": [
+            {
+              "start": 15,
+              "end": 19,
+              "type": "theorem",
+              "target": [
+                "detail",
+                "math-chain-rule"
+              ]
+            },
+            {
+              "start": 25,
+              "end": 27,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-derivative"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-slice-2",
+          "file": "d-slice.tex",
+          "display": "d-slice"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-slice-why",
+          "source": "曲线上第 i 个坐标为 xᵢ+tuᵢ，对 t 求导得到常数 uᵢ。邻域内可微，故每个足够小的 t 都能用梯度的方向导数公式，可以接着对整条等式求导。",
+          "marks": [
+            {
+              "start": 52,
+              "end": 61,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-gradient"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-twice",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-twice",
+          "source": "对每个 fᵢ 再用一次链式法则，令 Hᵢⱼ 表示 fᵢ 对第 j 个坐标的偏导。代入 t=0，把双重求和写成二次型。",
+          "marks": [
+            {
+              "start": 11,
+              "end": 15,
+              "type": "theorem",
+              "target": [
+                "detail",
+                "math-chain-rule"
+              ]
+            },
+            {
+              "start": 54,
+              "end": 57,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-quadratic-form"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-twice-2",
+          "file": "d-twice.tex",
+          "display": "d-twice"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-twice-why",
+          "source": "外层的 uᵢ 不随 t 改变。内层和取出 Hu 的第 i 项，左乘 1×p 的行得到标量。二阶偏导连续保证混合偏导可交换，H 的两个对称位置因而取相同的值。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-local",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-local",
+          "source": "若 x 为驻点，把小位移 h 固定，沿 ψ(s)=f(x+sh) 从 s=0 走到 1。用带积分余项的泰勒展开得到实际函数差。",
+          "marks": [
+            {
+              "start": 51,
+              "end": 55,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-taylor-expansion"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-local-2",
+          "file": "d-integral.tex",
+          "display": "d-integral"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-local-why",
+          "source": "取 h 足够短使整段留在邻域内。对 (1−s)ψ″(s) 分部积分，边界项是 −ψ′(0)，余下的积分是 ψ(1)−ψ(0)。由方向导数公式，驻点处 ψ′(0)=0。上一步的求导只要求方向固定，换成非单位的 h 仍成立。",
+          "marks": [
+            {
+              "start": 64,
+              "end": 70,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-gradient"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-remainder",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-remainder",
+          "source": "将积分中的 H 拆成起点值与偏差。权重 1−s 在这段上的积分为 1/2，起点值给出主项。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-remainder-2",
+          "file": "local.tex",
+          "display": "local"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-remainder-why",
+          "source": "令 ε(h) 为线段上各矩阵元素相对起点的最大绝对改变量。连续性保证它随 h 趋零而趋零。每个坐标的绝对值都不超过 h 的欧氏范数，故误差至多是 p²ε(h) 乘以该范数平方的一半。除以非零位移的长度平方后极限为零。",
+          "marks": [
+            {
+              "start": 63,
+              "end": 65,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-norm"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-mixed",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-mixed",
+          "source": "回到原点的例子。两个一阶偏导为 2x+4y 和 4x+2y，都在原点为零。依次再对 x、y 求导，沿单位方向 u=(a,b)ᵀ 展开。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-mixed-2",
+          "file": "saddle.tex",
+          "display": "saddle"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-mixed-why",
+          "source": "第一行给出 a(2a+4b)，第二行给出 b(4a+2b)。两个 4ab 要相加。这个 H 处处相同，积分中的偏差恒为零，故函数差精确等于方向二阶导数乘以 t²/2。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-saddle",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-saddle",
+          "source": "取两条等长的对角方向，比较任意非零小路程下的函数值。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-saddle-2",
+          "file": "d-signs.tex",
+          "display": "d-signs"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-saddle-why",
+          "source": "两方向上 a²+b²=1，ab 分别为 1/2 和 −1/2，故二阶导数为 6 和 −2。原点的每个邻域都有更高和更低的点，原点是鞍点。走到 (0.1,−0.1) 时路程为 √2/10，函数值恰为 −0.02。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "怎样不靠猜测，找全平面变换 (x,y)ᵀ ↦ (2x+y,x+2y)ᵀ 的实特征值和相应的全部特征向量？先看 n 阶实方阵 A 的判据，其中 n 为正整数，λ 为实数。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-shift",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-shift",
+          "source": "用单位矩阵把同一个倍数作用到每个坐标，再把右边移到左边。现在要找的是新矩阵能送到零的非零列向量。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-shift-2",
+          "file": "d-shift.tex",
+          "display": "d-shift"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-shift-why",
+          "source": "单位矩阵保持 v 不变，而矩阵乘法对加减可分配。移项可逆，没有除以 λ 或任何坐标，因而保留了 λ=0 和个别坐标为零的可能。",
+          "marks": [
+            {
+              "start": 13,
+              "end": 17,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-matrix"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-singular",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-singular",
+          "source": "令 M=A−λIₙ。非零解存在恰好意味着 M 的列不满足线性无关的条件。利用行列式判据就能先把未知向量消去。",
+          "marks": [
+            {
+              "start": 28,
+              "end": 32,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-linear-independence"
+              ]
+            },
+            {
+              "start": 38,
+              "end": 43,
+              "type": "theorem",
+              "target": [
+                "detail",
+                "math-determinant"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-singular-2",
+          "file": "d-criterion.tex",
+          "display": "d-criterion"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-singular-why",
+          "source": "Mv 是用 v 的分量给各列加权的和，非零 v 让这个和为零就给出一条非平凡关系。M 为方阵，其列相关当且仅当行列式为零。这个判据只保证存在方向，还没有算出方向。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-roots",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-roots",
+          "source": "例中的两个对角元都减 λ，另外两个元素保持为 1。按二阶行列式公式展开，再把平方差拆成两个因子。",
+          "marks": [
+            {
+              "start": 26,
+              "end": 33,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-determinant"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-roots-2",
+          "file": "roots.tex",
+          "display": "roots"
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-roots-3",
+          "file": "d-split.tex",
+          "display": "d-split"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-roots-why",
+          "source": "实数乘积为零至少有一个因子为零。两因子各给一个根，且它们都满足前一步的充要条件。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-solve",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-solve",
+          "source": "写 v=(x,y)ᵀ。先代 3，再代 1，每次都保留两行检查是否还有额外限制。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-solve-2",
+          "file": "d-rows.tex",
+          "display": "d-rows"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-solve-why",
+          "source": "第一组两行互为相反数，第二组完全相同。每组都只约束一个坐标。令 x=t 后，若 t=0，另一坐标也为零，所以只需剔除这个取值。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-lines",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-lines",
+          "source": "全部答案是两条去掉原点的直线。沿第一条放大三倍，沿第二条保持原样。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-lines-2",
+          "file": "directions.tex",
+          "display": "directions"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-lines-why",
+          "source": "直接送入装置，(t,t) 得 (3t,3t)，(t,−t) 得 (t,−t)。这验证了每个非零 t 都能用。前面的因式分解排除了其他实倍数，逐行求解又排除了每个倍数下的其他方向。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

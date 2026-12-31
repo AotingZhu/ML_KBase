@@ -1,0 +1,203 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "两组预测误差分别为 (3,4)ᵀ 和 (0,5)ᵀ，为什么按欧氏长度打成平手，按最大误差却能分出高低？设 p 为正整数，x、y 是 p 维实向量，均按列书写。从欧氏长度的定义出发，证明它符合范数的要求，再求它与最大绝对分量之间最紧的上下界。",
+      "marks": [
+        {
+          "start": 70,
+          "end": 72,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-vector"
+          ]
+        }
+      ]
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-measures",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-measures",
+          "source": "分别把平方和的非负平方根与最大绝对分量记为二范数和无穷范数。先检验两种量何时为零。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-measures-2",
+          "file": "d-measures.tex",
+          "display": "d-measures"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-measures-why",
+          "source": "两者都非负。只要任意一个分量非零，平方和与最大绝对分量都严格为正。若所有分量都为零，两者也都为零。有限且非空的分量集合保证最大值可以取到。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-scale",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-scale",
+          "source": "把全部误差同乘实数 α。两种量都按 α 的绝对值缩放。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-scale-2",
+          "file": "d-homogeneous.tex",
+          "display": "d-homogeneous"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-scale-why",
+          "source": "平方根取非负值，故负倍数也产生非负长度。取最大值时可以提出与 j 无关的非负因子。零倍数也包含在这两个等式里。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-maxsum",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-maxsum",
+          "source": "还需证明两组误差相加后的大小不超过各自大小之和。对最大绝对分量，先控制每一个位置，再取最大值。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-maxsum-2",
+          "file": "d-maxsum.tex",
+          "display": "d-maxsum"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-maxsum-why",
+          "source": "同号相加时绝对值相加，异号时互相抵消。最右边的界与位置无关，故即便两组误差的峰值在不同位置，仍能控制和的最大绝对分量。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-cross",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-cross",
+          "source": "二范数要处理平方展开中的交叉项。记 r、s 为 x、y 的二范数，c 为两者的内积。若 r 和 s 都大于零，把两个向量分别缩到单位长度。",
+          "marks": [
+            {
+              "start": 39,
+              "end": 41,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-inner-product"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-cross-2",
+          "file": "d-cross.tex",
+          "display": "d-cross"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-cross-why",
+          "source": "两组归一化分量的平方和各为 1。乘以正数 rs 后得到 c≤rs。若 r 或 s 为零，相应向量的分量全是零，直接有 c=rs=0。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-triangle",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-triangle",
+          "source": "把交叉项上界代回平方和，两种量就都满足了三角不等式。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-triangle-2",
+          "file": "d-triangle.tex",
+          "display": "d-triangle"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-triangle-why",
+          "source": "非负数开平方保持大小关系。结合前面的非负性、仅零向量取零及绝对齐次性，两种量均为范数。若省略二范数的根号，非零向量加倍时平方和变成四倍，就不满足绝对齐次性。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-bounds",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-bounds",
+          "source": "令 M 为最大绝对分量。平方和里至少有一项为 M²，每一项又都不超过 M²，因此得到两端都能取到的界。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-bounds-2",
+          "file": "d-sharp.tex",
+          "display": "d-sharp"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-bounds-why",
+          "source": "取一个分量为 1、其余为零，左端取等。取全部分量为 1，右端取等。因此对固定维数 p，左侧系数 1 不能增大，右侧系数 √p 不能减小。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-errors",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-errors",
+          "source": "回到两组误差。第一组最大偏差为 4，第二组为 5，二范数却同为 5。若只要求最坏一项尽量小，第一组更好。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-errors-why",
+          "source": "第一组平方和为 9+16，第二组为 0+25。第二组把全部误差集中到一个位置，恰好达到下界。二范数相同只固定了平方和，无法单独确定峰值。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

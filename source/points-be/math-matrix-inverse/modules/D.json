@@ -1,0 +1,210 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "只知道切割和装配分别用了 8、9 分钟，怎样唯一恢复两种产品的件数？先对 n 阶实方阵 A、n 维实列 x 与 b 考察 Ax=b，n 为正整数。再从二阶方程的消元过程构造反算表。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-condition",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-condition",
+          "source": "若存在矩阵 B 使 BA=AB=Iₙ，左乘 B 就能强制解为 Bb。再将这个候选解代回，验证它对每个 b 都成立。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-condition-2",
+          "file": "d-both.tex",
+          "display": "d-both"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-condition-why",
+          "source": "按矩阵乘法结合律，BA=Iₙ 保证任何解都必须相同，AB=Iₙ 保证每个输出都有解。两者合起来才完整回答了存在和唯一两个问题。",
+          "marks": [
+            {
+              "start": 1,
+              "end": 8,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-matrix"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-columns",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-columns",
+          "source": "如果 A 的列相关，取非零 c 满足 Ac=0，则 x 与 x+c 总给出同一输出。反之，若 n 列线性无关，它们就是 n 维空间的一组基。这时对每个标准单位列 eⱼ，解出唯一的 zⱼ 使 Azⱼ=eⱼ，把它们排成 B。",
+          "marks": [
+            {
+              "start": 68,
+              "end": 69,
+              "type": "theorem",
+              "target": [
+                "detail",
+                "math-basis"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-columns-2",
+          "file": "d-basis.tex",
+          "display": "d-basis"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-columns-why",
+          "source": "前一个等式按列验证。后一个等式与线性无关的零解判据一起给出 BAx=x 对所有 x 成立，取每个标准单位列就有 BA=Iₙ。因而可逆恰好要求方阵各列独立。",
+          "marks": [
+            {
+              "start": 16,
+              "end": 25,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-linear-independence"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-eliminate",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-eliminate",
+          "source": "在二阶情形写出两行。用第一行乘 d 减第二行乘 e 消去 x₂，再用第二行乘 a 减第一行乘 c 消去 x₁。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-eliminate-2",
+          "file": "d-eliminate.tex",
+          "display": "d-eliminate"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-eliminate-why",
+          "source": "第一组里 de 与 ed 抵消，第二组里 ac 与 ca 抵消。到这里都是从原方程推出的必要条件，尚未除以任何系数。两式中留下的共同因子是二阶行列式 Δ=ad−ec。",
+          "marks": [
+            {
+              "start": 69,
+              "end": 74,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-determinant"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-verify",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-verify",
+          "source": "把两条消元规则排成矩阵 M。先做双向乘法检查，再决定能否除以 Δ。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-verify-2",
+          "file": "d-adj.tex",
+          "display": "d-adj"
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-verify-3",
+          "file": "two.tex",
+          "display": "two"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-verify-why",
+          "source": "当 Δ 非零，M 的每一项都可除以它，两边相乘均得单位矩阵，故 M/Δ 就是逆。当 Δ 为零，若 M 非零，M 至少一个非零列被 A 送到零。若 M 为零，A 也是零矩阵。两种情况都不能唯一恢复输入。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-recover",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-recover",
+          "source": "甲、乙单位工时分别是 (2,1)ᵀ 和 (1,3)ᵀ。此时 Δ=2×3−1×1=5，可以用刚得到的两条规则反算。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-recover-2",
+          "file": "recover.tex",
+          "display": "recover"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-recover-why",
+          "source": "三份切割减一份装配得 24−9=15，两份装配减一份切割得 18−8=10。各除以 5 得甲 3 件、乙 2 件，正向复算为 (8,9)ᵀ。这个唯一实数解也满足非负整数要求。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-collapse",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-collapse",
+          "source": "若乙改为 (4,2)ᵀ，两列成比例，Δ=0。此时可恢复的信息只剩 x₁+2x₂。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-collapse-2",
+          "file": "d-collapse.tex",
+          "display": "d-collapse"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-collapse-why",
+          "source": "记录 (4,2)ᵀ 至少可由 (2,0)ᵀ 和 (0,1)ᵀ 两张订单产生。记录 (8,9)ᵀ 却违反比例要求，连实数解都没有。分母为零时，具体是多解还是无解还要看记录。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

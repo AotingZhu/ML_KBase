@@ -1,0 +1,159 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "三天的上午、下午、全天单量作为三列，能否由三天费用唯一反推出各列单价？先设 X 为 n×p 实矩阵，n、p 是正整数，单价可取任意实数，无额外截距。只讨论能由 X 表示的费用列。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-difference",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-difference",
+          "source": "取两个 p 维权重列 α、β。从相同预测出发，用差 c 把“两套单价”化为“一套抵消关系”。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-difference-2",
+          "file": "d-difference.tex",
+          "display": "d-difference"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-difference-why",
+          "source": "按矩阵乘法的分配律，每行的两笔费用相减，等于用同一行的数量乘单价差。输出零列长 n，单价差长 p。α、β 不同恰好对应 c 非零。",
+          "marks": [
+            {
+              "start": 1,
+              "end": 9,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-matrix"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-equivalence",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-equivalence",
+          "source": "若列线性无关，则上式只能给出 c=0，故两套单价相同。反过来，若有非零 c 被送到零，任何一套可行单价 β 都会带出一整族解。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-equivalence-2",
+          "file": "d-family.tex",
+          "display": "d-family"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-equivalence-why",
+          "source": "t 取不同值时，单价在 c 的某个非零分量上必然不同。这证明了可表示的输出有唯一权重，当且仅当各列线性无关。按列秩定义，此时秩为 p，而 n 维空间最多容纳 n 个独立方向，故 p≤n 只是必要条件。",
+          "marks": [
+            {
+              "start": 55,
+              "end": 59,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-rank"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-orders",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-orders",
+          "source": "现在取 u=(1,0,1)ᵀ、v=(0,1,1)ᵀ、w=(1,1,2)ᵀ，令 X 的三列依次为 u、v、w。写出每一天的抵消要求。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-orders-2",
+          "file": "d-system.tex",
+          "display": "d-system"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-orders-why",
+          "source": "头两行分别锁定 c₁、c₂，第三行是头两行之和，没有新增限制。令 −c₃=t，全部抵消关系就是 t(1,1,−1)ᵀ。这也解释了为什么逐对检查是否成比例会漏掉问题。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-fees",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-fees",
+          "source": "用 (2,3,0)ᵀ 作为起点，三天费用为 (2,3,5)ᵀ。全部可行单价都可写成下面的形式。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-fees-2",
+          "file": "d-fees.tex",
+          "display": "d-fees"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-fees-why",
+          "source": "任一可行单价减去起点都满足上一步的抵消要求，因此没有遗漏。取 t=−1 得到 (1,2,1)ᵀ。去掉全天列相当于固定第三项为零，只剩 t=0。由于 w=u+v，删掉它仍能表示原来的每一笔输出。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-night",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-night",
+          "source": "若第三天多计一笔夜单，全天列改成 (1,1,3)ᵀ。头两行仍要求 c₁=c₂=−c₃，但第三行现在强制 c₃=0。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-night-2",
+          "file": "d-night.tex",
+          "display": "d-night"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-night-why",
+          "source": "此时三个系数只能同时为零，单价可唯一恢复。比如仅第三天收费 1，可用新全天列减去上午和下午两列得到 (0,0,1)ᵀ。旧表的第三项必须等于前两项之和，无法给出这笔费用。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}
