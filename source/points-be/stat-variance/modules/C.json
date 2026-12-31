@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-pop",
+      "source": "X 是随机变量，μ=E[X] 是总体均值。总体方差是 X−μ 的平方的期望，标准差是方差的非负平方根。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-pop",
+      "source": "",
+      "marks": [],
+      "file": "population-variance.tex",
+      "display": "population-variance"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-sample",
+      "source": "给定 n 个观测 x_1,...,x_n，样本均值是观测的平均。样本方差使用 n−1 作为自由度修正，前提是观测可视为来自同一总体且独立。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-sample",
+      "source": "",
+      "marks": [],
+      "file": "sample-variance.tex",
+      "display": "sample-variance"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-identity",
+      "source": "当二阶矩存在时，方差等于二阶矩减去均值平方。这个恒等式不表示“先平方再减”就能忽略均值定义。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-identity",
+      "source": "",
+      "marks": [],
+      "file": "variance-identity.tex",
+      "display": "variance-identity"
+    }
+  ]
+}

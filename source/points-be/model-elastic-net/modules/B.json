@@ -1,0 +1,24 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-objective",
+      "source": "Elastic Net 最小化平方损失与 L1、L2 惩罚之和。模型参数 β 是优化变量，λ 控制总惩罚强度，α 控制 L1 与 L2 的比例。截距通常不惩罚。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-sparsity",
+      "source": "L1 的不可微折点允许最优解落在坐标轴上，从而产生精确零系数。L2 在相关特征间提供平滑收缩，减轻 Lasso 在相关变量之间不稳定选取的问题。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-practice",
+      "source": "特征应先按训练集统计量缩放，否则惩罚会依赖量纲。λ 和 α 由交叉验证等方法选择，最终系数应在独立验证或测试数据上评估。",
+      "marks": []
+    }
+  ]
+}

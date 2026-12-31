@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-notation",
+      "source": "令 X_1,…,X_n 表示样本观测，n 是样本量，μ 和 σ² 是总体均值与方差，带横线的 X̄ 是样本均值。X_i 是随机变量，观测到的 x_i 是它的一次实现。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-mean",
+      "source": "",
+      "marks": [],
+      "file": "sample-mean.tex",
+      "display": "sample-mean"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-se",
+      "source": "在独立同分布且方差有限时，样本均值的方差随 n 增大而下降。标准误是统计量抽样分布的标准差估计，不等于单个观测的标准差。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-se",
+      "source": "",
+      "marks": [],
+      "file": "standard-error.tex",
+      "display": "standard-error"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-unbiased",
+      "source": "样本均值在随机抽样模型下对总体均值无偏。这个结论依赖抽样机制和有限期望，不能推广到任意便利样本。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-unbiased",
+      "source": "",
+      "marks": [],
+      "file": "unbiased.tex",
+      "display": "unbiased"
+    }
+  ]
+}

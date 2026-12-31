@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-error",
+      "source": "令 y_i∈{−1,+1}，弱分类器 h_t(x_i)∈{−1,+1}。ε_t 是当前权重下的错误率，α_t 控制该轮分类器在最终组合中的影响。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-error",
+      "source": "",
+      "marks": [],
+      "file": "weighted-error.tex",
+      "display": "weighted-error"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-update",
+      "source": "错分样本满足 y_i h_t(x_i)=−1，更新后权重上升；分对样本满足乘积为 +1，权重下降。归一化使权重仍构成概率分布。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-update",
+      "source": "",
+      "marks": [],
+      "file": "weight-update.tex",
+      "display": "weight-update"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-final",
+      "source": "最终分数是所有弱分类器的加权和，分类取其符号。α_t 越大，表示该轮弱分类器在当前加权数据上越可靠。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-final",
+      "source": "",
+      "marks": [],
+      "file": "final-vote.tex",
+      "display": "final-vote"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-likelihood",
+      "source": "x_j 是第 j 个词的二元特征，θ_{jc} 是类别 c 下该词出现的概率。伯努利似然必须同时包含 x_j=1 与 x_j=0 两种情况。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-likelihood",
+      "source": "",
+      "marks": [],
+      "file": "bernoulli-likelihood.tex",
+      "display": "bernoulli-likelihood"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-posterior",
+      "source": "π_c 是类别先验。分类比较后验的分子即可，因为所有类别共享同一个归一化分母。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-posterior",
+      "source": "",
+      "marks": [],
+      "file": "posterior-score.tex",
+      "display": "posterior-score"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-smoothing",
+      "source": "以 α>0 的对称平滑为例，N_{jc} 是类别 c 中出现词 j 的文档数，N_c 是该类别文档总数。平滑防止 θ 取到 0 或 1，但 α 也会改变估计，不能隐藏样本稀疏问题。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-smoothing",
+      "source": "",
+      "marks": [],
+      "file": "laplace.tex",
+      "display": "laplace"
+    }
+  ]
+}
