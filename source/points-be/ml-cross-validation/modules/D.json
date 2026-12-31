@@ -1,0 +1,206 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "做 K 折交叉验证时，各折大小不完全相同。若希望每条样本对最终平均损失的影响相同，能否直接平均各折分数？设有 n 条带标签的记录，固定学习流程与损失函数，损失能按样本逐条计算，且每个值有限。",
+      "marks": [
+        {
+          "start": 72,
+          "end": 76,
+          "type": "mention",
+          "target": [
+            "detail",
+            "ml-loss-function"
+          ]
+        }
+      ]
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-partition",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-partition-body",
+          "source": "把样本编号分成 K 个互不重叠的非空验证折。用 V 表示验证折，用带下标的 n 表示折内记录数，下标 k 表示轮次。按训练与验证划分的要求，其余编号构成这一轮的训练集。",
+          "marks": [
+            {
+              "start": 59,
+              "end": 66,
+              "type": "mention",
+              "target": [
+                "detail",
+                "ml-train-validation-test"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-partition-body-2",
+          "file": "d-partition.tex",
+          "display": "ml-cross-validation-d-partition"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-partition-basis",
+          "source": "每条记录恰好验证一次，其余轮次都用于训练。这样划分使每轮都有数据可训练和验证。另留的最终测试集不参与这些轮次。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-loss",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-loss-body",
+          "source": "第 k 轮只用训练部分拟合模型，再对该轮留出的每个输入预测。将预测和对应真值代入损失，求出该折平均损失。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-loss-body-2",
+          "file": "d-loss.tex",
+          "display": "ml-cross-validation-d-loss"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-loss-basis",
+          "source": "这里 x 表示输入，y 表示真值，学习流程包括所有需要拟合的预处理。例如标准化所用的均值和尺度也要在该轮训练集内估计，否则会发生数据泄漏。由于每折非空，求平均时分母为正。",
+          "marks": [
+            {
+              "start": 36,
+              "end": 39,
+              "type": "mention",
+              "target": [
+                "detail",
+                "ml-standardization"
+              ]
+            },
+            {
+              "start": 64,
+              "end": 68,
+              "type": "mention",
+              "target": [
+                "detail",
+                "ml-data-leakage"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-pool",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-pool-body",
+          "source": "从每条样本只占总权重的 n 分之一出发，按所属验证折重排求和。折均值乘回折大小，正好恢复该折的损失总和。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-pool-body-2",
+          "file": "d-pool.tex",
+          "display": "ml-cross-validation-d-pool"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-pool-basis",
+          "source": "验证折互斥且覆盖全部编号，重排不会重复或者遗漏。每折权重为该折所占的样本比例，这些比例加起来等于 1。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-compare",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-compare-body",
+          "source": "若改为每折等权，展开后可以读出该折中单条记录的权重。把两种汇总方式相减，就能看出差别来自哪里。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-compare-body-2",
+          "file": "d-compare.tex",
+          "display": "ml-cross-validation-d-compare"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-compare-basis",
+          "source": "要对任意损失都保证样本等权，必须每折大小相等，此时每条的权重都是 n 分之一。折大小不等时，小折中的每条记录在等折平均中权重更大。若各折均值相同，两种结果也可能碰巧相等。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-example",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-example-body",
+          "source": "用错分记 1、答对记 0。把 8 条记录分为 3、3、2 条，三折分别错 0、1、2 条。直接数共有 3 条错分。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-example-body-2",
+          "file": "d-example.tex",
+          "display": "ml-cross-validation-d-example"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-example-basis",
+          "source": "按样本汇总才还原了 8 条中错 3 条的结果。这个等式依赖逐条可加的损失。若要计算全部折外预测合并后的 F1，应先汇总混淆矩阵中的计数，再求比值。交叉验证衡量的是各轮留出表现，不能把它当作全量重训后模型在新数据上的确切泛化误差。",
+          "marks": [
+            {
+              "start": 52,
+              "end": 54,
+              "type": "mention",
+              "target": [
+                "detail",
+                "ml-precision-recall-f1"
+              ]
+            },
+            {
+              "start": 59,
+              "end": 63,
+              "type": "mention",
+              "target": [
+                "detail",
+                "ml-confusion-matrix"
+              ]
+            },
+            {
+              "start": 109,
+              "end": 113,
+              "type": "mention",
+              "target": [
+                "detail",
+                "ml-generalization-error"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

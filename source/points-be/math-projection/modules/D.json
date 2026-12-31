@@ -1,0 +1,168 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "给定实列向量 x 和非零方向 u，怎样在经过原点、沿 u 延伸的直线上找到与 x 的欧氏距离最小的点？设两者维数均为 n，允许系数 t 取任意实数。",
+      "marks": [
+        {
+          "start": 4,
+          "end": 6,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-vector"
+          ]
+        },
+        {
+          "start": 44,
+          "end": 46,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-distance"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-question-2",
+      "file": "d-problem.tex",
+      "display": "math-projection-d-problem"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-objective",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-objective-body",
+          "source": "把残差的欧氏范数平方展开。用 a 记方向的长度平方，用 b 记方向与输入的内积，目标就只含一个未知数 t。",
+          "marks": [
+            {
+              "start": 6,
+              "end": 8,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-norm"
+              ]
+            },
+            {
+              "start": 37,
+              "end": 39,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-inner-product"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-objective-body-2",
+          "file": "d-objective.tex",
+          "display": "math-projection-d-objective"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-objective-basis",
+          "source": "距离非负，平方在非负数上严格递增，因此两种目标拥有完全相同的最小点。非零方向至少有一个非零分量，故 a 是严格正的平方和。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-square",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-square-body",
+          "source": "把一次项并入完全平方。展开括号会多出一项，所以要在末尾扣除同样的常数。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-square-body-2",
+          "file": "d-square.tex",
+          "display": "math-projection-d-square"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-square-basis",
+          "source": "由于 a 为正，除法有定义。唯一随 t 改变的项非负，并且仅在 t 等于 b 除以 a 时取零。这同时证明了全局最优性和唯一性。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-residual",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-residual-body",
+          "source": "将最优系数乘回方向得到最近点 p，再计算残差 r 沿 u 的分量，结果为零。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-residual-body-2",
+          "file": "d-residual.tex",
+          "display": "math-projection-d-residual"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-residual-basis",
+          "source": "按正交性的定义，残差与 u 正交。反过来，令残差与 u 的内积为零也只会解出同一个系数，因此这个条件足以识别最近点。",
+          "marks": [
+            {
+              "start": 1,
+              "end": 4,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-orthogonality"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-line",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-line-body",
+          "source": "取方向为第一坐标轴上长为 2 的箭头。输入的第一坐标为 3，但沿这个方向要走的倍数只有 1.5。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-line-body-2",
+          "file": "d-line.tex",
+          "display": "math-projection-d-line"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-line-basis",
+          "source": "第二坐标的误差平方始终为 16。最近点恰好消除了第一坐标的误差，最短距离为 4。把方向换成其任意非零倍数时，系数按相反比例变化，点的位置不变。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

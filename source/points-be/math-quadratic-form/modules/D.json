@@ -1,0 +1,227 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "只看实矩阵 A 的对角元，能判断二次型的正负吗？设 x 为 n 维实列向量，A 为 n 阶方阵，允许 A 不对称。我们要找出哪些部分影响取值，以及何时对所有 x 都非负。",
+      "marks": [
+        {
+          "start": 3,
+          "end": 5,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-matrix"
+          ]
+        },
+        {
+          "start": 35,
+          "end": 37,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-vector"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-question-2",
+      "file": "d-given.tex",
+      "display": "math-quadratic-form-d-given"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-pairs",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-pairs-body",
+          "source": "把下标相同的项单独取出，再将下标顺序相反的两项配成一对。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-pairs-body-2",
+          "file": "d-pairs.tex",
+          "display": "math-quadratic-form-d-pairs"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-pairs-basis",
+          "source": "实数乘法可交换，每一对的两个单项式相同。非对角元通过两者之和起作用。对称时，同一个交叉项的系数是对应非对角元的两倍。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-symmetric",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-symmetric-body",
+          "source": "把每对非对角元换成它们的平均值，记新方阵为 S。它保留原来的对角元与每对系数之和。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-symmetric-body-2",
+          "file": "d-symmetric.tex",
+          "display": "math-quadratic-form-d-symmetric"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-symmetric-basis",
+          "source": "这里一行乘一列得到的是标量，转置后数值不变。判断二次型的符号可以完全交给对称部分 S。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-axes",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-axes-body",
+          "source": "对 S 做特征分解，把 x 改写成各单位特征向量方向的坐标。每个坐标的平方只乘以自己的特征值。",
+          "marks": [
+            {
+              "start": 5,
+              "end": 9,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-eigendecomposition"
+              ]
+            },
+            {
+              "start": 20,
+              "end": 24,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-eigenvalue"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-axes-body-2",
+          "file": "d-axes.tex",
+          "display": "math-quadratic-form-d-axes"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-axes-basis",
+          "source": "S 实对称，按实对称矩阵的谱定理可选取一组两两正交的单位特征向量作为 Q 的列。这组基覆盖整个空间，任何 y 都对应一个 x。",
+          "marks": [
+            {
+              "start": 7,
+              "end": 16,
+              "type": "theorem",
+              "target": [
+                "detail",
+                "math-eigendecomposition"
+              ]
+            },
+            {
+              "start": 23,
+              "end": 25,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-orthogonality"
+              ]
+            },
+            {
+              "start": 42,
+              "end": 43,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-basis"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-sign",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-sign-body",
+          "source": "若所有特征值都非负，每个加数就非负。反过来，单独取 Q 的第 i 列，就能让二次型只留下第 i 个特征值。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-sign-body-2",
+          "file": "d-sign.tex",
+          "display": "math-quadratic-form-d-sign"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-sign-basis",
+          "source": "这里 e 表示标准坐标轴上的单位向量。半正定矩阵要求所有输入的二次型非负，因此一个负特征值就足以否定它。若要求每个非零输入都严格为正，同理必须且只需全部特征值严格为正。",
+          "marks": [
+            {
+              "start": 19,
+              "end": 24,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-psd-matrix"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-counterexample",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-counterexample-body",
+          "source": "取对角元都为 1 的方阵。沿两条不同方向代入，得到一正一负两个值。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-counterexample-body-2",
+          "file": "d-counterexample.tex",
+          "display": "math-quadratic-form-d-counterexample"
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-counterexample-body-3",
+          "file": "d-values.tex",
+          "display": "math-quadratic-form-d-values"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-counterexample-basis",
+          "source": "对角元只描述单独沿坐标轴的取值。同时改变两个坐标时，交叉项可以压过两项平方之和，所以仅凭对角元无法判断。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

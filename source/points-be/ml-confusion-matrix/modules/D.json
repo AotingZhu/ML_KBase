@@ -1,0 +1,174 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "同一批预测里，为什么“报为正的有多少是真的”和“真正的正例找回了多少”会给出不同答案？固定二分类的正类和判定规则，每个样本只有一个真实标签和一个预测标签，且等权计入一次。用行表示真实类别，列表示预测类别，两边都把正类放在前面。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-cells",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-cells-body",
+          "source": "按真实与预测标签的组合分组。真阳性 TP 和真阴性 TN 落在对角线上，漏报 FN 在右上角，误报 FP 在左下角。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-cells-body-2",
+          "file": "d-cells.tex",
+          "display": "ml-confusion-matrix-d-cells"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-cells-basis",
+          "source": "每条记录只可能落进一个格子，四组互斥且覆盖全部记录。正确预测恰好占据对角线，所以将对角线之和除以总数得到准确率。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-cells-basis-2",
+          "file": "d-accuracy.tex",
+          "display": "ml-confusion-matrix-d-accuracy"
+        }
+      ]
+    },
+    {
+      "id": "d-margins",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-margins-body",
+          "source": "沿第一列向下加，得到报为正的总数。沿第一行向右加，得到真实正例的总数。两组的交集都是左上角。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-margins-body-2",
+          "file": "d-margins.tex",
+          "display": "ml-confusion-matrix-d-margins"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-margins-basis",
+          "source": "前一个问题限定了预测结果，只有第一列有资格进入分母。后一个问题限定了真实类别，只有第一行有资格进入分母。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-rates",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-rates-body",
+          "source": "在两个组都非空时，把各组中命中正例的个数除以本组大小，分别得到精确率 P 和召回率 R。",
+          "marks": [
+            {
+              "start": 31,
+              "end": 34,
+              "type": "formula",
+              "target": [
+                "detail",
+                "ml-precision-recall-f1"
+              ]
+            },
+            {
+              "start": 38,
+              "end": 41,
+              "type": "formula",
+              "target": [
+                "detail",
+                "ml-precision-recall-f1"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-rates-body-2",
+          "file": "d-rates.tex",
+          "display": "ml-confusion-matrix-d-rates"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-rates-basis",
+          "source": "固定命中数，增加误报只会扩大第一列的分母，增加漏报只会扩大第一行的分母。若没有报为正的记录，P 无定义。若没有真实正例，R 无定义。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-harmonic",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-harmonic-body",
+          "source": "当 TP 大于零时，P 和 R 都为正。用二者的调和平均定义 F1，先相加两个倒数，再取倒数并乘 2。",
+          "marks": [
+            {
+              "start": 31,
+              "end": 33,
+              "type": "formula",
+              "target": [
+                "detail",
+                "ml-precision-recall-f1"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-harmonic-body-2",
+          "file": "d-harmonic.tex",
+          "display": "ml-confusion-matrix-d-harmonic"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-harmonic-basis",
+          "source": "倒数推导要求命中数为正。若采用最后的计数式作延拓，命中为零但存在误报或漏报时得零。三项全为零时计数式也是零除以零，报告时要注明处理约定。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-example",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-example-body",
+          "source": "现在有 100 条记录，其中 10 条为真实正例。模型报出 15 条正例，命中 6 条。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-example-body-2",
+          "file": "d-example.tex",
+          "display": "ml-confusion-matrix-d-example"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-example-basis",
+          "source": "沿列读出 9 个误报，沿行读出 4 个漏报。虽然总共答对了 87 条，但报为正的记录里只有四成是真正的正例，真实正例中则有六成被找回。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

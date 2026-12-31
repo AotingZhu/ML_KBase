@@ -1,0 +1,148 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "两段位移相加，什么时候总长度的平方恰好等于两段长度的平方和？取同一实空间中的列向量 u、v，维数 n 至少为 1。用欧氏内积判断正交，用它诱导的范数测量长度。",
+      "marks": [
+        {
+          "start": 39,
+          "end": 41,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-vector"
+          ]
+        },
+        {
+          "start": 60,
+          "end": 62,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-inner-product"
+          ]
+        },
+        {
+          "start": 72,
+          "end": 74,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-norm"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-question-2",
+      "file": "d-definitions.tex",
+      "display": "math-orthogonality-d-definitions"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-expand",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-expand-body",
+          "source": "先把合位移的长度平方写成自身与自身的乘积。左边的每一项都要乘到右边的两项，因而有两个交叉项。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-expand-body-2",
+          "file": "d-expand.tex",
+          "display": "math-orthogonality-d-expand"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-expand-basis",
+          "source": "转置对加法可分配。每个行乘列的结果都是一个实数，四项可以直接相加。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-cross",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-cross-body",
+          "source": "交换两个因子的位置不会改变这两个交叉项的值。扣除两段自身的贡献，剩下的量正好是内积的两倍。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-cross-body-2",
+          "file": "d-cross.tex",
+          "display": "math-orthogonality-d-cross"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-cross-basis",
+          "source": "实数转置后仍等于自身。这个等式也说明了偏差的方向，内积为正时合位移的长度平方更大，为负时更小。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-equivalence",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-equivalence-body",
+          "source": "令偏差为零。由右向左代入零即可，由左向右则将等式两端同除以非零实数 2，得到充要条件。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-equivalence-body-2",
+          "file": "d-iff.tex",
+          "display": "math-orthogonality-d-iff"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-equivalence-basis",
+          "source": "这里用的是正交的代数定义。若其中一段为零，等式仍成立，但零向量没有确定方向，不能用夹角解释这一情形。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-check",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-check-body",
+          "source": "取两段分别沿右上方和右下方的位移。它们各自的长度平方都是 5，合位移的长度平方是 10。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-check-body-2",
+          "file": "d-example.tex",
+          "display": "math-orthogonality-d-example"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-check-basis",
+          "source": "可以用坐标直接核对。若改取 v 等于 u，合位移的长度平方变成 20，超过平方和的 10 正是两个交叉项之和。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

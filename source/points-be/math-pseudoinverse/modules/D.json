@@ -1,0 +1,274 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "方程 Ax=b 可能无解，也可能有很多解。怎样先让最小二乘损失达到最低，再从所有最佳拟合中选出欧氏范数最小的系数？给定实矩阵 A 和目标向量 b，记 A 的秩为 r。下面构造伪逆并核对它的四个定义条件。",
+      "marks": [
+        {
+          "start": 25,
+          "end": 31,
+          "type": "mention",
+          "target": [
+            "detail",
+            "ml-least-squares-loss"
+          ]
+        },
+        {
+          "start": 49,
+          "end": 51,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-norm"
+          ]
+        },
+        {
+          "start": 60,
+          "end": 62,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-matrix"
+          ]
+        },
+        {
+          "start": 68,
+          "end": 70,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-vector"
+          ]
+        },
+        {
+          "start": 78,
+          "end": 79,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-rank"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-question-2",
+      "file": "d-data.tex",
+      "display": "math-pseudoinverse-d-data"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-rotate",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-rotate-body",
+          "source": "用奇异值分解分别为输入与输出选取一组正交的单位向量作为基。令 y 和 c 表示新坐标，残差只需在对角形式下计算。",
+          "marks": [
+            {
+              "start": 1,
+              "end": 6,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-svd"
+              ]
+            },
+            {
+              "start": 18,
+              "end": 20,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-orthogonality"
+              ]
+            },
+            {
+              "start": 27,
+              "end": 28,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-basis"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-rotate-body-2",
+          "file": "d-rotate.tex",
+          "display": "math-pseudoinverse-d-rotate"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-rotate-basis",
+          "source": "取完整分解，U、V 分别是 m 阶和 n 阶正交方阵。矩形对角阵 Σ 与 A 同形，前 r 个对角元严格为正，其余元素为零。按列的正交性及单位长度，左乘 U 保持长度平方。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-rotate-basis-2",
+          "file": "d-isometry.tex",
+          "display": "math-pseudoinverse-d-isometry"
+        }
+      ]
+    },
+    {
+      "id": "d-fit",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-fit-body",
+          "source": "逐行写出残差。前 r 行各只含一个可调坐标，后面的行无论如何调节也不会改变。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-fit-body-2",
+          "file": "d-fit.tex",
+          "display": "math-pseudoinverse-d-fit"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-fit-basis",
+          "source": "前一组平方同时为零时达到下界。每个正奇异值都可以作除数，故这些坐标被唯一确定。后一组是不可消除的误差，空和按零计算。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-minimum",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-minimum-body",
+          "source": "还剩下 n 减 r 个自由坐标。把它们全部置零，才使系数的长度也最小。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-minimum-body-2",
+          "file": "d-minimum.tex",
+          "display": "math-pseudoinverse-d-minimum"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-minimum-basis",
+          "source": "V 同样保持长度。第一项在所有最优拟合中相同，第二项只在每个自由坐标都为零时消失。换回原坐标是一一对应的，所以选出的 x 唯一。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-construct",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-construct-body",
+          "source": "用一个 n 行 m 列的矩形对角阵统一表示刚才的除法和置零，再把新坐标变回原坐标。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-construct-body-2",
+          "file": "d-construct.tex",
+          "display": "math-pseudoinverse-d-construct"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-construct-basis",
+          "source": "这个映射从 m 维目标空间回到 n 维系数空间。即使 A 为零，也没有对零取倒数，此时 G 为零，所有系数的残差相同，最短的系数为零。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-penrose",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-penrose-body",
+          "source": "将 A 与 G 分别按两个顺序相乘。用 D 表示只保留前 r 个坐标的对角方阵，下标表示阶数。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-penrose-body-2",
+          "file": "d-products.tex",
+          "display": "math-pseudoinverse-d-products"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-penrose-body-3",
+          "source": "这两个乘积都对称，且分别保留 A 和 G 的全部输出。因此 G 满足 Moore–Penrose 四条件，记作 A 的伪逆。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-penrose-body-4",
+          "file": "d-conditions.tex",
+          "display": "math-pseudoinverse-d-conditions"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-penrose-basis",
+          "source": "非零对角元乘以各自倒数得到 1。两个 D 都等于自身的转置，且左乘时只清除本来就是零的行。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-penrose-basis-2",
+          "file": "d-keep.tex",
+          "display": "math-pseudoinverse-d-keep"
+        }
+      ]
+    },
+    {
+      "id": "d-example",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-example-body",
+          "source": "看一个既有不可消除误差又有冗余系数的例子。第一行只能确定两项之和，第二行永远输出 0。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-example-body-2",
+          "file": "d-example.tex",
+          "display": "math-pseudoinverse-d-example"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-example-basis",
+          "source": "直接代入可见最小残差平方是 9。把和为 4 的两个系数写成围绕 2 的对称偏移，偏移量为零时才最短。对任意第一坐标同样平分，第二坐标完全舍去，这就核对了伪逆的两列。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-example-basis-2",
+          "file": "d-verify.tex",
+          "display": "math-pseudoinverse-d-verify"
+        }
+      ]
+    }
+  ]
+}
