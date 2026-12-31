@@ -1,0 +1,48 @@
+{
+  "id": "ml-least-squares-loss",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-model",
+      "source": "样本 x_i∈R^p，参数 w∈R^p，截距 b∈R，标签 y_i∈R。预测为 ŷ_i=x_i^T w+b，x_i^T w 是合法的 1×p 与 p×1 乘积。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-loss",
+      "source": "残差 e_i=y_i−ŷ_i。单样本损失为 e_i^2，n 个样本的均方损失为 (1/n)∑e_i^2。用总和而不是平均通常不改变最优参数，却会改变目标和梯度尺度。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-matrix",
+      "source": "令设计矩阵 X 的第 i 行为 x_i^T，加入截距后记参数为 β，预测为 Xβ。矩阵形式是 J(β)=(1/n)||y−Xβ||_2^2，||·||_2 是欧氏范数。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "残差 1 和 −1 的平均平方损失为 1。残差 2 和 0 的平均平方损失为 2，说明误差总量与误差分布都会影响目标。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-prediction",
+      "file": "prediction.tex",
+      "display": "prediction"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-loss",
+      "file": "loss.tex",
+      "display": "loss"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-matrix",
+      "file": "matrix.tex",
+      "display": "matrix"
+    }
+  ]
+}
