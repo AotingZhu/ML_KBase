@@ -28,19 +28,19 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-definition",
+      "anchor": "formula-definition",
       "file": "definition.tex",
       "display": "definition"
     },
     {
       "kind": "latex",
-      "anchor": "c-piecewise",
+      "anchor": "formula-piecewise",
       "file": "piecewise.tex",
       "display": "piecewise"
     },
     {
       "kind": "latex",
-      "anchor": "c-average",
+      "anchor": "formula-average",
       "file": "average.tex",
       "display": "average"
     }
