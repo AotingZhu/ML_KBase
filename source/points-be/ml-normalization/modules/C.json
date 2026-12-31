@@ -1,0 +1,48 @@
+{
+  "id": "ml-normalization",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-minmax",
+      "source": "特征 j 的训练最小值为 a_j、最大值为 b_j 且 b_j>a_j。映射到 [0,1] 为 (x_{ij}−a_j)/(b_j−a_j)，目标区间 [l,u] 再做线性变换。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-standard",
+      "source": "训练均值 μ_j=(1/n)∑x_{ij}，标准差 σ_j>0 时，z_{ij}=(x_{ij}−μ_j)/σ_j。μ_j、σ_j 是固定的预处理参数。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-shape",
+      "source": "若 X∈R^{n×p}，缩放按列进行，a、b、μ、σ 各有 p 个分量，结果仍是 n×p。常数列分母为零，需要按项目规则删除或特殊处理。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "训练最小值 2、最大值 6 时 x=4 的结果是 0.5。测试值 x=8 使用训练参数得到 1.5，而不是重新把测试集最大值设为 1。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-minmax",
+      "file": "minmax.tex",
+      "display": "minmax"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-standard",
+      "file": "standard.tex",
+      "display": "standard"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-target-range",
+      "file": "target-range.tex",
+      "display": "target-range"
+    }
+  ]
+}
