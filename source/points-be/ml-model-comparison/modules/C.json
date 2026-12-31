@@ -1,0 +1,48 @@
+{
+  "id": "ml-model-comparison",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-score",
+      "source": "测试集 D={(x_i,y_i)}_{i=1}^m 上，模型 k 的经验评分可写为 (1/m)∑s(f_k(x_i),y_i)。s 可以是负损失或效用，方向必须事先约定。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-difference",
+      "source": "两个模型的配对差为 (1/m)∑[s(f_A(x_i),y_i)−s(f_B(x_i),y_i)]。配对比较使用同一测试样本，减少样本难度差异带来的噪声。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-cv",
+      "source": "K 折中模型 k 在第 r 折得到 S_{kr}，平均分为 (1/K)∑S_{kr}。折间标准差反映划分敏感性，不等同于总体真实波动。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "五折分数 0.91、0.90、0.92、0.89、0.90 的均值为 0.904。报告均值还应给出折分数或标准差、指标定义和方向。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-score",
+      "file": "score.tex",
+      "display": "score"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-difference",
+      "file": "difference.tex",
+      "display": "difference"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-cv-mean",
+      "file": "cv-mean.tex",
+      "display": "cv-mean"
+    }
+  ]
+}
