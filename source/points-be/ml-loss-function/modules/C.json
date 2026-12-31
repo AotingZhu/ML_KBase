@@ -28,19 +28,19 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-sample-loss",
+      "anchor": "formula-sample-loss",
       "file": "sample-loss.tex",
       "display": "sample-loss"
     },
     {
       "kind": "latex",
-      "anchor": "c-empirical-risk",
+      "anchor": "formula-empirical-risk",
       "file": "empirical-risk.tex",
       "display": "empirical-risk"
     },
     {
       "kind": "latex",
-      "anchor": "c-regularized",
+      "anchor": "formula-regularized",
       "file": "regularized.tex",
       "display": "regularized"
     }
