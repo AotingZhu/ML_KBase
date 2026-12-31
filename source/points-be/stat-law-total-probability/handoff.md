@@ -1,3 +1,5 @@
+# stat-law-total-probability · 全概率公式
+
 ## 本轮已完成
 
 - ID：`stat-law-total-probability`，名称：全概率公式。
@@ -8,11 +10,13 @@
 
 ## 建议阅读顺序
 
-A 的 `a-route`、`a-partition` → B 的 `b-definition`、`b-mechanism` → C 的 `c-formula`、`c-example` → B 的 `b-condition`。
+A `a-route` → A `a-partition` → A `a-judgment` → B `b-definition` → B `b-mechanism` → B `b-condition`
+
+C 可独立查阅，文字顺序为 `c-events` → `c-formula` → `c-example` → `c-two-case`。在 B `b-mechanism` 后取 C `c-formulas`（`latex/formulas.tex`）中的对应关系，解释按划分求和。
 
 ## 逐图说明
 
-建议 06-6 在 A 的 `a-route` 后制作两分支概率树，节点标出 P(B_k) 和 P(A|B_k)，末端标出乘积贡献，汇合到 P(A)。图后衔接 B 的 `b-mechanism`。路径必须互斥且覆盖完整。
+**安检通道概率树**（待制）。06-6 在 A `a-route` 后嵌入，接 A `a-partition`。两枝标 0.6×0.1=0.06 和 0.4×0.3=0.12，合流为 0.18。由路径为何只能计一次转向互斥完备条件。
 
 ## 按步骤列出待办
 
@@ -24,5 +28,5 @@ A 的 `a-route`、`a-partition` → B 的 `b-definition`、`b-mechanism` → C �
 | 06-3.4 | 制作概率树 | A 的 `a-route` | 箭头方向和每条路径概率可读 |
 | 06-4 | 编程计算多分支全概率 | C 的 `c-formula` | 检查划分完备、概率非负且总和为 1 |
 | 06-5 | 连接贝叶斯公式与条件概率 | B 的 `b-condition` | 区分正向汇总与反向推断 |
-| 06-6 | 融合概率树和公式 | A、B、C 锚点 | 图后自然引出求和表达式 |
+| 06-6 | 融合概率树和公式 | A `a-route` → A `a-partition`，C `c-formulas` | 图后自然引出求和表达式 |
 | T18B | 支持分支权重与条件概率调节 | C 的 `c-formula` | 每次调节重新计算并显示各项贡献 |

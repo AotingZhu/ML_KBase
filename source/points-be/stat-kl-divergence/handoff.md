@@ -1,3 +1,5 @@
+# stat-kl-divergence · KL 散度
+
 ## 本轮已完成
 
 - ID：`stat-kl-divergence`，名称：KL 散度。
@@ -8,14 +10,13 @@
 
 ## 建议阅读顺序
 
-1. 先读 A 的 `a-unequal-surprise` 和 `a-direction`，建立“加权账单”直觉。
-2. 接着读 B 的 `b-definition`、`b-mechanism`，再读 `b-asymmetry`。
-3. 需要公式时引用 C 的 `c-formula` 和 `latex/formulas.tex`，最后用 `c-example` 核对数值。
-4. C 的 `c-continuous` 独立说明连续分布中的积分形式。
+A `a-unequal-surprise` → A `a-direction` → A `a-judgment` → B `b-definition` → B `b-mechanism` → B `b-asymmetry`
+
+C 可独立查阅，文字顺序为 `c-discrete` → `c-formula` → `c-example` → `c-continuous`。在 B `b-definition` 后取 C `c-formulas`（`latex/formulas.tex`）中的对应关系，解释离散方向与权重，连续式参照 C `c-continuous`。
 
 ## 逐图说明
 
-本轮正文可独立理解，未强制配图。06-6 可在 A 的 `a-direction` 后补一张两分布柱状对照图，显示 P、Q 的概率和每个结果的对数比，读者应看到常见结果对总账单贡献更大。图后接 B 的 `b-definition`。
+**两分布柱状对照**（待制）。06-6 在 A `a-direction` 后嵌入，接 A `a-judgment`。对应标 P=(0.8,0.2)、Q=(0.5,0.5) 和对数比 ln 1.6、ln 0.4。按 P 加权后第二项为负，总和约 0.193。由此检验把常见结果报得过低的影响。
 
 ## 按步骤列出待办
 
@@ -26,5 +27,5 @@
 | 06-3.4 | 设计 P、Q 柱状图与方向性对照 | A 的 `a-direction`、B 的 `b-asymmetry` | 图中方向和权重清楚，不把 KL 标成对称距离 |
 | 06-4 | 用代码计算不同 Q 的散度 | C 的 `c-example` | 输入合法概率向量，输出非负值并处理 q=0 |
 | 06-5 | 比较 KL 与 JS 散度、交叉熵 | B 的 `b-asymmetry` | 写清对称化和有限性的差别 |
-| 06-6 | 融合公式、柱状图和阅读顺序 | A、B、C 全部锚点 | 图文衔接自然，保留 C 独立查阅 |
+| 06-6 | 融合公式、柱状图和阅读顺序 | A `a-direction` → A `a-judgment`，C `c-formulas` | 图文衔接自然，保留 C 独立查阅 |
 | T18B | 若实现可调分布，联动重算散度 | C 的 `c-formula` | 修改 Q 后结果即时更新且不接受负概率 |

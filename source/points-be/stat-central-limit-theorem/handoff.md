@@ -1,4 +1,4 @@
-# 中心极限定理 · 06-2 交接
+# stat-central-limit-theorem · 中心极限定理 · 06-2 交接
 
 ## 已完成
 

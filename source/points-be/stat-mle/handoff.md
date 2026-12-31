@@ -1,3 +1,5 @@
+# stat-mle · 最大似然估计
+
 ## 本轮已完成
 
 - ID：`stat-mle`，名称：最大似然估计。
@@ -8,11 +10,13 @@
 
 ## 建议阅读顺序
 
-A 的 `a-best-parameter`、`a-frequency` → B 的 `b-definition`、`b-log`、`b-bernoulli` → C 的 `c-formula`、`c-example` → B 的 `b-properties`。
+A `a-best-parameter` → A `a-frequency` → A `a-judgment` → B `b-definition` → B `b-log` → B `b-bernoulli` → B `b-properties`
+
+C 可独立查阅，文字顺序为 `c-definition` → `c-formula` → `c-bernoulli` → `c-example`。在 B `b-log` 后取 C `c-formulas`（`latex/formulas.tex`）中的对应关系，解释对数等价与伯努利解。
 
 ## 逐图说明
 
-建议 06-6 在 A 的 `a-frequency` 后绘制 Bernoulli 对数似然随 θ 变化的曲线，峰值标在 0.7。图后接 B 的 `b-log`。纵轴明确是 log-likelihood，不写成概率。
+**对数似然的峰**（待制）。06-6 在 A `a-frequency` 后嵌入，接 A `a-judgment`。固定 n=10、x=7，横轴 θ∈(0,1)，纵轴对数似然，标 0.7 和两侧下降趋势。由有限样本的峰转向估计误差。
 
 ## 按步骤列出待办
 
@@ -23,5 +27,5 @@ A 的 `a-best-parameter`、`a-frequency` → B 的 `b-definition`、`b-log`、`b
 | 06-3.4 | 制作似然峰值图 | A 的 `a-frequency` | 峰值、参数轴和数据条件一致 |
 | 06-4 | 用代码实现通用 MLE 优化 | C 的 `c-formula` | 支持数值稳定的对数似然 |
 | 06-5 | 比较 MLE 与 MAP、矩估计 | B 的 `b-properties` | 说明模型和先验条件 |
-| 06-6 | 融合曲线、公式和误读提醒 | A、B、C 锚点 | 区分估计值与参数命题概率 |
+| 06-6 | 融合曲线、公式和误读提醒 | A `a-frequency` → A `a-judgment`，C `c-formulas` | 区分估计值与参数命题概率 |
 | T18B | 支持样本数和成功次数调节 | C 的 `c-bernoulli` | 约束 0≤x≤n，实时更新估计 |

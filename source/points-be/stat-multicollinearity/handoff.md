@@ -1,3 +1,5 @@
+# stat-multicollinearity · 多重共线性
+
 ## 本轮已完成
 
 - ID：`stat-multicollinearity`，名称：多重共线性。
@@ -8,11 +10,13 @@
 
 ## 建议阅读顺序
 
-A 的 `a-redundant-features`、`a-prediction-coefficients` → B 的 `b-definition`、`b-mechanism`、`b-diagnosis` → C 的 `c-vif`、`c-variance`、`c-example` → B 的 `b-treatment`。
+A `a-redundant-features` → A `a-prediction-coefficients` → A `a-judgment` → B `b-definition` → B `b-mechanism` → B `b-diagnosis` → B `b-treatment`
+
+C 可独立查阅，文字顺序为 `c-model` → `c-vif` → `c-variance` → `c-example`。在 B `b-mechanism` 后取 C `c-formulas`（`latex/formulas.tex`）中的对应关系，解释系数方差，VIF 在 B `b-diagnosis` 后。
 
 ## 逐图说明
 
-建议 06-6 在 A 的 `a-redundant-features` 后制作二维特征散点图，显示两列特征沿窄带排列，并在旁边对比系数扰动前后。图后衔接 B 的 `b-mechanism`。图中不要暗示相关性本身证明因果。
+**两传感器的窄带**（待制）。06-6 在 A `a-redundant-features` 后嵌入，接 A `a-prediction-coefficients`。画温度列散点，旁列系数一增一减、预测变化很小的对照。另标辅助回归 R²=0.9、0.99 对应 VIF 10、100。由窄带引出系数与预测稳定性的区别。
 
 ## 按步骤列出待办
 
@@ -23,5 +27,5 @@ A 的 `a-redundant-features`、`a-prediction-coefficients` → B 的 `b-definiti
 | 06-3.4 | 设计特征散点与系数对照图 | A 的 `a-redundant-features` | 区分预测稳定性和解释稳定性 |
 | 06-4 | 用代码计算相关矩阵和 VIF | B 的 `b-diagnosis` | 明确训练数据范围，避免数据泄漏 |
 | 06-5 | 比较删特征、PCA 与岭回归 | B 的 `b-treatment` | 说明预测和解释目标的取舍 |
-| 06-6 | 融合散点图和矩阵解释 | A、B、C 锚点 | 图文不把阈值当定律 |
+| 06-6 | 融合散点图和矩阵解释 | A `a-redundant-features` → A `a-prediction-coefficients`，C `c-formulas` | 图文不把阈值当定律 |
 | T18B | 提供特征相关程度调节或数据切换 | C 的 `c-vif` | 系数、VIF 和预测误差同步更新 |

@@ -1,3 +1,5 @@
+# stat-law-large-numbers · 大数定律
+
 ## 本轮已完成
 
 - ID：`stat-law-large-numbers`，名称：大数定律。
@@ -8,11 +10,13 @@
 
 ## 建议阅读顺序
 
-A 的 `a-coins` → `a-not-guarantee` → B 的 `b-definition` → `b-mechanism` → C 的 `c-variance`、`c-example` → B 的 `b-scope`。
+A `a-coins` → A `a-not-guarantee` → A `a-judgment` → B `b-definition` → B `b-mechanism` → B `b-scope`
+
+C 可独立查阅，文字顺序为 `c-variables` → `c-formula` → `c-variance` → `c-example`。在 B `b-definition` 后取 C `c-formulas`（`latex/formulas.tex`）中的对应关系，解释依概率收敛和方差的附加条件。
 
 ## 逐图说明
 
-建议 06-6 在 A 的 `a-coins` 后放置一条样本均值随 n 变化的折线图，显示多条模拟路径和 μ=0.5 水平线。图注必须说明路径可暂时偏离，不能画成单调收敛。随后承接 B 的 `b-definition`。
+**多条硬币均值路径**（待制）。06-6 在 A `a-coins` 后嵌入，接 A `a-not-guarantee`。横轴 n、纵轴正面比例，标 μ=0.5，在 100、10000 处另标抽样标准差 0.05、0.005。允许路径反复穿越均值，引出单次偏离没有保证。
 
 ## 按步骤列出待办
 
@@ -24,5 +28,5 @@ A 的 `a-coins` → `a-not-guarantee` → B 的 `b-definition` → `b-mechanism`
 | 06-3.4 | 设计多路径收敛图 | B 的 `b-definition` | 图例标出 μ 和 ε 带宽 |
 | 06-4 | 用代码模拟 Bernoulli 样本均值 | C 的 `c-variance` | 可复现实验并输出均值、标准差 |
 | 06-5 | 比较大数定律与中心极限定理 | B 的 `b-scope` | 明确一个讲稳定性，一个讲标准化分布 |
-| 06-6 | 融合折线图与公式 | A、B、C 锚点 | 保留“高概率靠近”而非绝对保证 |
+| 06-6 | 融合折线图与公式 | A `a-coins` → A `a-not-guarantee`，C `c-formulas` | 保留“高概率靠近”而非绝对保证 |
 | T18B | 实现 n 可调的模拟播放 | C 的 `c-example` | 更新路径和统计量，随机种子可复现 |

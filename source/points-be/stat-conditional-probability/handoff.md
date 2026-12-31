@@ -1,4 +1,4 @@
-# 条件概率 · 06-2 交接
+# stat-conditional-probability · 条件概率 · 06-2 交接
 
 ## 已完成
 

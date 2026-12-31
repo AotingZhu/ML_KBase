@@ -1,3 +1,5 @@
+# stat-likelihood · 似然函数
+
 ## 本轮已完成
 
 - ID：`stat-likelihood`，名称：似然函数。
@@ -8,11 +10,13 @@
 
 ## 建议阅读顺序
 
-A 的 `a-same-data` → `a-direction` → B 的 `b-definition`、`b-product` → C 的 `c-formula`、`c-bernoulli` → B 的 `b-boundary`。
+A `a-same-data` → A `a-direction` → A `a-judgment` → B `b-definition` → B `b-product` → B `b-boundary`
+
+C 可独立查阅，文字顺序为 `c-notation` → `c-formula` → `c-bernoulli` → `c-distinction`。在 B `b-definition` 后取 C `c-formulas`（`latex/formulas.tex`）中的对应关系，解释固定数据看参数，乘积式在 B `b-product` 后。
 
 ## 逐图说明
 
-建议 06-6 在 A 的 `a-same-data` 后绘制 θ 从 0 到 1 的似然曲线，标出 θ=0.7 附近峰值，并在同一数据下标出 θ=0.2 的较低值。图后接 B 的 `b-definition`。纵轴标为 likelihood score，不标为参数概率。
+**十抛七正的似然**（待制）。06-6 在 A `a-same-data` 后嵌入，接 A `a-direction`。横轴 θ 从 0 到 1，纵轴似然，标出 0.7 的峰与 0.2 的较低值。沿曲线移动时七正三反不变，再解释条件方向。
 
 ## 按步骤列出待办
 
@@ -23,5 +27,5 @@ A 的 `a-same-data` → `a-direction` → B 的 `b-definition`、`b-product` →
 | 06-3.4 | 制作似然曲线 | A 的 `a-direction` | 轴标签和解释方向准确 |
 | 06-4 | 用代码计算并最大化对数似然 | C 的 `c-formula` | 输出参数评分，不把它归一化成后验概率 |
 | 06-5 | 比较似然、概率、后验与损失 | B 的 `b-boundary` | 用固定对象和条件说明四者差别 |
-| 06-6 | 融合曲线与正文 | A、B、C 锚点 | 读者能区分固定数据和变化参数 |
+| 06-6 | 融合曲线与正文 | A `a-same-data` → A `a-direction`，C `c-formulas` | 读者能区分固定数据和变化参数 |
 | T18B | 支持 θ 滑块与似然重算 | C 的 `c-formula` | θ 改变时曲线标记和数值同步更新 |

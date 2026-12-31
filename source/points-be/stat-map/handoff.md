@@ -1,3 +1,5 @@
+# stat-map · 最大后验估计
+
 ## 本轮已完成
 
 - ID：`stat-map`，名称：最大后验估计。
@@ -8,11 +10,13 @@
 
 ## 建议阅读顺序
 
-A 的 `a-data-prior`、`a-shrink` → B 的 `b-definition`、`b-mechanism` → C 的 `c-formula`、`c-beta`、`c-example` → B 的 `b-scope`。
+A `a-data-prior` → A `a-shrink` → A `a-judgment` → B `b-definition` → B `b-mechanism` → B `b-scope`
+
+C 可独立查阅，文字顺序为 `c-formula` → `c-log` → `c-beta` → `c-example`。在 B `b-mechanism` 后取 C `c-formulas`（`latex/formulas.tex`）中的对应关系，解释后验最大化与 Beta 更新。
 
 ## 逐图说明
 
-建议 06-6 在 A 的 `a-shrink` 后绘制同一似然、先验和后验曲线，标出 MLE 与 MAP。图注说明纵轴是各自的密度或未归一化评分，不能把三条曲线直接当成同一量纲比较。图后承接 B 的 `b-mechanism`。
+**一个成功观测的三条曲线**（待制）。06-6 在 A `a-shrink` 后嵌入，接 A `a-judgment`。分面标似然、Beta(2,2) 先验和 Beta(3,2) 后验，横轴共用 θ，峰位标 MLE=1、MAP=2/3。比较位置而不比较纵轴高度，追问改变先验的影响。
 
 ## 按步骤列出待办
 
@@ -23,5 +27,5 @@ A 的 `a-data-prior`、`a-shrink` → B 的 `b-definition`、`b-mechanism` → C
 | 06-3.4 | 设计 MLE/MAP 曲线对照 | A 的 `a-shrink` | 标注先验作用，避免密度混淆 |
 | 06-4 | 编程计算不同先验下的 MAP | C 的 `c-log` | 输出最优 θ 并验证参数范围 |
 | 06-5 | 比较 MAP、MLE 与后验均值 | B 的 `b-scope` | 说明三种点估计的定义和差别 |
-| 06-6 | 融合曲线、公式和先验说明 | A、B、C 锚点 | 保留先验与数据的双重来源 |
+| 06-6 | 融合曲线、公式和先验说明 | A `a-shrink` → A `a-judgment`，C `c-formulas` | 保留先验与数据的双重来源 |
 | T18B | 提供先验参数和数据量调节 | C 的 `c-beta` | 调节后后验、MAP、MLE 同步更新 |

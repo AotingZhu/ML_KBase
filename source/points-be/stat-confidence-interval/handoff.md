@@ -1,4 +1,4 @@
-# 置信区间 · 06-2 交接
+# stat-confidence-interval · 置信区间 · 06-2 交接
 
 ## 已完成
 
