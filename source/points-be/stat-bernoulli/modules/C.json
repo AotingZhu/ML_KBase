@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-table",
+      "source": "用随机变量 X 表示一次请求是否超时，小写 x 表示一次观测结果。它的概率质量函数为",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-mass",
+      "file": "mass.tex",
+      "display": "mass"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-param",
+      "source": "下标 p 指定分布参数，Pₚ(X＝x) 是单个取值的概率。p＝0 和 p＝1 分别对应恒为 0 和恒为 1，没有连续密度的面积计算。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-moments",
+      "file": "moments.tex",
+      "display": "moments"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-predict",
+      "source": "E 为按两种概率加权的期望，Var 为相对均值的平均平方偏离。因 X²＝X，平方的期望也是 p。a 为任意固定实数预测，p＝0.2 时取 a＝0.2 得最小平均平方误差 0.16，取 a＝0 则多出 0.04。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-sample",
+      "file": "sample.tex",
+      "display": "sample"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-likelihood",
+      "source": "n 为正整数，Xᵢ 表示第 i 次独立同分布的状态，S 是随机总次数，带帽的 p 是样本比例估计量。固定观测序列 x₁ 到 xₙ 后，乘积 L 是关于 p 的似然。五次观测为 0、1、0、0、1 时，估计值为 2/5，似然为 p²(1−p)³。代入 0.2 得 0.02048，这是指定顺序的概率。若只问恰有两次超时，需计入十种不同位置，概率为 0.2048。",
+      "marks": []
+    }
+  ]
+}

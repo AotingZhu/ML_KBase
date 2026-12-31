@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-fixed",
+      "source": "在同一输入 x₀ 处，考虑响应和预测均为标量且二阶矩有限的回归问题。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-signal",
+      "file": "signal.tex",
+      "display": "signal"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-meaning",
+      "source": "X 是新样本的特征，Y 是该样本的响应。以下都在 X＝x₀ 条件下讨论。m 是条件均值，ε 是新响应偏离均值的噪声，σ² 是噪声方差。令 T 表示随机训练集及训练时的随机选择，假定 T 与新样本独立。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-parts",
+      "file": "parts.tex",
+      "display": "parts"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-terms",
+      "source": "带帽的 f 是学得的预测函数，Z 是重复训练得到的随机预测。横线表示对 T 取总体平均。左侧还对新的 Y 取平均。右侧依次是偏差平方、预测方差与噪声方差。若 m＝10、σ²＝4，恒报 8 的偏差为 −2，总误差为 8（度的平方）。等概率报 7 或 13 的方差为 9，总误差为 13（度的平方）。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-pair",
+      "file": "pair.tex",
+      "display": "pair"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-combine",
+      "source": "Z₁、Z₂ 为两个同分布预测，v 是各自方差，c 是二者协方差。各占一半权重时，独立情形 c＝0，完全相同则 c＝v。取 v＝9，前者方差为 4.5，后者仍为 9。",
+      "marks": []
+    }
+  ]
+}

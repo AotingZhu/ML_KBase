@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-setting",
+      "source": "在实数 d 维空间的凸集 S 上考虑可微实值函数 f，约定 f 在 S 的邻域内可微。用下式检验统一二次下界。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-support",
+      "file": "support.tex",
+      "display": "support"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-vectors",
+      "source": "x、y 是任意两点，均为 d 维列向量。∇f(x) 是梯度列向量，转置后与位移作内积得到线性增量。欧氏范数平方为各坐标位移平方和。μ 对所有点对保持相同，任何更小的正数也有效。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-curvature",
+      "file": "curvature.tex",
+      "display": "curvature"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-matrix",
+      "source": "在开凸域上 f 二阶连续可微时，处处满足此条件等价于 μ 强凸。∇²f 为 d 阶海森矩阵，I 为单位矩阵，矩阵不等号表示两者之差半正定，v 是任意方向。对闭区间可先在内部验证再连续延至端点。一维时只需检查二阶导数下界，x⁴ 在全实轴的下界为 0。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-distance",
+      "file": "distance.tex",
+      "display": "distance"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-error",
+      "source": "x★ 表示在全空间最小化 f 的解，假定存在。令支撑不等式的基点为 x★，利用该处梯度为零即可读出距离上限。取 f(x)＝x²、μ＝2、函数值差 0.0001，得到 0.01。若 μ 未知，不能直接套用这个数值。",
+      "marks": []
+    }
+  ]
+}

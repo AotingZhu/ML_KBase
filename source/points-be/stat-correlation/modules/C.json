@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-data",
+      "source": "设有 n≥2 对实数观测 (xᵢ,yᵢ)，下标 i 标识同一次观测，不能独立重排其中一列。先分别中心化。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-center",
+      "file": "center.tex",
+      "display": "center"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-coords",
+      "source": "上横线为样本均值。把各偏差按原顺序排列为 n 维列向量 u 和 v。两列的单位可不同，但每列内部使用同一尺度。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-pearson",
+      "file": "pearson.tex",
+      "display": "pearson"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-compute",
+      "source": "r 为样本皮尔逊相关系数，转置后的内积是分子，两个欧氏长度必须均为正。取 x 为 −2、−1、0、1、2，y 为各项平方。两个平方和为 10、14，乘积和为 0，故 r＝0。若把 y 改为各项平方加原数，平方和改为 10、24，乘积和为 10，故 r＝10/√240。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-population",
+      "file": "population.tex",
+      "display": "population"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-pop",
+      "source": "X、Y 是同一总体上的一对随机变量，E 为总体期望，Cov 表示协方差，σ 下标分别对应两个有限且非零的总体标准差。ρ 为总体线性相关参数，r 是由一份配对样本算出的数。若 X 在上述五个刻度等概率取值且 Y＝X²，则 ρ 也为 0，但已知 X＝0 就能确定 Y＝0，两者并不独立。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-object",
+      "source": "对固定的 n 条训练记录，求参数使平均损失最小。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-risk",
+      "file": "risk.tex",
+      "display": "risk"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-data",
+      "source": "w 为 p 维实参数列向量，ℓᵢ 是第 i 条记录的可微标量损失，已包含该记录的特征与标签。F 是经验风险。常数模型取 p＝1，忽略输入特征，所有预测均为 w，第 i 个标签为 yᵢ，损失为 (w−yᵢ)²/2。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-update",
+      "file": "update.tex",
+      "display": "update"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-index",
+      "source": "t 从 0 开始计更新次数。给定此前历史，索引 Iₜ 在 1 至 n 中独立均匀重抽。∇ 对参数求导，随机梯度 gₜ 和参数 wₜ 均为 p 维，ηₜ 为预设正标量学习率。条件期望对本次抽样取平均，等式来自有限和求导。按轮无放回打乱时不能直接套用这项逐步条件等式。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-spread",
+      "file": "spread.tex",
+      "display": "spread"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-cost",
+      "source": "对 n＝2、标签为 0 和 4 的常数模型，W 表示从固定起点走一步后的随机预测，Var 为方差。起点 1、学习率 0.5 时，W 等概率取 0.5、2.5，均值 1.5，方差 1。平均损失比均值位置的损失多 0.5，第二个等式依赖此处的二次损失。",
+      "marks": []
+    }
+  ]
+}

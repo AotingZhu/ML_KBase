@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-setup",
+      "source": "设有 n 个样本、p 个特征，使用无截距线性回归。下式给出每个强度下要解的问题。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-path",
+      "file": "path.tex",
+      "display": "path"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-loss",
+      "source": "固定设计矩阵 X（n 行 p 列）和响应列向量 y（长度 n）。w 为待优化的实列向量，Xw 为 n 个拟合值，残差的二范数平方是各残差平方之和。下标 j 枚举特征。λ 是外部给定的超参数，arg min 表示使目标最小的解集，带帽的 w 是其中一个解。解不唯一时应说明选解规则。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-orthogonal",
+      "file": "orthogonal.tex",
+      "display": "orthogonal"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-split",
+      "source": "上标 T 表示转置，Iₚ 为 p 阶单位矩阵。该条件要求列两两正交、每列平方和为 n，因此 n≥p。z 为长度 p 的投影系数向量，K 与 w 无关。每项只含一个待选坐标，此时解唯一。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-shrink",
+      "file": "shrink.tex",
+      "display": "shrink"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-check",
+      "source": "符号函数对正、零、负数分别取 1、0、−1。先从投影幅度中扣去 λ，负的结果截为零，再恢复方向。取 p＝2、z＝(3,−1)ᵀ，λ＝0.5 时两项幅度为 2.5 和 0.5。这个逐坐标公式依赖上面的正交和尺度条件。",
+      "marks": []
+    }
+  ]
+}

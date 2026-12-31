@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-model",
+      "source": "令 X₁ 到 Xₙ 表示独立同分布的单瓶灌装量，服从均值 μ 未知、标准差 σ 已知且为正的正态分布，n 为预先确定的样本量。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-pivot",
+      "file": "pivot.tex",
+      "display": "pivot"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-stats",
+      "source": "i 为瓶序号。大写带横线的 X 是随机样本均值，观测值记作小写 x̄。分母为均值的标准误，标准化后的 Z 服从标准正态分布 N(0,1)。本模型下这是精确分布。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-interval",
+      "file": "interval.tex",
+      "display": "interval"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-quantile",
+      "source": "α 在 0 到 1 之间，表示两尾合计漏盖率。z 的下标是标准正态累积概率，每尾留 α/2，h 为半宽，X 在 I(X) 中指整批数据。α＝0.05 时分位数约为 1.96，σ＝10、n＝25、x̄＝502 时半宽约为 3.92，端点为 498.08 和 505.92，单位均为毫升。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-coverage",
+      "file": "coverage.tex",
+      "display": "coverage"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-sampling",
+      "source": "下标 μ 表示在某个固定真值下对样本的随机性取概率。等式用未舍入的分位数，适用于每一个 μ。将实测数据代入后只剩一对具体端点，覆盖指示量取 0 或 1，通常不知道是哪一个。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-mean",
+      "source": "设 X₁ 到 Xₙ 是独立同分布的实随机变量，n 为批内记录数。共同均值 μ 有限，方差 σ² 有限且严格大于零。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-scale",
+      "file": "scale.tex",
+      "display": "scale"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-spread",
+      "source": "横线表示批平均，i 为批内序号。E 和 Var 分别表示期望和方差，SE 是平均值在重复抽批时的标准差。这些是有限样本等式，不依赖正态近似。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-limit",
+      "file": "limit.tex",
+      "display": "limit"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-cdf",
+      "source": "Zₙ 是标准化平均值，z 为固定实数，Φ 是均值 0、方差 1 的正态分布累积分布函数。极限指各固定阈值左侧的概率收敛，有限 n 下 Zₙ 仍可能是离散量。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-window",
+      "file": "window.tex",
+      "display": "window"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-count",
+      "source": "每条记录为超时指示量，μ＝0.2，σ＝0.4。S 是一批的超时次数，k 枚举整数次数，组合数给出 k 次超时在 100 个位置的排法数。连续性校正把两个外缘设为 15.5 和 24.5，分别减去 20 再除以 4。半格校正是离散计数的近似技巧，极限定理本身没有给出本例的误差保证。",
+      "marks": []
+    }
+  ]
+}

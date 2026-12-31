@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-events",
+      "source": "设在目标产线上随机取一件，D 为不合格，Dᶜ 为合格，A 为报警。P 表示同一总体下的概率，竖线右侧是给定条件。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-bayes",
+      "file": "bayes.tex",
+      "display": "bayes"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-joint",
+      "source": "分子是联合概率 P(A∩D)，分母把统计范围缩到报警件。P(D) 为先验，P(D∣A) 为后验。固定已观察的 A，把 P(A∣D) 与 P(A∣Dᶜ) 看作两个假设对该证据给出的似然值，它们不要求相加为 1。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-total",
+      "file": "total.tex",
+      "display": "total"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-rates",
+      "source": "π＝P(D) 取 0 与 1 之间，s＝P(A∣D) 是检出率，q＝P(A∣Dᶜ) 是误报率，均在 [0,1]。两类穷尽且互斥，分母须为正。取 π＝0.01、s＝0.9、q＝0.05，后验为 2/13。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-odds",
+      "file": "odds.tex",
+      "display": "odds"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-factor",
+      "source": "在 q 大于零且两类先验均为正时，右边的 s/q 是报警的似然比，π/(1−π) 为先验赔率。赔率为 r 时，概率为 r/(1＋r)。本例后验赔率 18/99 对应概率 18/117，而非将先验概率直接乘 18。",
+      "marks": []
+    }
+  ]
+}

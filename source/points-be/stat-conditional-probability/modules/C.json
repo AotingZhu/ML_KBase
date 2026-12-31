@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-space",
+      "source": "在同一个概率空间内取事件 A、B，P 表示概率。给定条件的概率为正时，可用交集定义条件概率。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-conditional",
+      "file": "conditional.tex",
+      "display": "conditional"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-events",
+      "source": "∩ 表示两个事件同时发生，竖线右侧给出限定范围。等概率抽一张订单时，A 为次日达，B 为加急。100 张中满足 A、B、两者的数量依次为 40、20、16。概率比中的共同分母 100 约去后才得到计数比。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-partition",
+      "file": "partition.tex",
+      "display": "partition"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-sum",
+      "source": "Bᶜ 是未加急事件，它和 B 互斥且合起来覆盖全部结果。每一项用条件概率乘回所在组的概率，恢复交集质量。代入得 0.8×0.2＋0.3×0.8＝0.4。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-independent",
+      "file": "independent.tex",
+      "display": "independent"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-criterion",
+      "source": "垂直符号在此表示事件独立，双箭头表示等价。乘积判据不需要除法。若 P(B)>0，可同除以 P(B) 得到等价判据 P(A∣B)＝P(A)。本例 0.16 不等于 0.4×0.2，故两事件相关。",
+      "marks": []
+    }
+  ]
+}
