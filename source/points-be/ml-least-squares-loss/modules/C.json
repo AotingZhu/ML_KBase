@@ -28,19 +28,19 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-prediction",
+      "anchor": "formula-prediction",
       "file": "prediction.tex",
       "display": "prediction"
     },
     {
       "kind": "latex",
-      "anchor": "c-loss",
+      "anchor": "formula-loss",
       "file": "loss.tex",
       "display": "loss"
     },
     {
       "kind": "latex",
-      "anchor": "c-matrix",
+      "anchor": "formula-matrix",
       "file": "matrix.tex",
       "display": "matrix"
     }
