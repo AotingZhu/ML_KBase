@@ -10,7 +10,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-pop",
+      "anchor": "c-pop-formula",
       "source": "",
       "marks": [],
       "file": "population-variance.tex",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-sample",
+      "anchor": "c-sample-formula",
       "source": "",
       "marks": [],
       "file": "sample-variance.tex",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-identity",
+      "anchor": "c-identity-formula",
       "source": "",
       "marks": [],
       "file": "variance-identity.tex",
