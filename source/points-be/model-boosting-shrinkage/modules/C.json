@@ -10,7 +10,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-update",
+      "anchor": "c-update-formula",
       "source": "",
       "marks": [],
       "file": "shrinkage-update.tex",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-path",
+      "anchor": "c-path-formula",
       "source": "",
       "marks": [],
       "file": "ensemble-path.tex",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-budget",
+      "anchor": "c-budget-formula",
       "source": "",
       "marks": [],
       "file": "budget.tex",
