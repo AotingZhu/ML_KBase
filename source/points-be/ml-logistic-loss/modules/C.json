@@ -1,0 +1,48 @@
+{
+  "id": "ml-logistic-loss",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-probability",
+      "source": "样本 i 的标签 y_i∈{0,1}，logit z_i=x_i^T w+b，预测概率 p_i=σ(z_i)。x_i∈R^p、w∈R^p，内积结果是标量。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-sigmoid",
+      "source": "σ(z)=1/(1+e^(−z))。z 越大，p 越接近 1；z 越小，p 越接近 0。σ(z)严格位于 (0,1)，可作为伯努利分布参数。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-loss",
+      "source": "单样本损失为 −[y_i log p_i+(1−y_i)log(1−p_i)]，平均损失为 (1/n)∑ℓ_i。y=1 时化为 −log p，y=0 时化为 −log(1−p)。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "y=1、p=0.8 时损失约 0.223；p=0.2 时约 1.609。相同的分类标签并不意味着损失相同，置信度会改变数值。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-sigmoid",
+      "file": "sigmoid.tex",
+      "display": "sigmoid"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-loss",
+      "file": "loss.tex",
+      "display": "loss"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-average",
+      "file": "average.tex",
+      "display": "average"
+    }
+  ]
+}
