@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-question",
+      "source": "小批量怎样估计全体训练样本的平均梯度？先明确每次更新想减小的量。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-risk",
+      "file": "risk.tex",
+      "display": "risk"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-data",
+      "source": "n 是固定样本数，i 是样本编号，w 是含 p 个参数的实列向量，ℓᵢ 是第 i 个样本的可微标量损失。目标是最小化训练集的平均损失，未另加约束。常数预测例中 p＝1，没有输入特征，预测就是标量 w，标签 yᵢ 对应的损失为 (w−yᵢ)²/2。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-batch",
+      "file": "batch.tex",
+      "display": "batch"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-step",
+      "source": "下标 t 从 0 开始计更新次数。Bₜ 是本步所选的 m 个不同样本编号，1≤m≤n。∇ 对参数求导，gₜ 和 wₜ 都是 p 维列向量，ηₜ>0 是本步学习率。取 w₀＝2、η₀＝0.5，抽到标签 0 和 2 时 g₀＝(2＋0)/2＝1，更新得 1.5。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-expectation",
+      "file": "expectation.tex",
+      "display": "expectation"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-random",
+      "source": "假定每步独立于历史，从全部 n 个样本中等概率选一个大小为 m 的子集，学习率事先给定。竖线表示给定当前参数，期望对随机子集求平均。标签为 0、2、6、8 时，w₀＝2 处全量梯度是 −2，六种等概率样本对的下一步均值为 3。这是一步的条件期望，不表示连续几步的轨迹相同。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-question",
+      "source": "对线性预测，系数平方和怎样同时决定惩罚和对输入扰动的敏感程度？",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-ridge",
+      "file": "ridge.tex",
+      "display": "ridge"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-norm",
+      "source": "x 是单个样本的 p 维实特征列向量，w 是同维待优化系数，转置后内积给出标量预测 ŷ。这里省去截距。f 是固定训练集上的标量损失，λ≥0 固定，j 遍历所有特征。采用平方和前带 1/2 的约定，惩罚对 w 的梯度为 λw。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-sensitivity",
+      "file": "sensitivity.tex",
+      "display": "sensitivity"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-bound",
+      "source": "固定 w，δ 是与 x 同维的读数变化，ε≥0 是允许的欧氏长度上限。左边为预测变化绝对值的最大值。由柯西–施瓦茨不等式得到上界，w 非零时让 δ 与 w 同向且长度为 ε 就能取到。它描述最坏情形，单次偏差还取决于方向。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-split",
+      "file": "split.tex",
+      "display": "split"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-pair",
+      "source": "取 p＝2，训练样本 x＝(1, 1)ᵀ、标签 y＝3，损失 f＝(s−3)²/2。固定总和 s 时，差的平方在两系数相等时最小。λ>0 时只需最小化 (s−3)²/2＋λs²/4，令斜率 s−3＋λs/2 为零得最优和 s*。λ＝1 得 s*＝2，λ＝0 时只确定总和为 3，分配不唯一。",
+      "marks": []
+    }
+  ]
+}

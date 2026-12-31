@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-question",
+      "source": "无约束最小化光滑标量函数 f 时，如何用一阶信息构造接近牛顿步的方向？",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-direction",
+      "file": "direction.tex",
+      "display": "direction"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-pair",
+      "source": "wₜ 是第 t 次迭代的 p 维实参数列向量，gₜ＝∇f(wₜ) 是列梯度。Mₜ 是 p×p 对称正定的逆海森近似，dₜ 为搜索方向，αₜ>0 为接受的步长。位移 sₜ 和梯度差 yₜ 都是 p 维列向量，yₜ 在此表示梯度变化。若 gₜ 非零，则 gₜᵀdₜ<0。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-secant",
+      "file": "secant.tex",
+      "display": "secant"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-curvature",
+      "source": "第一式要求新矩阵在观测方向上把梯度差还原为位移。第二式是保持正定所需的曲率条件，上标 T 表示转置，ρₜ 是标量内积的倒数。取 f(w)＝2w²，w₀＝2，w₁＝1，则 s₀＝−1、y₀＝−4、内积为 4。一维下割线条件给出 M₁＝1/4。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-bfgs",
+      "file": "bfgs.tex",
+      "display": "bfgs"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-update",
+      "source": "这是逆形式的 BFGS 更新。I 是 p 阶单位矩阵，列向量乘行向量形成 p×p 外积。右括号作用于 yₜ 得零，末项作用于 yₜ 恰得 sₜ，故满足割线条件。Mₜ 正定且曲率条件成立时，更新结果仍对称正定。若内积为零，ρₜ 无定义，不能直接套用此式。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-question",
+      "source": "同一个常数预测器，换一种逐样本计分规则，最优预报值怎样改变？",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-objective",
+      "file": "objective.tex",
+      "display": "objective"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-parts",
+      "source": "n 为正整数样本数，yᵢ 为固定的第 i 趟实际用时，i 从 1 到 n。这里不使用特征，实数参数 w 也是每个样本的预测。S 是允许预报的用时集合，ℓ 是单趟损失，J 是标量平均损失。arg min 返回使目标最小的参数集合，w* 是其中一个元素。最小目标值则是 J(w*)。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-scores",
+      "file": "scores.tex",
+      "display": "scores"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-rules",
+      "source": "标签为 10、10、40，两个 10 各算一次。下标 1、2 分别指绝对损失与平方损失。三倍的 J₁ 在 w＝10、20 时为 30、40，三倍的 J₂ 分别为 900、600。统一除以正数 3 不改变各自的最优参数。两个目标的单位分别为分钟和分钟平方，数值不能直接互比。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-square",
+      "file": "square.tex",
+      "display": "square"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-minimum",
+      "source": "展开再配方可得左式。在所有非负实数中，平方项最小为零，对应 w＝20。限制 S 为闭区间 [0, 15] 后，离 20 最近的可行参数是 15，最小平均损失为 225。绝对损失在两个可行域内都由中位数 10 取得最小值。",
+      "marks": []
+    }
+  ]
+}

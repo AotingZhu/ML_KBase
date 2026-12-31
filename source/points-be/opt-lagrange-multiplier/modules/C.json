@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-question",
+      "source": "给定要最小化的可微实值目标 f 和等式 h(u)＝b，怎样在约束上寻找极小值候选点？",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-lagrangian",
+      "file": "lagrangian.tex",
+      "display": "lagrangian"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-sign",
+      "source": "u 是 p 维实决策列向量，h 是可微标量函数，b 是固定要求，λ 是可正可负的标量乘子。这里采用减号。拉格朗日函数用于联立求驻点，不能把 λ 当作普通参数和 u 一起无约束最小化。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-stationary",
+      "file": "stationary.tex",
+      "display": "stationary"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-normal",
+      "source": "星号表示候选解，∇ 表示对 u 的 p 维列梯度。若局部极值处 ∇h 非零且没有其他生效的约束，目标梯度必须沿约束法向。例中 u＝(x, y)ᵀ，h＝x＋y，f＝x²＋2y²，b＝6。解得 2x＝4y＝8，满足 x、y 非负的要求。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-value",
+      "file": "value.tex",
+      "display": "value"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-demand",
+      "source": "这里 b>0 可作不同订单量，V 是每个订单重新优化后的最小能耗，撇号表示对 b 求导。b＝6 时 V′＝8。订单增加 0.1，精确增量是 8×0.1＋2×0.1²/3。若拉格朗日函数改用加号，同一残差下的乘子变号，最优分配不变。",
+      "marks": []
+    }
+  ]
+}

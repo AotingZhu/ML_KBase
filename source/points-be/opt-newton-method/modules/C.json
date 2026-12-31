@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-question",
+      "source": "对一个无约束的光滑最小化问题，怎样用当前的斜率和曲率预测下一步？",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-model",
+      "file": "model.tex",
+      "display": "model"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-local",
+      "source": "f 为要最小化的标量函数，在 p 维实参数 wₜ 附近二阶连续可微。t 是迭代编号，s 是待选的 p 维列增量，gₜ＝∇f(wₜ) 是列梯度，Hₜ＝∇²f(wₜ) 是 p×p 对称海森矩阵。转置使两项乘积均为标量。qₜ 是局部二次模型，近似只针对小增量，二次目标时精确成立。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-step",
+      "file": "step.tex",
+      "display": "step"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-solve",
+      "source": "对 s 求模型梯度并置零得到线性方程。Hₜ 可逆时解唯一，正定且 gₜ 非零时有 gₜᵀsₜ＝−sₜᵀHₜsₜ<0，因此是下降方向。αₜ 是步长因子，1 表示完整牛顿步。求解线性方程无需显式求逆。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-bowl",
+      "file": "bowl.tex",
+      "display": "bowl"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-axes",
+      "source": "取 w₀＝(4, 1)ᵀ，x 和 y 是其两个坐标。海森矩阵的非对角元为零，因此两个方程分别是第一分量等于 −4、第二分量的 4 倍等于 −4。取 α₀＝1 后，目标从 10 降至 0。",
+      "marks": []
+    }
+  ]
+}

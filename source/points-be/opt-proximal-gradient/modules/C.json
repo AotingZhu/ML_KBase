@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-question",
+      "source": "对光滑与非光滑两部分相加的目标，怎样把一次梯度计算变成可执行的完整更新？",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-forward",
+      "file": "forward.tex",
+      "display": "forward"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-conditions",
+      "source": "w 为 p 维实参数列向量，t 从 0 计步，zₜ 为同维暂定点。设 f 可微且凸，梯度变化的欧氏长度至多是参数变化长度的 L 倍，L>0。r 为闭凸函数，至少在一点取有限值，从不取负无穷，且近端运算容易求解，可以不可微。假定最优解存在，固定 0<η≤1/L 是常用的保守步长选择。本例没有额外约束。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-prox",
+      "file": "prox.tex",
+      "display": "prox"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-distance",
+      "source": "u 是本次子问题中待选的 p 维列向量，zₜ 固定。双竖线的平方表示各分量偏差的平方和。arg min 在此表示唯一最小化点，唯一性来自严格凸的二次距离项与凸的 r 相加。将 f 在当前位置的一阶近似加上步长控制的二次项，配方后得到这个以 zₜ 为中心的子问题。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-threshold",
+      "file": "threshold.tex",
+      "display": "threshold"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "固定 λ≥0，j 遍历 p 个坐标，zₜ,ⱼ 表示暂定点第 j 项。sign 取正负号且在零处为零，max 取较大者。p＝1、f(w)＝(w−0.6)²/2、L＝1、λ＝1、η＝0.5 时，阈值为 0.5。从 2 依次更新到 0.8、0.2、0。固定点满足 (wₜ−wₜ₊₁)/η＝0，这里即使 f 的导数非零也能成立。",
+      "marks": []
+    }
+  ]
+}

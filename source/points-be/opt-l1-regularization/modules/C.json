@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-question",
+      "source": "怎样判定一个回归系数可以精确为零？先把拟合和惩罚放进同一个最小化问题。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-penalty",
+      "file": "penalty.tex",
+      "display": "penalty"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-terms",
+      "source": "w 是待估的 p 维实列向量，wⱼ 是第 j 个特征的系数，j 从 1 到 p。此处没有额外约束，截距若有则另行处理。f 是固定训练数据上的可微凸损失，λ≥0 是预先给定的强度，绝对值之和称为 L1 范数。F 是标量总目标。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-balance",
+      "file": "balance.tex",
+      "display": "balance"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-slopes",
+      "source": "星号表示最优解，∂ⱼ 是固定其他坐标时的偏导数。sign 给出非零数的正负号，值为 +1 或 −1。零点的绝对值没有普通导数，左右斜率允许一个区间。对这里的凸问题，所有坐标同时满足相应条件就足以判定最优。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-soft",
+      "file": "soft.tex",
+      "display": "soft"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-dials",
+      "source": "这里 z 是固定的 p 维理想位置，二次损失各坐标独立且曲率均为 1。约定 sign(0)＝0，max 取较大者。p＝2、z＝(3, 0.6)ᵀ 时，λ＝1 得 (2, 0)ᵀ，λ＝0.5 得 (2.5, 0.1)ᵀ。上标 T 表示转置。这个逐坐标解叫软阈值，恰在阈值上也取零。",
+      "marks": []
+    }
+  ]
+}

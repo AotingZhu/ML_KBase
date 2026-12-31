@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-question",
+      "source": "采用把负梯度直接加入速度的动量约定。怎样从速度算出参数位移？",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-velocity",
+      "file": "velocity.tex",
+      "display": "velocity"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-state",
+      "source": "f 是可微标量目标，w 为 p 维实参数列向量，没有其他约束。t 从 0 计步，w₀ 给定。速度 vₜ 和梯度 ∇f(wₜ) 与 w 同维。固定 0≤β<1 及学习率 η>0。这里速度还未乘学习率，负号已包含在速度更新中。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-history",
+      "file": "history.tex",
+      "display": "history"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-weights",
+      "source": "dₖ 表示第 k 次测到的负梯度，最近一项权重为 1，每往前追溯一步再乘 β。若 dₖ 恒为同一向量 d，权重和是首项为 1、公比为 β、共 t＋1 项的等比数列之和，极限为 1/(1−β)。这条结论描述固定输入，不能据此断言目标一定收敛。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-arrows",
+      "file": "arrows.tex",
+      "display": "arrows"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "取 p＝2，第一坐标朝前为正，第二坐标朝右为正，T 表示转置。依次输入 d₀、d₁、d₂ 为 (1, 2)ᵀ、(1, −2)ᵀ、(−0.5, 0)ᵀ，β＝0.5，η＝0.1。第三步实际位移为 (0.025, −0.05)ᵀ，前向分量与当次负梯度的前向分量异号。",
+      "marks": []
+    }
+  ]
+}
