@@ -28,19 +28,19 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-indicator",
+      "anchor": "formula-indicator",
       "file": "indicator.tex",
       "display": "indicator"
     },
     {
       "kind": "latex",
-      "anchor": "c-median",
+      "anchor": "formula-median",
       "file": "median.tex",
       "display": "median"
     },
     {
       "kind": "latex",
-      "anchor": "c-impute",
+      "anchor": "formula-impute",
       "file": "impute.tex",
       "display": "impute"
     }
