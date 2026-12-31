@@ -1,0 +1,48 @@
+{
+  "id": "ml-missing-imputation",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-notation",
+      "source": "X_{ij} 表示第 i 个样本的第 j 个特征，r_{ij}=1 表示观测到，r_{ij}=0 表示缺失。填补器只在训练数据中估计统计量。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-median",
+      "source": "对数值特征 j，训练集观测值集合为 {X_{ij}:r_{ij}=1}，中位数 q_j=median{X_{ij}:r_{ij}=1}。观测值原样保留，缺失值替换为 q_j。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-indicator",
+      "source": "缺失指示变量 M_{ij}=1−r_{ij}。常见输入同时包含填补后的 X'_{ij} 和 M_{ij}，模型既看到替代数值，也知道原位置是否缺失。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-leakage",
+      "source": "若先合并训练、验证、测试计算 q_j，评价数据分布就参与了训练前处理。正确流程是在训练折拟合 q_j，再对对应验证折应用同一个 q_j。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-indicator",
+      "file": "indicator.tex",
+      "display": "indicator"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-median",
+      "file": "median.tex",
+      "display": "median"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-impute",
+      "file": "impute.tex",
+      "display": "impute"
+    }
+  ]
+}
