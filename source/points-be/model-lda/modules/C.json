@@ -1,0 +1,42 @@
+{
+  "id": "model-lda",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "formula-moments",
+      "file": "moments.tex",
+      "display": "moments"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-moments",
+      "source": "设 n>2 个独立样本中两类均出现，标签 yᵢ 为 0（甲）或 1（乙），nₖ 是类 k 的样本数。xᵢ 为 d 维实列向量，帽号表示由数据得到的估计值。转置记为 ⊤，列乘行产生 d×d 外积。此处合并两组类内残差，用 n−2 个自由度估计共享总体协方差 Σ。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-axis",
+      "file": "axis.tex",
+      "display": "axis"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-axis",
+      "source": "固定上述估计量。若协方差估计正定且两中心不同，在非零 d 维方向 v 中最大化投影分离比 J，可取 w 或它的任意非零倍数。这里固定由甲指向乙的打分尺度，逆矩阵作用于均值差。两中心为 (0,0)、(4,2)，对角方差为 16、1 时，w 的分量为 0.25、2。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-odds",
+      "file": "odds.tex",
+      "display": "odds"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-odds",
+      "source": "在共享协方差的高斯模型下，Y 是新样本类别，x 是其 d 维读数。π₀、π₁ 为正且和为 1 的先验，可取训练类频率。左侧是代入估计参数后的后验几率的自然对数。等错判代价下正值选乙，负值选甲，零为平局。等先验时 x=(4,0.5) 得 2−2.5=−0.5。",
+      "marks": []
+    }
+  ]
+}

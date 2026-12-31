@@ -1,0 +1,42 @@
+{
+  "id": "model-multiclass-strategy",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "formula-rest",
+      "file": "rest.tex",
+      "display": "rest"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-rest",
+      "source": "设 n 张工单，每张有 d 维实特征和一个标签 yᵢ，i 从 1 到 n，类别编号 1 至 K，K 至少为 2。指示函数在标签等于 k 时取 1，否则取 0。以全部样本训练 K 个二分类器，sₖ(x) 是第 k 个分类器对新特征 x 的实分数。最大者为候选预测 ŷ，比较要求分数方向一致、尺度可比。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-pairs",
+      "file": "pairs.tex",
+      "display": "pairs"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-pairs",
+      "source": "每对不同类别只取一次，故一共 M 个模型。h 的下标 a、b 表示只用这两类训练，输出是 a 或 b。Vₖ 是类 k 得到的整数票数。每场恰好一票，总票数为 M，最高票者入选。K=4 时，若六场按 12、13、14、23、24、34 排列，胜者依次为 1、1、4、2、2、3，得到 (2,2,1,1)。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-cost",
+      "file": "cost.tex",
+      "display": "cost"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-cost",
+      "source": "nₖ 表示第 k 类训练样本数，每类均有样本。遍历所有无序类别对，每个样本进入含自身类别的 K−1 场。这里计算的是一次构建各训练集时累计的样本出现次数。OvR 相应为 Kn。实际耗时还受优化迭代、特征维度和并行方式影响。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "model-logistic-likelihood",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "formula-bernoulli",
+      "file": "bernoulli.tex",
+      "display": "bernoulli"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-bernoulli",
+      "source": "第 i 个输入 xᵢ 与权重 w 均为 d 维实列向量，⊤ 表示转置，b 是实截距，zᵢ 为标量分数。给定输入，随机标签 Yᵢ 取 1 的条件概率为 pᵢ，有限分数下它在 0 与 1 之间。观测 yᵢ 为 1 时留下 pᵢ，为 0 时留下 1−pᵢ。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-likelihood",
+      "file": "likelihood.tex",
+      "display": "likelihood"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-likelihood",
+      "source": "给定全部特征，n 个样本的标签按各自的伯努利模型条件独立。连乘号覆盖样本 1 至 n。固定已观测数据后，L 是参数的函数，无须在参数空间上归一。单特征 x 依次为 0、1、2，标签为 0、1、0，取 b=−w，w=ln 4 得 0.08，w=ln 1.5 得 0.12。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-loglik",
+      "file": "loglik.tex",
+      "display": "loglik"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-loglik",
+      "source": "log 为自然对数。将概率代入后，每个样本贡献真实标签的对数概率。n 为固定正整数，优化变量为实截距和 d 维权重，等式比较无惩罚的最优解集合。完全分离时集合可能为空。计算大分数时，可将对数项改写为 max(zᵢ,0)+log(1+exp(−|zᵢ|)) 以避免指数溢出。",
+      "marks": []
+    }
+  ]
+}

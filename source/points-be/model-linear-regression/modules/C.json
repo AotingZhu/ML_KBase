@@ -1,0 +1,42 @@
+{
+  "id": "model-linear-regression",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "formula-mean",
+      "file": "mean.tex",
+      "display": "mean"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-mean",
+      "source": "Y 是随机耗时，x 是给定的 d 维实特征列向量，w 是 d 维总体系数，⊤ 表示转置，b 是标量截距。误差 ε 在给定特征时均值为零，故条件期望是线性函数。样本残差用拟合值计算，通常不同于不可观测的总体误差。求最小二乘解无需正态假设。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-sse",
+      "file": "sse.tex",
+      "display": "sse"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-sse",
+      "source": "固定 n 个样本的输入 xᵢ 与观测响应 yᵢ。括号中是候选残差，arg min 给出使平方和最小的参数组合，帽号表示拟合结果。含常数列的设计矩阵列满秩时解唯一。预测值 ŷ(x) 为标量，目标中没有正则化项。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-slope",
+      "file": "slope.tex",
+      "display": "slope"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-slope",
+      "source": "仅限一个输入、含截距且 xᵢ 不全相同。横线表示各列的样本平均数。对 (1,4)、(2,5)、(3,9)，分子 5，分母 2，得到每公里 2.5 分钟和截距 1 分钟。拟合值为 3.5、6、8.5，平方和为 1.5，2.4 公里处预测为 7 分钟。",
+      "marks": []
+    }
+  ]
+}

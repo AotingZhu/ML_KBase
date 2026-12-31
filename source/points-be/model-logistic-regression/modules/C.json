@@ -1,0 +1,42 @@
+{
+  "id": "model-logistic-regression",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "formula-logit",
+      "file": "logit.tex",
+      "display": "logit"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-logit",
+      "source": "随机标签 Y 取 0 或 1，p(x) 为给定 d 维实列向量 x 的正类条件概率。模型假设其对数几率为线性分数 z。b 是实截距，w 是 d 维实权重，⊤ 表示转置。其他特征固定时，第 j 项增加一单位，几率乘以 exp(wⱼ)，j 从 1 到 d。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-sigmoid",
+      "file": "sigmoid.tex",
+      "display": "sigmoid"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-sigmoid",
+      "source": "σ 为对数几率的逆变换，将任一有限实分数映入开区间 (0,1)。帽号表示由样本拟合。单特征时取拟合截距 −ln 4、权重 ln 4，x=0、1、2、3 的估计概率依次为 1/5、1/2、4/5、16/17，最后一个是外推。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-fit",
+      "file": "fit.tex",
+      "display": "fit"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-fit",
+      "source": "固定 n 个独立样本的特征 xᵢ 和观测标签 yᵢ。pᵢ 是候选参数下的正类概率，log 为自然对数。此处在全部实截距和权重中最大化无惩罚的伯努利对数似然，假定有限解存在。例中 n=30、d=1，每组 10 件，破损数为 2、5、8。分类阈值由决策环节另定。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "model-probability-threshold",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "formula-rule",
+      "file": "rule.tex",
+      "display": "rule"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-rule",
+      "source": "第 i 件的特征为 xᵢ，随机标签 Yᵢ 取 1 表示破损，0 表示完好。固定模型给出条件概率估计 pᵢ。指示函数在括号成立时取 1（复检），否则取 0（放行）。t 是决策参数。取 t=0.40 时 pᵢ=0.40 的样本也入选。同分样本同时跨过门槛。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-observed",
+      "file": "observed.tex",
+      "display": "observed"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-observed",
+      "source": "yᵢ 为观测到的二元真值，n 是验证样本数。误报代价 C_FP 和漏检代价 C_FN 固定为正，正确决定代价为零。可在候选阈值中选总损失最小者。六个概率按 0.90、0.70、0.55、0.40、0.25、0.10 排列，真值为 1、0、1、1、0、0。两代价取 1、3 时，阈值 0.50、0.40、0.25 的总损失为 4、1、2。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-risk",
+      "file": "risk.tex",
+      "display": "risk"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-risk",
+      "source": "这里 p 表示真实正类条件概率，或以校准可靠的风险估计代入。R₁、R₀ 分别为复检和放行的条件期望损失。假定各件可独立决策、没有容量限制、代价对所有包裹一致。等损失时约定复检。误报代价 1、漏检代价 3 得阈值 1/4，在上述设定下，只有两种错误代价相等时，这个临界值才是 1/2。",
+      "marks": []
+    }
+  ]
+}
