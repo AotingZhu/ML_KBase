@@ -28,19 +28,19 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-risk",
+      "anchor": "formula-risk",
       "file": "risk.tex",
       "display": "risk"
     },
     {
       "kind": "latex",
-      "anchor": "c-empirical-risk",
+      "anchor": "formula-empirical-risk",
       "file": "empirical-risk.tex",
       "display": "empirical-risk"
     },
     {
       "kind": "latex",
-      "anchor": "c-gap",
+      "anchor": "formula-gap",
       "file": "gap.tex",
       "display": "gap"
     }
