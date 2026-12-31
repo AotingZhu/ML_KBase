@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "α≥0 是复杂度惩罚，增大 α 更偏好简单树。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "cost.tex",
+      "display": "cost"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "effective-alpha.tex",
+      "display": "effective-alpha"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "有效 α 可由叶化损失与子树损失差除以减少的叶数得到。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "固定树后才计算一次测试指标。",
+      "marks": []
+    }
+  ]
+}

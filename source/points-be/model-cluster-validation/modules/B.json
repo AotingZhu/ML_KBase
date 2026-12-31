@@ -1,0 +1,24 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-1",
+      "source": "内部指标只用特征与簇分配，外部指标需要真实标签，指标应对簇编号置换不敏感。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-2",
+      "source": "轮廓系数 s=(b-a)/max(a,b)，约在 -1 到 1，负值提示可能错分。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-3",
+      "source": "比较不同 k 时固定预处理和距离，有标签时可另报 ARI。",
+      "marks": []
+    }
+  ]
+}

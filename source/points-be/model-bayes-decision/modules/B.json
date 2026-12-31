@@ -1,0 +1,24 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-1",
+      "source": "状态 θ、行动 a、损失 L(a,θ)，后验风险 R(a|x)=E[L(a,θ)|x]，规则取风险最小行动。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-2",
+      "source": "0-1 损失下规则是 MAP，非对称损失下不能直接用 MAP。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-3",
+      "source": "后验由似然、先验和证据通过 Bayes 公式得到，三者职责不同。",
+      "marks": []
+    }
+  ]
+}

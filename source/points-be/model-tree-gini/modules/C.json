@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "p_{k|t}≥0 且 Σp_{k|t}=1。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "gini.tex",
+      "display": "gini"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "decrease.tex",
+      "display": "decrease"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "二分类时 G=2p(1-p)，最大值在 p=1/2。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "父节点固定时可直接比较加权子节点基尼的最小值。",
+      "marks": []
+    }
+  ]
+}

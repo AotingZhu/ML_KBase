@@ -1,0 +1,24 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-1",
+      "source": "熵 H(t)=-Σp_{k|t}log₂p_{k|t}，纯节点为零，类别均匀时较高。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-2",
+      "source": "候选划分产生 t_j，训练选择 Gain 最大的规则，并受深度和叶样本数等条件约束。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-3",
+      "source": "取值很多的特征可能制造许多小节点而偏获高增益，需要复杂度限制。",
+      "marks": []
+    }
+  ]
+}

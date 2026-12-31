@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "p_{k|t}=N_{tk}/N_t，约定 0log0=0。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "entropy.tex",
+      "display": "entropy"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "gain.tex",
+      "display": "gain"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "加权残余熵的权重是 N_{tj}/N_t，子节点不等大时不能等权平均。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "对数底数改变单位，不改变同一候选集合的排序。",
+      "marks": []
+    }
+  ]
+}

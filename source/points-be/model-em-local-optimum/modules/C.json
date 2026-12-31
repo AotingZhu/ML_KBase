@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "ℓ(θ)=Σlog(Σπ_kf_k)，通常不是凸函数。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "like.tex",
+      "display": "like"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "select.tex",
+      "display": "select"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "R 次运行按最终 ℓ 选择候选，要求同一数据和停止规则。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "检查协方差最小特征值、最小权重和每轮增量。",
+      "marks": []
+    }
+  ]
+}

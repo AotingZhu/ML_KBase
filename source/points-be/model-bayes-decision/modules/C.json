@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "p(θ|x)=p(x|θ)π(θ)/p(x)，离散状态后验和为 1。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "posterior.tex",
+      "display": "posterior"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "risk.tex",
+      "display": "risk"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "后验风险是损失与后验概率逐项乘积之和。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "δ*(x)=argmin_a R(a|x)，阈值由后验、先验和损失比共同决定。",
+      "marks": []
+    }
+  ]
+}

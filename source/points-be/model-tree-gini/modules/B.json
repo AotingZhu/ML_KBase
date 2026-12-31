@@ -1,0 +1,24 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-1",
+      "source": "G(t)=1-Σp_{k|t}²，等于两次独立抽样得到不同标签的概率。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-2",
+      "source": "CART 比较父节点基尼减去加权子节点基尼，选择下降最大的二叉规则。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-3",
+      "source": "基尼和熵常给出相近划分，基尼没有对数，数值尺度不同。",
+      "marks": []
+    }
+  ]
+}

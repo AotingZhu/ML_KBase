@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "经验风险是训练平均损失，泛化风险是总体期望损失，过拟合常见于前者低而后者高。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "risk.tex",
+      "display": "risk"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "cost.tex",
+      "display": "cost"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "以叶数 |T| 衡量复杂度，R_α(T)=R_emp(T)+α|T|。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "K 折交叉验证平均各折验证损失。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-1",
+      "source": "x 可见，z 是隐藏成分身份，γ_ik=P(z_i=k|x_i,θ_old) 是责任度。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-2",
+      "source": "M 步最大化责任度加权完整数据对数似然，高斯混合均值是加权平均，权重是平均责任度。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-3",
+      "source": "重复至似然增量或参数变化足够小，并设最大迭代次数。",
+      "marks": []
+    }
+  ]
+}

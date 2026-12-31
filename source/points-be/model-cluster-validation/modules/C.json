@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "a(i) 排除自身，单样本簇需按实现约定处理。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "silhouette.tex",
+      "display": "silhouette"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "means.tex",
+      "display": "means"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "a=b=0 时不能直接除零，整体评分常取样本平均。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "ARI 按样本对同簇关系计数并校正随机一致性。",
+      "marks": []
+    }
+  ]
+}

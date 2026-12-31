@@ -1,0 +1,24 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-1",
+      "source": "对任意 q(z)，观测对数似然等于下界加 KL 散度，KL 非负。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-2",
+      "source": "E 步取当前后验使旧参数处 KL 为零，M 步让下界不下降，于是新似然不低于旧似然。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-3",
+      "source": "广义 EM 只需让 Q 不下降，数值实现可用 log-sum-exp 和误差容忍。",
+      "marks": []
+    }
+  ]
+}

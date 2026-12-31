@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "x_i∈R^d 是特征，y_i∈{-1,+1} 是标签，w、b 是参数，ξ_i 是松弛量。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "margin.tex",
+      "display": "margin"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "soft-margin.tex",
+      "display": "soft-margin"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "总间隔宽度为 2/||w||，点到决策面的距离为 |wᵀx_i+b|/||w||。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "ξ=0 在正确间隔外，0<ξ<1 进入间隔，ξ>1 被误分。",
+      "marks": []
+    }
+  ]
+}

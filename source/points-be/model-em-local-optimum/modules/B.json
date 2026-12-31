@@ -1,0 +1,24 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-1",
+      "source": "局部最优只表示邻域内不能改善。EM 单调性不等于全局最优。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-2",
+      "source": "混合模型似然通常非凸，成分交换产生等价解，协方差趋零还可能退化。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-3",
+      "source": "用多次初始化、k-means 初值、协方差下限和随机种子记录筛选候选。",
+      "marks": []
+    }
+  ]
+}

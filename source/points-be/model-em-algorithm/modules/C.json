@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "π_k 是混合权重，f_k 是成分密度，责任度对 k 求和为 1。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "responsibility.tex",
+      "display": "responsibility"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "updates.tex",
+      "display": "updates"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "N_k=Σγ_ik，μ_k=Σγ_ikx_i/N_k，π_k=N_k/n。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "ℓ(θ)=Σlog(Σπ_kf_k)，协方差计算需避免奇异。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "log p(x|θ)=F(q,θ)+KL(q||p(z|x,θ))，F 是下界。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "bound.tex",
+      "display": "bound"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "monotone.tex",
+      "display": "monotone"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "q=p(z|x,θ_old) 时旧参数处 KL=0，若 F 新值不降则似然不降。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "以似然增量或参数增量小于 ε 且未超最大迭代次数时停止。",
+      "marks": []
+    }
+  ]
+}
