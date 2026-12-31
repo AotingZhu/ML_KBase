@@ -1,0 +1,49 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-sample",
+      "source": "设 n 个可比的实数观测按升序记为 x₍₁₎ 到 x₍ₙ₎。本例 n 为 7，中心值是第 4 个数。去掉中心值后，分别用前三个和后三个数的中位数作下、上四分位数 Q₁、Q₃。不同分位数算法在小样本上可能给出不同界限。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-fences",
+      "file": "fences.tex",
+      "display": "fences"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-range",
+      "source": "D 是四分位距，L、U 是下、上围栏，均与观测同单位。小于 L 或大于 U 才标记。取 Q₁=11、Q₃=15 得 D=4、L=5、U=21。系数 1.5 是经验选择，不能据此给出记录出错的概率。若 D 为 0，两界重合，要核查大量重复值及测量精度。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-center",
+      "file": "center.tex",
+      "display": "center"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-change",
+      "source": "xᵢ 是第 i 个观测，横线表示样本均值，new 标记仅把 16 换成 90 后的样本。原均值为 13，新均值是 165/7。中位数仅由顺序中间的位置确定，替换前后第 4 项都为 13。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-loss",
+      "file": "loss.tex",
+      "display": "loss"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-opt",
+      "source": "固定样本，只改变统一预测值 a。arg min 表示使总损失最小的取值集合，竖线表示绝对值。右式按奇数 n 写出，偶数时两个中心次序统计量之间的闭区间都是解。这两个答案是样本上的最优常数，对未来总体的解释还依赖样本代表性。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

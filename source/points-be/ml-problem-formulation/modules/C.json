@@ -1,0 +1,49 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-unit",
+      "source": "每天有 n 件候选包裹。第 i 件的输入 xᵢ 是决策时可见的 p 维实特征向量，p 是编码后的特征数。固定一种处理方式 a，取 0 表示沿用普通包装，取 1 表示额外加固。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-risk",
+      "file": "risk.tex",
+      "display": "risk"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-outcome",
+      "source": "T(a) 是在处理方式 a 下从决策时刻起到首次破损的小时数，未发生时可取正无穷。指示函数在事件成立时为 1，否则为 0。Y(a) 是潜在二元结局，X 是随机输入向量，x 为其取值。带下标的 pₐ 是条件风险函数，区别于维数 p。每件实际只观察所选处理下的结局，缺失随访不能直接记作未破损。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-value",
+      "file": "value.tex",
+      "display": "value"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-benefit",
+      "source": "Lᵢ 是这件一旦破损的固定损失金额，cᵢ 是加固成本，vᵢ 是预期净收益。两种策略损失差按同一货币计量。若 Lᵢ 均为 100 元，cᵢ 均为 2 元，甲的期望收益是 100×(0.80−0.75)−2=3 元，乙为 100×(0.40−0.10)−2=28 元。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-choice",
+      "file": "choice.tex",
+      "display": "choice"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-limit",
+      "source": "z 是 n 维决策向量，zᵢ 为 1 表示选中第 i 件。固定收益估计和整数名额 k，例中 n=100、k=10。若每件只占一个名额、各件处理互不影响、收益可相加，按正净收益从高到低选至多 k 件即可。若加固使每件风险都乘以同一个小于 1 的非负常数且损失和成本相同，风险排序就会给出同一收益次序。真实决策要用估计值并检验这些假设。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

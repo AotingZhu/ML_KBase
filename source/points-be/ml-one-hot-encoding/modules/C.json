@@ -1,0 +1,49 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-field",
+      "source": "设一个无序字段的已知类别为互不相同的 c₁ 到 c_K，K 是正整数。对取值为 c 的一条记录，如何表示每盏灯的状态？",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-indicator",
+      "file": "indicator.tex",
+      "display": "indicator"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-entry",
+      "source": "e(c) 是 K 维列向量，下标 j 指第 j 个位置。指示函数在花括号内条件成立时取 1，否则取 0。求和等于 1 的前提是 c 属于这 K 类且只能选一类。按自提、快递、专车排序时，快递给出第二个标准基向量。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-matrix",
+      "file": "matrix.tex",
+      "display": "matrix"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-shape",
+      "source": "n 是样本数，i 从 1 到 n，括号上标标记样本。矩阵 X 有 n 行、K 列，每行是一个编码向量的转置。这里带维度下标的粗体 1 表示全 1 列向量。右乘 K 维全 1 向量会把每行的元素加起来，得到与截距列相同的 n 维向量。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-score",
+      "file": "score.tex",
+      "display": "score"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-select",
+      "source": "只考虑这个字段，b 是实数截距，w 是 K 维实系数向量，预测运费 ŷᵢ 是标量。第 k 类只留下第 k 项。给 b 加任意常数，再给所有系数减去同一常数，预测值完全不变。固定 b 为 0 或固定基准系数为 0 可消除这一个冗余。例如 b 取 0、w 取 (0,6,20) 时，快递的预测为 6 元。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

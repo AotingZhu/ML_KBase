@@ -1,0 +1,37 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-table",
+      "source": "对固定阈值的二分类结果，实际破损且报为破损的件数记 TP，完好却报警的件数记 FP，破损却未报警的件数记 FN，完好且未报警的件数记 TN。四者是非负整数，和为总样本数。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-rates",
+      "file": "rates.tex",
+      "display": "rates"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-interpret",
+      "source": "P 为精确率，分母为报警总数。R 为召回率，分母为实际正例数。它们分别用样本比例估计“报警条件下确有破损”和“确有破损条件下报警”的条件概率。两者都要求相应分母为正。没有报警时 P 无定义，没有正例时 R 无定义。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-fone",
+      "file": "fone.tex",
+      "display": "fone"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-harmonic",
+      "source": "第一种写法要求 P、R 已定义且和为正。当二者都为正时，它等于二者倒数平均值的倒数。下标 1 表示精确率与召回率在这里权重相同。第二种写法消去了比例的分母，也能处理没有命中但有误报或漏报的情形，此时 F1 为 0。若 TP、FP、FN 全为 0，要声明未定义值的报告规则。以 (TP,FP,FN,TN) 计，(2,1,1,2) 得 2/3，(3,2,0,1) 得 3/4，均在 0 到 1 之间。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

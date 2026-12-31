@@ -1,0 +1,49 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-classes",
+      "source": "设预先给定 J 个非空有限分类器集合 H₁ 到 H_J，逐层嵌套。层号 j 取 1 到 J，第 j 层 Hⱼ 有 Mⱼ 条规则，每条规则 f 将输入映射为 0 或 1。训练集含 n 个来自同一总体的独立样本 (xᵢ,yᵢ)，标签为 0 或 1。以下采用一个单侧有限类上界。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-risk",
+      "file": "risk.tex",
+      "display": "risk"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-errors",
+      "source": "指示函数在第 i 件判错时取 1，判对取 0。左式是观察到的训练错率。右式是固定 f 对来自同一总体的新样本 (X,Y) 判错的概率。训练中从第 j 层选取使左式最小的一条规则，记为 fⱼ。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-bound",
+      "file": "bound.tex",
+      "display": "bound"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-prob",
+      "source": "取严格介于 0 和 1 之间的失败概率 δ，ln 为自然对数。把 δ 均分给 J 层，再均分给每层的 Mⱼ 条规则，使用单侧 Hoeffding 不等式和并集界，可得以至少 1−δ 的概率，上式对所有层、所有候选同时成立。概率针对训练集的重复抽样。不同规则的错误无需相互独立。若右端超过 1，上界就没有比概率本身的范围提供更多信息。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-select",
+      "file": "select.tex",
+      "display": "select"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-calc",
+      "source": "固定样本、层级和 δ，优化变量为整数层号 j。arg min 给出使括号内数值最小的层号集合，取其中一个 j*，输出该层已选出的分类器。例中 n=1000、J=3、δ=0.05，第二层 M₂=1000，余量为 √(ln(60000)/2000)≈0.0742，故上界约为 0.1742。层内候选若根据同一批标签临时构造，不能直接把筛选后的少数规则当成事先固定的有限类。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

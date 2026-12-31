@@ -1,0 +1,49 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-data",
+      "source": "令 X 为 n 行 p 列的实数训练矩阵，n 是正的样本数，p 是特征数。Xᵢⱼ 是第 i 个样本第 j 列的数值。下式固定一列 j，从第 1 行算到第 n 行。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-scale",
+      "file": "scale.tex",
+      "display": "scale"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-units",
+      "source": "μⱼ 是训练列均值，sⱼ 是列内偏差平方平均后的非负平方根，两者均由训练样本计算，同原列单位。这里以 n 为分母，改用 n−1 时须有 n 大于 1，所得尺度也不同。若训练行是 (8,900)、(8,1100)、(12,900)、(12,1100)，两列均值为 10 和 1000，标准差为 2 和 100。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-zscore",
+      "file": "zscore.tex",
+      "display": "zscore"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-vector",
+      "source": "x 是按训练列顺序排列的 p 维输入，zⱼ 是第 j 列无量纲的新坐标。重量 1050 克对应 (1050−1000)/100=0.5。若某列恒定，sⱼ 为零，可删除该列，或约定用 1 作除数并保留中心化。这种约定下训练列全为 0，方差也为 0。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-distance",
+      "file": "distance.tex",
+      "display": "distance"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-near",
+      "source": "u 是另一条 p 维记录，二者共用相同的训练统计量，所有保留列的尺度均为正。左式表示变换后的欧氏距离平方。对查询点 (10,1000)，甲、乙对应的平方距离分别为 16/4=4 和 2500/10000=0.25。若某列单位换算使数值乘以相同正常数，该列分子、分母同乘它的平方，比值不变。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

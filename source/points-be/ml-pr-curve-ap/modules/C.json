@@ -1,0 +1,49 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-data",
+      "source": "设有 n 个带真值的样本，标签 yᵢ 为 1 表示破损、0 表示完好，实数分数 sᵢ 越大越可能破损。把不同分数按严格降序记作 t₁ 到 tₘ。同分样本共用一个阈值。至少有一个正例。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-counts",
+      "file": "counts.tex",
+      "display": "counts"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-sets",
+      "source": "N₊ 是正例总数，Kⱼ 是第 j 步名单长度，Hⱼ 是其中的正例数。指示函数在条件满足时为 1，否则为 0。下标 i 遍历样本，j 从 1 到 m 遍历阈值。所有 Kⱼ 都大于 0。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-pr",
+      "file": "pr.tex",
+      "display": "pr"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-axes",
+      "source": "Pⱼ 为精确率，Rⱼ 为召回率，均是这批样本上的比例。空名单的召回率记为 0，精确率没有定义。若绘图补上 (0,1)，该点只作约定的起点。例中从高分到低分的真值为 1、0、1、0、1、0，第 3 步有 H₃=2、K₃=3、N₊=3。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-ap",
+      "file": "ap.tex",
+      "display": "ap"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-area",
+      "source": "求和对每段新增召回宽度乘以该步精确率，宽度总和为 1。右侧数值只对应这 6 件包裹。若同一步加入两个正例，宽度就是 2/N₊。用直线连接相邻点再算梯形面积会为区间内的精确率作另一种假设，通常与此处 AP 不同。没有正例时，这一定义不适用。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

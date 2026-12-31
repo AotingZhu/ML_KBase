@@ -1,0 +1,49 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-target",
+      "source": "令 Y 是取值 0 或 1 的随机标签，1 表示破损。固定模型对随机输入 X 输出概率 Q，取值在 0 到 1 之间。校准条件约束的是目标总体中的条件均值。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-condition",
+      "file": "condition.tex",
+      "display": "condition"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-event",
+      "source": "左边的条件期望对二元标签就是事件发生的条件概率。a.s. 表示几乎处处成立，右式对 Q 分布下几乎所有 q 成立。连续输出时不能靠数恰好等于某一点的样本来估计这条关系。即使成立，也无法据此断言每一个更细的子群都校准。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-bin",
+      "file": "bin.tex",
+      "display": "bin"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-estimate",
+      "source": "B 是按预测值分箱后落在某一箱内的样本下标集合，n_B 是其中的样本数且须大于 0。qᵢ 和 yᵢ 分别是第 i 件的预测概率和实际标签。左式为横坐标，右式为纵坐标。高分箱的纵坐标减横坐标是 60/100−0.8=−0.2，表示样本中低了 20 个百分点。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-brier",
+      "file": "brier.tex",
+      "display": "brier"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-score",
+      "source": "BS 为二分类 Brier 分数，n 是评价集的总件数，按正类概率计算，越小越好。高分组单独计算为 (60×0.2²+40×0.8²)/100=0.28。若在这组上全报 0.6，结果为 0.24。这只是原数据上的回算。该分数还受样本中风险能否被区分等因素影响，不能把它的全部变化归于校准。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}
