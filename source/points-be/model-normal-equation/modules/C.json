@@ -1,0 +1,42 @@
+{
+  "id": "model-normal-equation",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "formula-objective",
+      "file": "objective.tex",
+      "display": "objective"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-objective",
+      "source": "固定 n 个响应组成的实列向量 y 和 n×p 实设计矩阵 X。若含截距且有 d 个输入特征，则 p=d+1，首列全为 1。第 i 行 Xᵢ,· 乘 p 维参数列 β 得第 i 个预测。r 是 n 维残差列，欧氏范数的平方就是所有残差平方和。这里没有约束或惩罚。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-normal",
+      "file": "normal.tex",
+      "display": "normal"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-normal",
+      "source": "⊤ 表示转置。最小二乘解 β̂ 使 p 个列方向上的内积都为零。左边系数矩阵形状 p×p，右侧为 p 维列。例中 X 两列为 (1,1,1) 与 (1,2,3)，y 为 (4,5,9)，n=3、p=2。解为 (1,2.5)ᵀ，残差平方和 1.5。列满秩才可唯一确定系数。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-change",
+      "file": "change.tex",
+      "display": "change"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-change",
+      "source": "设 β̂ 满足正规方程，h 为任意 p 维实参数增量，预测改变量 u=Xh。内积 r(β̂)ᵀXh 为零，故只增加非负的平方长度。若存在非零 h 使 Xh 为零，则有多组最优系数，但训练拟合值相同。",
+      "marks": []
+    }
+  ]
+}

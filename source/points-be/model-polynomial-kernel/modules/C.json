@@ -1,0 +1,42 @@
+{
+  "id": "model-polynomial-kernel",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "formula-poly",
+      "file": "poly.tex",
+      "display": "poly"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-poly",
+      "source": "x 和 z 为两条 d 维实输入列向量，⊤ 为转置，内积与核值均为标量。取正整数次数 q、正缩放 γ 和非负偏置 c，是保证此多项式核半正定的一组常用充分条件。三者为超参数。q=2、γ=1，x=(1,2)、z=(2,1) 时，c=1 得 25，c=0 得 16。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-map",
+      "file": "map.tex",
+      "display": "map"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-map",
+      "source": "限 d=2、q=2、γ=c=1。映射 φ 将两项输入变成六维列向量。常数贡献 1，一次项贡献两倍内积，平方与交叉项合成内积的平方。对示例两向量，六项贡献依次是 1、4、4、4、8、4。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-gram",
+      "file": "gram.tex",
+      "display": "gram"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-gram",
+      "source": "此式的下标 i、j 表示 n 个训练样本的编号，前式的下标表示特征分量。G 为 n×n 对称半正定矩阵。二分类核支持向量机中，S 是支持向量索引集，yᵢ 取 −1 或 1，αᵢ 是学得的非负对偶系数，b 是学得的截距，与核偏置 c 不同。新样本的实分数 f(x) 以零为界，平局另行约定。",
+      "marks": []
+    }
+  ]
+}

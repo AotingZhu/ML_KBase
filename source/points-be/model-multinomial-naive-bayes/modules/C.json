@@ -1,0 +1,42 @@
+{
+  "id": "model-multinomial-naive-bayes",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "formula-smooth",
+      "file": "smooth.tex",
+      "display": "smooth"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-smooth",
+      "source": "n 篇有标签文档中，xᵢⱼ 是第 i 篇第 j 个词的非负整数次数，i 从 1 到 n，j 从 1 到词表大小 d。Nₖⱼ 按类别 k 汇总词次。α>0 是指定的平滑超参数，分母遍历全部 d 种词。估计的类内词概率每行和为 1。两类计数 (5,1,1)、(1,5,1) 在 α=1 时得到 (0.6,0.2,0.2)、(0.2,0.6,0.2)。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-mass",
+      "file": "mass.tex",
+      "display": "mass"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-mass",
+      "source": "Y 为类别，M 为词数，X 为随机计数向量，x 是长度 m 下的观测计数。θₖⱼ 是给定类的词位概率，非负且行和为 1。阶乘比计算排列数，0!=1，零次幂按因子 1 处理。代入平滑估计，x=(2,1,0) 在两类下的概率质量分别为 3×0.6²×0.2=0.216 和 3×0.2²×0.6=0.072。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-score",
+      "file": "score.tex",
+      "display": "score"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-score",
+      "source": "对 K 个类别取给定长度下的正先验 πₖ，总和为 1。例中忽略长度携带的类别信息，采用等先验。sₖ 是去掉公共排列项的自然对数得分，最大者为预测候选。按全部类别归一化后，售后后验为 0.216/(0.216+0.072)=0.75。m 与训练文档数 n 含义不同。",
+      "marks": []
+    }
+  ]
+}

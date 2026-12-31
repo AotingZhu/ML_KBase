@@ -1,0 +1,42 @@
+{
+  "id": "model-naive-bayes",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "formula-bayes",
+      "file": "bayes.tex",
+      "display": "bayes"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-bayes",
+      "source": "随机类别 Y 取 K 个类别之一，πₖ 是其先验概率，和为 1。X 为 d 维二元随机向量，x 为实测状态。fₖ 是类内联合概率质量，分母为该观测的边缘概率，须大于零。左边是见到证据后类别的条件概率。该式本身无需特征独立。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-binary",
+      "file": "binary.tex",
+      "display": "binary"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-binary",
+      "source": "模型假定给定类别后各特征相互独立。第 j 项 xⱼ 为 1 时取出现概率，为 0 时取未出现概率，零次幂对应的因子取 1。连乘遍历 d 个特征。若只观测到部分特征且缺失可忽略，对未知状态求和后该项贡献为 1。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "formula-estimates",
+      "file": "estimates.tex",
+      "display": "estimates"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-estimates",
+      "source": "n 为训练样本数，nₖ 为标签 yᵢ 等于 k 的样本数，xᵢⱼ 是第 i 封邮件第 j 个指示值。帽号表示样本估计，α 是给两种状态各加的非负伪计数。例中 n=80、d=2、α=0，两类样本数为 20、60。两项都出现时推广得分为 0.25×0.8×0.6=0.12，普通为 0.75×0.2×0.3=0.045，归一化得推广概率 8/11。",
+      "marks": []
+    }
+  ]
+}
