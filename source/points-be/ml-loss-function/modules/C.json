@@ -1,0 +1,48 @@
+{
+  "id": "ml-loss-function",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-sample",
+      "source": "样本为 (x_i,y_i)，模型参数为 θ，预测为 ŷ_i=f_θ(x_i)。样本损失 ℓ_i(θ)=L(f_θ(x_i),y_i) 是关于 θ 的标量函数。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-empirical",
+      "source": "经验风险 J(θ)=(1/n)∑ℓ_i(θ)，优化变量是 θ，样本、标签和损失定义固定。加入正则化可写成 J_total=J+λΩ(θ)，λ≥0 是超参数。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-expectation",
+      "source": "总体风险 R(θ)=E[L(f_θ(X),Y)] 对未来样本分布取期望，训练时通常只能用 J 估计它。不同损失的量纲和数值范围可能不同，比较时必须说明损失和平均方式。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "两个样本损失为 1 和 3 时平均为 2。若第二个变为 9，平均为 5，说明损失定义改变大误差在整体目标中的权重。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-sample-loss",
+      "file": "sample-loss.tex",
+      "display": "sample-loss"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-empirical-risk",
+      "file": "empirical-risk.tex",
+      "display": "empirical-risk"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-regularized",
+      "file": "regularized.tex",
+      "display": "regularized"
+    }
+  ]
+}
