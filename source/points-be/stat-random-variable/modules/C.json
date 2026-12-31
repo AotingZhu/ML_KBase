@@ -10,7 +10,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-cdf",
+      "anchor": "c-cdf-formula",
       "source": "",
       "marks": [],
       "file": "cdf.tex",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-pmf-pdf",
+      "anchor": "c-pmf-pdf-formula",
       "source": "",
       "marks": [],
       "file": "pmf-pdf.tex",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-moments",
+      "anchor": "c-moments-formula",
       "source": "",
       "marks": [],
       "file": "moments.tex",
