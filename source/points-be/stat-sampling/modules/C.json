@@ -10,7 +10,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-mean",
+      "anchor": "c-mean-formula",
       "source": "",
       "marks": [],
       "file": "sample-mean.tex",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-se",
+      "anchor": "c-se-formula",
       "source": "",
       "marks": [],
       "file": "standard-error.tex",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-unbiased",
+      "anchor": "c-unbiased-formula",
       "source": "",
       "marks": [],
       "file": "unbiased.tex",
