@@ -1,0 +1,54 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-sampling",
+      "file": "sampling.tex",
+      "display": "sampling"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-sampling-note",
+      "source": "H₀为零假设，H₁为单侧备择。Xᵢ取1或0，表示第i轮答对或答错，各轮独立、成功概率θ相同。K为随机答对数，服从二项分布，实测值记作k。θ是未知总体参数，观测比例k/10是估计值。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-tail",
+      "file": "tail.tex",
+      "display": "tail"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-tail-note",
+      "source": "p_obs为右尾p值。j枚举至少答对k次的所有可能总数，组合数表示十轮中选j轮答对的方法数。零假设下每条指定记录的概率为1/1024。k=8时尾部含45+10+1条记录，p值为0.0546875。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-level",
+      "file": "level.tex",
+      "display": "level"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-level-note",
+      "source": "在本例的整数候选0至10中，c是使右尾概率不超过事前水平α=0.05的最小答对数，得到c=9。K≥c时拒绝。零假设成立却拒绝属于第一类错误，其概率为11/1024。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-power",
+      "file": "power.tex",
+      "display": "power"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-power-note",
+      "source": "沿用同一拒绝域，当真实成功率θ>0.5时，该概率称为检验功效。若假定θ=0.8，功效也只有约0.3758，故未拒绝并不罕见。这里0.8是假设的总体值，不能根据十轮中答对八次就断定真实成功率为0.8。",
+      "marks": []
+    }
+  ]
+}

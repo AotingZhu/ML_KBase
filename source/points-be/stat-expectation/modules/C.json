@@ -1,0 +1,54 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-mean",
+      "file": "mean.tex",
+      "display": "mean"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-mean-note",
+      "source": "X是实值离散随机变量，x_k是第k种可能金额，K是可能金额的种数，p_k非负且和为1。μ是总体期望，与X单位相同。取值0、10、100元对应概率0.88、0.10、0.02，得到3元。对可数无限情形，有限期望要求绝对值加权和有限。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-sum",
+      "file": "sum.tex",
+      "display": "sum"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-sum-note",
+      "source": "Xᵢ为第i单可积的随机赔付，n为订单数。线性性不要求独立。若每笔期望均为μ，右边等于nμ，n=10000时为30000元。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-cap",
+      "file": "cap.tex",
+      "display": "cap"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-cap-note",
+      "source": "g返回金额x与20元中较小的一项。变换后的可能金额是0、10、20元，沿用原概率，加权和为1.4元；对期望作同一变换则g(μ)=3元。非线性变换一般不能与取期望交换。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-estimate",
+      "file": "estimate.tex",
+      "display": "estimate"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-estimate-note",
+      "source": "n≥1。左侧样本均值是抽样前的随机统计量，右侧用第i次实测金额代入，得到一个数。若前两单实测为0和10元，样本均值为5元，总体期望仍是3元。",
+      "marks": []
+    }
+  ]
+}

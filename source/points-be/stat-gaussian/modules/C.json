@@ -1,0 +1,42 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-density",
+      "file": "density.tex",
+      "display": "density"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-density-note",
+      "source": "X为实值连续随机变量，x是任意实数读数。μ为总体均值，σ>0为总体标准差，第二参数σ²为方差。π为圆周率，exp为自然指数。密度的单位是体积单位的倒数。灌装量均值500毫升，σ从2增到4毫升，峰值从约0.1995降到0.0997每毫升。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-standard",
+      "file": "standard.tex",
+      "display": "standard"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-standard-note",
+      "source": "在上述高斯假设下，标准化变量Z无单位。Φ是标准正态累积分布函数，z为标准化后的实数阈值。一般变量仅经中心化和缩放不会自动变成正态。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-interval",
+      "file": "interval.tex",
+      "display": "interval"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-interval-note",
+      "source": "a≤b为上下界，积分计算密度面积，两个累积概率相减留下区间。取a=496、b=504、μ=500，σ为2时得到Φ(2)−Φ(−2)≈0.9545，为4时得到Φ(1)−Φ(−1)≈0.6827。用1减区间概率得到双尾概率。",
+      "marks": []
+    }
+  ]
+}

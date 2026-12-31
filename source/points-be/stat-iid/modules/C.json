@@ -1,0 +1,54 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "latex",
+      "anchor": "c-joint",
+      "file": "joint.tex",
+      "display": "joint"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-joint-note",
+      "source": "Xᵢ是第i行二元随机变量，xᵢ是取值0或1，n是行数。假设0<p<1。对所有取值组合，等式右边的逐项相乘表达相互独立，每项共用同一个p表达同分布。仅检查任意两行通常不足以证明全体相互独立。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-se",
+      "file": "se.tex",
+      "display": "se"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-se-note",
+      "source": "对n个独立同分布的伯努利观测，样本均值估计超差率。单件方差为p(1−p)，独立使求和时交叉协方差为零。标准误SE是样本均值在重复抽样中的标准差。若p=0.2、n=100，SE为0.04，即4个百分点，区别于这次实测的20%。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-copies",
+      "file": "copies.tex",
+      "display": "copies"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-copies-note",
+      "source": "Uⱼ是第j个独立零件的原始二元结果，r是同一结果的复制序号。内层每项都等于Uⱼ。若十件独立且p=0.2，标准误为√(0.16/10)≈0.1265。这里每件的复制次数相同，才能直接约掉这个公因子，组内部分相关要另算。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-record",
+      "file": "record.tex",
+      "display": "record"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-record-note",
+      "source": "Vᵢ为第i件的d维实特征向量，d是特征数，Yᵢ为二元标签。P是整条记录Z的联合分布。此假设约束不同i之间的抽样关系，不要求同一行内Vᵢ与Yᵢ独立。",
+      "marks": []
+    }
+  ]
+}
