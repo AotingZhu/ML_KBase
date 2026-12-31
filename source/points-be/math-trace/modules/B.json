@@ -1,0 +1,31 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-definition",
+      "source": "对方阵 A，tr(A) 定义为主对角线元素之和。迹是线性函数，满足 tr(A+B)=tr(A)+tr(B) 和 tr(cA)=c tr(A)。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-cyclic",
+      "source": "只要乘积形状合法，迹具有循环不变性 tr(ABC)=tr(BCA)=tr(CAB)。它一般不具有任意交换性，tr(AB)=tr(BA) 成立时要求两种乘积都定义，但不能把三因子任意重排。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-eigen",
+      "source": "迹等于全部特征值之和，且相似矩阵有相同的迹。因此迹是一个坐标无关的谱摘要。它只给出总和，无法单独确定特征值或判断正定性。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-ml",
+      "source": "矩阵计算中 tr(XᵀX) 等于 Frobenius 范数平方，tr(Axxᵀ) 可把二次型改写成迹形式，便于求导和整理期望。使用这些恒等式时要先核对矩阵尺寸。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

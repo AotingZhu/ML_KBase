@@ -1,0 +1,49 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "以下以实向量 v=(v₁,…,v_n)ᵀ∈R^n 为对象。符号 |v_i| 表示第 i 个坐标的绝对值，n 是维度，p 是不小于 1 的实数。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-p",
+      "file": "p-norm.tex",
+      "display": "p-norm"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-p-note",
+      "source": "p 范数先对每个坐标取绝对值，再做 p 次幂、求和并开 p 次方。p=2 时得到欧氏长度，p=1 时得到绝对值总和。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-infinity",
+      "file": "infinity-norm.tex",
+      "display": "infinity-norm"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-infinity-note",
+      "source": "无穷范数取所有坐标绝对值中的最大值。它记录最大单坐标误差，不记录其余坐标的累计量。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-induced",
+      "file": "induced-matrix-norm.tex",
+      "display": "induced-matrix-norm"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-induced-note",
+      "source": "矩阵范数由同一个向量范数诱导时，分子和分母使用同一测量规则。最大值描述该线性映射在最不利方向上的伸缩。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

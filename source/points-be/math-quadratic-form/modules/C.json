@@ -1,0 +1,61 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-form",
+      "source": "令 x=(x₁,…,x_n)ᵀ，A∈R^{n×n}。二次型是标量，矩阵与向量的乘法形状必须匹配。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-form",
+      "file": "quadratic-form.tex",
+      "display": "quadratic-form"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-form-note",
+      "source": "展开后每个对角元素贡献平方项，成对的非对角元素贡献交叉项。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-symmetric",
+      "file": "symmetric-part.tex",
+      "display": "symmetric-part"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-symmetric-note",
+      "source": "S=(A+Aᵀ)/2 是对称部分，xᵀAx=xᵀSx。反对称部分不会改变任何向量的二次型值。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-gradient",
+      "file": "quadratic-gradient.tex",
+      "display": "quadratic-gradient"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-gradient-note",
+      "source": "对 x 求梯度时，若 A 对称，梯度为 2Ax。一般矩阵则为 (A+Aᵀ)x。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-eigen",
+      "file": "quadratic-eigen.tex",
+      "display": "quadratic-eigen"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-eigen-note",
+      "source": "正交特征坐标把二次型写成特征值加权的平方和，符号由特征值决定。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

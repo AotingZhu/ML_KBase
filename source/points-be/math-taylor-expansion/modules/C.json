@@ -1,0 +1,49 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-one",
+      "source": "令 a 为展开点，h=x−a。n 阶多项式由各阶导数在 a 处的值决定，阶乘用于抵消幂函数求导时产生的系数。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-general",
+      "file": "taylor-general.tex",
+      "display": "taylor-general"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-general-note",
+      "source": "R_n(x) 是余项。写出等式时必须保留余项，只有在给出误差界或取极限时才可讨论近似。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-second",
+      "file": "taylor-second-order.tex",
+      "display": "taylor-second-order"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-second-note",
+      "source": "二阶近似包含函数值、梯度与 Hessian。多元情形中 h 是向量，二次项是矩阵二次型。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-remainder",
+      "file": "taylor-remainder.tex",
+      "display": "taylor-remainder"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-remainder-note",
+      "source": "拉格朗日余项需要在展开点与目标点之间存在相应阶导数，并用某个中间点 ξ 表示高阶导数。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

@@ -1,0 +1,61 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-definition",
+      "source": "令 A∈R^{n×n}。迹只对方阵定义为主对角线元素之和。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-definition",
+      "file": "trace-definition.tex",
+      "display": "trace-definition"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-definition-note",
+      "source": "迹是标量。非方阵没有通常意义上的主对角线和作为 tr(A) 的定义。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-cyclic",
+      "file": "trace-cyclic.tex",
+      "display": "trace-cyclic"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-cyclic-note",
+      "source": "循环移动因子保持迹不变，但任意交换因子没有这个保证。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-quadratic",
+      "file": "trace-quadratic.tex",
+      "display": "trace-quadratic"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-quadratic-note",
+      "source": "xᵀAx 是标量，可写成 tr(xᵀAx)，再利用循环性质改写为 tr(Axxᵀ)。xxᵀ 是 n×n 矩阵。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-frobenius",
+      "file": "trace-frobenius.tex",
+      "display": "trace-frobenius"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-frobenius-note",
+      "source": "tr(AᵀA) 是所有元素平方和，因此等于 Frobenius 范数平方。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

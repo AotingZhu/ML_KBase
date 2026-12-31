@@ -1,0 +1,49 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-line",
+      "source": "令 u∈R^n 且 u≠0，直线 span{u} 中的候选向量写作 αu。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-line-projection",
+      "file": "line-projection.tex",
+      "display": "line-projection"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-line-note",
+      "source": "分子是 v 在 u 方向上的内积，分母是 u 的平方长度。结果是向量，方向与 u 相同或相反。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-residual",
+      "file": "projection-residual.tex",
+      "display": "projection-residual"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-residual-note",
+      "source": "残差与 u 正交。这个条件既是几何解释，也是最小二乘的一阶最优条件。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-subspace",
+      "file": "subspace-projection.tex",
+      "display": "subspace-projection"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-subspace-note",
+      "source": "Q 列正交归一时投影矩阵为 QQᵀ。一般满列秩矩阵 X 的投影矩阵为 X(XᵀX)⁻¹Xᵀ，逆矩阵存在是因为列满秩。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

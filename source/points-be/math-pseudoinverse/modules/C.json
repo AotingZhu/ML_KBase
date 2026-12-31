@@ -1,0 +1,49 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-conditions",
+      "source": "令 A∈R^{m×n}，A⁺∈R^{n×m}。四个条件共同刻画唯一的 Moore–Penrose 伪逆。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-penrose",
+      "file": "penrose-conditions.tex",
+      "display": "penrose-conditions"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-penrose-note",
+      "source": "前两式要求 AA⁺A=A、A⁺AA⁺=A⁺，后两式要求两个乘积矩阵都对称。它们不是四个独立的近似规则，而是联合确定 A⁺。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-svd",
+      "file": "pseudoinverse-svd.tex",
+      "display": "pseudoinverse-svd"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-svd-note",
+      "source": "Σ⁺ 对非零奇异值取倒数，对零奇异值保留为零，尺寸为 n×m。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-least-squares",
+      "file": "pseudoinverse-solution.tex",
+      "display": "pseudoinverse-solution"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-least-squares-note",
+      "source": "x*=A⁺b 同时给出最小二乘意义下的拟合结果和所有最小二乘解中的最小二范数解。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

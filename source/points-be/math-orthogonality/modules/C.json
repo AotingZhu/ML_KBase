@@ -1,0 +1,49 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "令 u,v∈R^n，转置符号 ⊤ 把列向量写成行向量。标准内积是一个标量，要求两个向量维度相同。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-inner",
+      "file": "inner-product.tex",
+      "display": "inner-product"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-inner-note",
+      "source": "当内积为零时定义正交。若两个向量都非零，内积还可写成范数与夹角余弦的乘积，因此正交对应夹角为九十度。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-projection-coefficient",
+      "file": "projection-coefficient.tex",
+      "display": "projection-coefficient"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-projection-coefficient-note",
+      "source": "投影系数把 v 沿 u 的分量表示为一个标量。u 必须非零，否则分母为零。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-pythagorean",
+      "file": "orthogonal-pythagorean.tex",
+      "display": "orthogonal-pythagorean"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-pythagorean-note",
+      "source": "正交时交叉项消失，平方范数可以分解成两个方向能量之和。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

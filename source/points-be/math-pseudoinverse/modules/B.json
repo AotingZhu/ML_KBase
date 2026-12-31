@@ -1,0 +1,31 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-definition",
+      "source": "矩阵 A 的 Moore–Penrose 伪逆记为 A⁺，由四个 Penrose 条件唯一确定。这些条件要求 AA⁺ 和 A⁺A 分别成为相应空间上的正交投影，并保证结果在转置意义下自洽。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-svd",
+      "source": "若 A=UΣVᵀ 是奇异值分解，把非零奇异值逐一取倒数并交换 U、V 的作用，就得到 A⁺=VΣ⁺Uᵀ。对极小或为零的奇异值不能直接取倒数，数值实现通常还要采用截断或阈值。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-solutions",
+      "source": "所有最小二乘解满足残差与 A 的列空间正交。A⁺b 是其中范数最小的解。满列秩时它等于 (AᵀA)⁻¹Aᵀ，满行秩时等于 Aᵀ(AAᵀ)⁻¹。秩不足时这些普通逆公式可能不存在，但 SVD 定义仍适用。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-boundary",
+      "source": "伪逆的数值稳定性取决于奇异值谱。很小的奇异值会把对应噪声放大，实际算法常使用正则化或截断伪逆。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

@@ -1,0 +1,49 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-definition",
+      "source": "令 A∈R^{n×n} 为实对称矩阵，x∈R^n 为列向量。xᵀAx 是标量二次型。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-definition-form",
+      "file": "psd-definition.tex",
+      "display": "psd-definition"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-definition-note",
+      "source": "半正定要求所有向量方向的二次型非负。正定要求所有非零方向严格为正。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-eigendecomp",
+      "file": "psd-eigendecomposition.tex",
+      "display": "psd-eigendecomposition"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-eigendecomp-note",
+      "source": "正交矩阵 Q 的列是单位正交特征向量，Λ 是对角特征值矩阵。二次型可写成特征坐标中各平方项的加权和。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-gram",
+      "file": "gram-psd.tex",
+      "display": "gram-psd"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-gram-note",
+      "source": "Gram 表示直接把半正定性化为平方范数。A 的尺寸由 B 的列数决定，B 不必方阵。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

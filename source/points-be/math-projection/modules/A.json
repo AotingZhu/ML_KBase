@@ -1,0 +1,25 @@
+{
+  "id": "A",
+  "title": "直觉理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "a-shadow",
+      "source": "把三维物体的影子落到一条直线，就是把一个向量压缩到该方向上。向量 v 在非零方向 u 上的正交投影保留沿 u 的部分，剩下的差 v−proj_u(v) 与 u 垂直。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "a-best-approximation",
+      "source": "如果只能用 u 的倍数近似 v，应选择离 v 最近的那一个。这个最近点不是凭视觉挑选，而是使误差长度最小的点。投影把“保留目标方向的信息”和“舍弃垂直信息”分开。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "a-judgment",
+      "source": "改变目标方向后，投影一般会改变。若 v 本来就在 u 上，投影等于 v；若 v 与 u 正交，投影为零。不要把投影长度当成投影向量，前者是标量，后者仍有方向。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}

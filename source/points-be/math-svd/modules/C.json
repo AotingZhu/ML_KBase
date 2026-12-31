@@ -1,0 +1,49 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-shape",
+      "source": "令 A∈R^{m×n}，取紧致 SVD 时 U∈R^{m×r}、Σ∈R^{r×r}、V∈R^{n×r}，其中 r 可取 rank(A) 或指定截断秩。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-svd",
+      "file": "svd-factorization.tex",
+      "display": "svd-factorization"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-svd-note",
+      "source": "U、V 的列分别是输出和输入空间中的正交归一方向，Σ 的对角线为非负奇异值并按降序排列。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-action",
+      "file": "svd-action.tex",
+      "display": "svd-action"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-action-note",
+      "source": "每个右奇异向量经 A 映射后只沿对应左奇异向量，长度乘以 σ_i。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-rank",
+      "file": "svd-rank.tex",
+      "display": "svd-rank"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-rank-note",
+      "source": "截断近似只保留前 k 个奇异三元组。k 是建模选择，不等于矩阵的精确秩。",
+      "marks": []
+    }
+  ],
+  "derivation": []
+}
