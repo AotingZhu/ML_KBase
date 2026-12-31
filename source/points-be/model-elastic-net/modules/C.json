@@ -10,7 +10,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-objective",
+      "anchor": "c-objective-formula",
       "source": "",
       "marks": [],
       "file": "objective.tex",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-mix",
+      "anchor": "c-mix-formula",
       "source": "",
       "marks": [],
       "file": "mixing.tex",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-coordinate",
+      "anchor": "c-coordinate-formula",
       "source": "",
       "marks": [],
       "file": "subgradient.tex",
