@@ -1,0 +1,42 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "设 x_i∈R^p，c_i 是簇标签，μ_k 是中心。目标函数为每个样本到所属中心的平方距离之和。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "objective.tex",
+      "display": "objective"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "样本 1、2、8、9 的标签为 (1,1,2,2)，中心为 1.5、8.5，代入公式得到 J=1。一个簇时 μ=5，J=66。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "example.tex",
+      "display": "example"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "对固定簇，中心 μ_k 是该簇样本的算术平均值。若第 j 个特征除以尺度 s_j，目标中的该维差值也会按 s_j 缩放，常量特征不能直接除以零。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-3",
+      "file": "mean.tex",
+      "display": "mean"
+    }
+  ]
+}

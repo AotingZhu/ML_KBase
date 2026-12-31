@@ -1,0 +1,42 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "X_c=X−1_n\\bar x^T，Z=X_cV_k，\\hat X=1_n\\bar x^T+ZV_k^T。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "reconstruct.tex",
+      "display": "reconstruct"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "E=X−\\hat X，Frobenius 范数平方是所有样本残差平方和。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "error.tex",
+      "display": "error"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "若 λ_j 是样本协方差特征值，误差为 (n−1)Σ_{j>k}λ_j，解释方差比例为保留特征值之和除以总和。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-3",
+      "file": "eigen-error.tex",
+      "display": "eigen-error"
+    }
+  ]
+}

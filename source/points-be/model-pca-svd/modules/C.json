@@ -1,0 +1,42 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "X_c=UΣV^T，奇异值按降序排列，V 的列正交。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "svd.tex",
+      "display": "svd"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "X_c^TX_c=VΣ^TΣV^T，所以 λ_j=σ_j²/(n−1)。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "link.tex",
+      "display": "link"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "前 k 个得分 Z=X_cV_k=U_kΣ_k，重构为均值加 U_kΣ_kV_k^T。SVD 通常避免显式形成协方差乘积，具体库实现仍需核对。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-3",
+      "file": "score-reconstruct.tex",
+      "display": "score-reconstruct"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-1",
+      "source": "对 X_c 做 SVD：X_c=UΣV^T。V 的列是 PCA 主方向，Σ 对角线是非负奇异值，UΣ 是主成分得分。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-2",
+      "source": "由 X_c^TX_c=VΣ^TΣV^T，样本协方差特征值 λ_j=σ_j²/(n−1)。样本数 n−1 的缩放不能漏掉。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-3",
+      "source": "样例 [[1,0],[-1,0]] 的第一奇异值为 √2，第一得分为 (1,-1)，协方差特征值为 2。截断 SVD 可直接用前 k 个 U、Σ、V 做降维和重构。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "S 的第 (j,l) 项是两个中心化特征乘积的样本平均。对角线为方差，非对角线为协方差。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "covariance.tex",
+      "display": "covariance"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "Rayleigh 商在单位向量约束下最大值是最大特征值，最优方向满足 Sv=λv。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "rayleigh.tex",
+      "display": "rayleigh"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "若先按训练集标准差缩放，再对缩放矩阵计算协方差，得到的是改变输入几何后的 PCA，不能与未标准化结果混称。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-3",
+      "file": "example.tex",
+      "display": "example"
+    }
+  ]
+}

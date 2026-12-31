@@ -1,0 +1,42 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "样本矩阵 X∈R^{n×p}，中心化矩阵 X_c=X−1_n\\bar x^T。样本协方差 S=(1/(n−1))X_c^TX_c。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "center.tex",
+      "display": "center"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "若 V_k=[v_1,…,v_k]，样本得分为 z_i=V_k^T(x_i−\\bar x)，重构为 \\hat x_i=\\bar x+V_kz_i。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "eigen.tex",
+      "display": "eigen"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "主方向依特征值降序排列。特征值相等时子空间确定，但单个方向可能不唯一。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-3",
+      "file": "score.tex",
+      "display": "score"
+    }
+  ]
+}

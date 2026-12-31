@@ -1,0 +1,42 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-1",
+      "source": "D_i 表示样本 x_i 到最近已选中心集合 M 的距离。若 M 非空且距离平方总和为正，下一个中心的概率为 D_i² 除以所有 D_j² 之和。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-1",
+      "file": "probability.tex",
+      "display": "probability"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-2",
+      "source": "若所有样本都已被中心覆盖，分母为零，具体实现应按约定均匀选择未覆盖样本或停止。随机种子决定抽样序列，不是模型参数。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-2",
+      "file": "example.tex",
+      "display": "example"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-3",
+      "source": "初始化流程为选首中心、计算最近距离、按平方距离抽样，重复到 K 个中心，再进入 K-Means 迭代。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-formula-3",
+      "file": "pipeline.tex",
+      "display": "pipeline"
+    }
+  ]
+}
