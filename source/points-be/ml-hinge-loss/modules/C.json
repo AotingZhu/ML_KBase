@@ -1,0 +1,48 @@
+{
+  "id": "ml-hinge-loss",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-margin",
+      "source": "令 m=ys，m 是标量带符号间隔。损失只由 m 决定，先判断是否达到阈值 1，再计算缺口。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-piecewise",
+      "source": "m≤1 时 ℓ=1−m，m>1 时 ℓ=0。阈值 1 表示希望样本至少离分类边界有一个单位的带符号分数。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-average",
+      "source": "n 个样本的平均损失为 J=(1/n)∑ max(0,1−y_i f(x_i))。若再加 λΩ(w)，优化变量是参数 w，λ 和阈值 1 是固定超参数。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "y=+1、s=0.3 时 m=0.3、损失为 0.7；y=−1、s=−1.5 时 m=1.5、损失为 0。关键是带符号间隔，而不是分数的绝对值。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-definition",
+      "file": "definition.tex",
+      "display": "definition"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-piecewise",
+      "file": "piecewise.tex",
+      "display": "piecewise"
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-average",
+      "file": "average.tex",
+      "display": "average"
+    }
+  ]
+}
