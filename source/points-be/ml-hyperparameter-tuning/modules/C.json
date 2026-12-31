@@ -28,19 +28,19 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-validation-risk",
+      "anchor": "formula-validation-risk",
       "file": "validation-risk.tex",
       "display": "validation-risk"
     },
     {
       "kind": "latex",
-      "anchor": "c-argmin",
+      "anchor": "formula-argmin",
       "file": "argmin.tex",
       "display": "argmin"
     },
     {
       "kind": "latex",
-      "anchor": "c-cv",
+      "anchor": "formula-cv",
       "file": "cv.tex",
       "display": "cv"
     }
