@@ -10,7 +10,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-likelihood",
+      "anchor": "c-likelihood-formula",
       "source": "",
       "marks": [],
       "file": "bernoulli-likelihood.tex",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-posterior",
+      "anchor": "c-posterior-formula",
       "source": "",
       "marks": [],
       "file": "posterior-score.tex",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-smoothing",
+      "anchor": "c-smoothing-formula",
       "source": "",
       "marks": [],
       "file": "laplace.tex",
