@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "用 d 表示同一集合内两点的距离。怎样检验一个给出实数的规则是不是度量？",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-metric",
+      "file": "metric.tex",
+      "display": "metric"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-axioms",
+      "source": "以上条件须对集合中的任意 x、y、z 同时成立。双向箭头表示充分且必要，最后一式用 y 作中转点，限制直达距离的上界。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-distances",
+      "file": "distances.tex",
+      "display": "distances"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-coordinates",
+      "source": "对两个 p 维实向量 x、y，正整数 p 是特征数，下标 j 遍历全部坐标。竖线取绝对值，根号取非负平方根。下标 1 和 2 分别标识曼哈顿距离和欧氏距离。两个坐标差为 3、4 时，前者是 7，后者是 √(9+16)=5。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-rescale",
+      "file": "rescale.tex",
+      "display": "rescale"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-units",
+      "source": "每个 sⱼ 是事先固定的正尺度，表示第 j 项多少原始单位算一格。尺度越大，同样的原始差值贡献越小。取尺度 (0.5,1) 相当于把横轴差值加倍，差值 (3,4) 的距离为 √52。若用训练集标准差作尺度，常量列的标准差为零，须先处理，不能直接相除。",
+      "marks": []
+    }
+  ]
+}

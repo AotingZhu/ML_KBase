@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "设 A 是 n 阶实方阵，考虑实数范围内的对角化。怎样确认手中的特征向量足以重建 A？",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-factor",
+      "file": "factor.tex",
+      "display": "factor"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-columns",
+      "source": "第 i 列 vᵢ 是满足 Avᵢ=λᵢvᵢ 的非零 n 维列向量，i 从 1 到 n。diag 把相应实特征值依次排在主对角线上，其他位置补零。n 个向量线性无关时，n 阶矩阵 P 才有逆 P⁻¹，最后一式才成立。重排 P 的列也要同步重排特征值。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-change",
+      "file": "change.tex",
+      "display": "change"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-convert",
+      "source": "对列向量 (x,y)ᵀ，P⁻¹ 给出半和与半差两个系数，ᵀ 表示转置。这里两列正交但各长 √2，不能直接用 P 的转置代替逆。实对称矩阵总能选取单位正交特征基，此时基矩阵的逆才等于其转置。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-powers",
+      "file": "powers.tex",
+      "display": "powers"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-rounds",
+      "source": "正整数 k 表示轮数，矩阵幂表示重复相乘。初始系数均为 1，对角矩阵的 k 次幂只需把对角元分别取 k 次幂。取 k=2 得 (10,8)ᵀ，取 k=10 两项仍相差 2。",
+      "marks": []
+    }
+  ]
+}

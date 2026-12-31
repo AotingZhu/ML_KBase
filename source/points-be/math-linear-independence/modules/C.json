@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "给定 n 个样本、p 个数值特征，把各特征列排成实矩阵 X。如何判断不同权重能否产生完全相同的线性输出？",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-null",
+      "file": "null.tex",
+      "display": "null"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-criterion",
+      "source": "X 的形状为 n×p，每列 vⱼ 含 n 个数。c 是 p 维实系数列，j 遍历全部特征。左边的零向量长 n，右边的长 p。这个蕴含对所有 c 成立就是列线性无关，等价于列秩为 p，因此必须有 p≤n。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-fits",
+      "file": "fits.tex",
+      "display": "fits"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-shift",
+      "source": "这里 n=p=3，三列依次为上午、下午和全天单量。两个权重列之差就是非零的零空间向量 (1,1,−1)ᵀ，ᵀ 表示转置。在无额外约束的线性预测中，给任意权重加上它的任意倍数，样本预测都不变。若改用含截距的模型，还要把常数列一起纳入检查。",
+      "marks": []
+    }
+  ]
+}

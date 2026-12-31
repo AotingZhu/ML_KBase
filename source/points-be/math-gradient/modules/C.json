@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "设实值函数 f 在 p 维实空间的内点 x 可微，采用列向量和欧氏长度。怎样从偏导得到任一方向上的变化率？",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-gradient",
+      "file": "gradient.tex",
+      "display": "gradient"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-rate",
+      "source": "x 表示完整输入，xⱼ 为第 j 个分量，j 从 1 到 p。每项偏导只让一个分量变化。梯度与单位方向 u 都是 p×1 列向量，上标 T 把列转成行，内积给出标量方向导数 Dᵤf(x)，即沿 u 每单位路程的瞬时变化率。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-descent",
+      "file": "descent.tex",
+      "display": "descent"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-unit",
+      "source": "固定 f 和 x，只在欧氏长度为 1 的方向中选择 u。内积等于两向量的长度之积乘夹角余弦，反向时余弦为 −1。右式给出的最小化方向 u* 要求梯度非零。梯度为零时所有方向导数都是零。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-change",
+      "file": "change.tex",
+      "display": "change"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-remainder",
+      "source": "这里把二维输入的两个分量写为 x、y，取 f(x,y)=x²+2y²，h、k 分别是这两个分量的增量。前两项来自梯度 (2,8)ᵀ，后两项是精确余量。长度 0.1 的最陡下降步取 (h,k)=−0.1(2,8)/√68，一阶减少约 0.825，余量补回约 0.0194。",
+      "marks": []
+    }
+  ]
+}

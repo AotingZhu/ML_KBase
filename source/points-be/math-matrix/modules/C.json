@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "设 A 是 m 行、p 列的实矩阵。行号 i 从 1 到 m，列号 j 从 1 到 p，元素 Aᵢⱼ 描述第 j 个输入对第 i 个输出的单位贡献。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-product",
+      "file": "product.tex",
+      "display": "product"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-two-views",
+      "source": "x 是 p×1 输入列，y 是 m×1 输出列。中式按行计算一个分量，末式把 A 的第 j 列 按 xⱼ 加权后求和。冒号表示取该列的所有行。两式遍历的是同一批输入。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-orders",
+      "file": "orders.tex",
+      "display": "orders"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-units",
+      "source": "A 的行依次为切割、装配，列依次为甲、乙，单位为分钟每件。X 的每列是一张订单，行依次为甲、乙件数。乘积每列是相应订单的两项工时，单位为分钟。第二张订单只含一件乙，因此直接取出 A 的第二列。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-batch",
+      "file": "batch.tex",
+      "display": "batch"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-dimensions",
+      "source": "实数矩阵 X 含 q 个输入列，k 从 1 到 q。相乘时 A 的列数和 X 的行数都必须是 p。求和消去共同下标 j，留下输出行号 i 与输入列号 k。若把样本放在左侧矩阵的每一行，就按行得到每个样本的结果。",
+      "marks": []
+    }
+  ]
+}

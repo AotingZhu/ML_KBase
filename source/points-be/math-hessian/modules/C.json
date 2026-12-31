@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "设 f 是 p 个实变量的标量函数，在内点 x 的邻域内二阶连续可微。海森矩阵怎样把各偏导组织成沿任意直线的二阶变化率？",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-hessian",
+      "file": "hessian.tex",
+      "display": "hessian"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-index",
+      "source": "i、j 均从 1 到 p，第 i 行记录第 i 个偏导随各分量的变化。混合偏导在上述条件下可交换，H 是 p×p 实对称矩阵。u 为固定的 p 维单位列向量，t 是带符号的位移，T 表示转置。右端行、矩阵、列相乘得到标量。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-saddle",
+      "file": "saddle.tex",
+      "display": "saddle"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-example",
+      "source": "此例用 x、y 表示两个标量坐标，u=(a,b)ᵀ 且 a²+b²=1。两个非对角元各贡献 4ab。取 a=1/√2，b=±1/√2，同号得 6，异号得 −2。未归一化的 (1,±1) 长度为 √2，直接代入会把二阶导数放大一倍。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-local",
+      "file": "local.tex",
+      "display": "local"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-order",
+      "source": "回到向量记号，x 是梯度为零的内点，h 是趋于零的 p 维增量。小 o 表示余项除以增量的欧氏长度平方后趋于零。前面的二分之一把二阶导数换成二次项系数。上述二次函数在原点的余项恰为零，一般光滑函数只能作局部判断。",
+      "marks": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "在实向量空间中，内积是对称、对每个变量都线性且正定的实值运算。正定表示非零向量与自身的内积严格大于零。以下采用标准欧氏内积。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-dot",
+      "file": "dot.tex",
+      "display": "dot"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-sum",
+      "source": "x、y 是 p 维实列向量，T 表示转置。第 j 对分量的乘积从 j=1 加到 p，结果是标量。向量与自身做点积得到平方和，开非负平方根得到欧氏长度。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-angle",
+      "file": "angle.tex",
+      "display": "angle"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-projection",
+      "source": "当 x、y 均非零时，θ 是两者之间从 0 到 π 的夹角，u 是沿 y 的单位向量。中式给出有符号的标量投影，再乘 u 才得到投影向量。取 x=(4,−3)ᵀ、y=(3,4)ᵀ，点积为 12−12=0，夹角为直角。若仅 x 为零，投影仍为零，但余弦公式分母为零，夹角无定义。",
+      "marks": []
+    }
+  ]
+}

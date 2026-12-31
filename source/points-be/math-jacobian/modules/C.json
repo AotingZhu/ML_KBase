@@ -1,0 +1,36 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "设 F 将 p 维实输入映到 m 维实输出，在内点 x 可微。采用输入和输出都写成列向量的约定。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-jacobian",
+      "file": "jacobian.tex",
+      "display": "jacobian"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-shape",
+      "source": "Fᵢ 是第 i 个输出，行号 i 从 1 到 m，列号 j 从 1 到 p。m×p 的 J 乘 p×1 增量 h，结果和余项 r(h) 都是 m×1。双竖线表示欧氏长度。极限沿任意非零增量趋向零，单有各偏导存在并不保证该极限成立。若 m=1，这一行是标量函数列梯度的转置。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-panel",
+      "file": "panel.tex",
+      "display": "panel"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-input",
+      "source": "此例将两个输入分量写作 x、y，基点为 (2,3)ᵀ，h=(a,b)ᵀ，ᵀ 表示转置。乘积的增量为 3a+2b+ab，差的增量为 a−b。取 a=0.1、b=0.2，矩阵预测增量 (0.7,−0.1)ᵀ，实际增量 (0.72,−0.1)ᵀ。",
+      "marks": []
+    }
+  ]
+}

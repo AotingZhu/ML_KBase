@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-intro",
+      "source": "对 n 阶实方阵 A，如何求出可能的实倍数，再找出相应的向量？",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-pair",
+      "file": "pair.tex",
+      "display": "pair"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-vector",
+      "source": "v 是 n 维实列向量，λ 是实数，Iₙ 是 n 阶单位矩阵，右侧的 0 是零向量。移项后要找的是被 A−λIₙ 映到零的非零输入。λ 本身允许为 0。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-roots",
+      "file": "roots.tex",
+      "display": "roots"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-determinant",
+      "source": "方阵把某个非零向量映到零，当且仅当它不可逆，即行列式 det 为零。这里二阶行列式等于两对角元素之积减去另两元素之积，解得 λ=3 或 1。这一步只给出倍数。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-directions",
+      "file": "directions.tex",
+      "display": "directions"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-solve",
+      "source": "把倍数分别代回齐次方程，第一种情况要求两坐标相等，第二种要求两坐标互为相反数。每组中的 t 都可独立取任意非零实数。对一般矩阵，若某个倍数有多个独立方向，需给出相应解空间的全部基向量。",
+      "marks": []
+    }
+  ]
+}
