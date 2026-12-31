@@ -10,7 +10,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-update",
+      "anchor": "c-update-formula",
       "source": "",
       "marks": [],
       "file": "additive-update.tex",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-gradient",
+      "anchor": "c-gradient-formula",
       "source": "",
       "marks": [],
       "file": "negative-gradient.tex",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-objective",
+      "anchor": "c-objective-formula",
       "source": "",
       "marks": [],
       "file": "stage-objective.tex",
