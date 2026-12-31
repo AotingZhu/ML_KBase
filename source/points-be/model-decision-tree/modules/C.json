@@ -10,7 +10,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-gini",
+      "anchor": "c-gini-formula",
       "source": "",
       "marks": [],
       "file": "gini.tex",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-entropy",
+      "anchor": "c-entropy-formula",
       "source": "",
       "marks": [],
       "file": "entropy.tex",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "latex",
-      "anchor": "c-split",
+      "anchor": "c-split-formula",
       "source": "",
       "marks": [],
       "file": "split-gain.tex",
