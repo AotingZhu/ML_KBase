@@ -1,0 +1,126 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "如何由一个阈值获得 ROC 坐标，并证明 AUC 等于正负样本随机配对时的排序概率？设 n_+>0 个正例分数 u_i，n_->0 个负例分数 v_j，分数越高越倾向正类。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-q",
+          "source": "给定阈值 t，把分数不小于 t 的样本判为正类。负例中被误报的比例和正例中被检出的比例分别为",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-roc",
+          "file": "roc.tex",
+          "display": "roc"
+        },
+        {
+          "kind": "text",
+          "anchor": "d1-result",
+          "source": "两个分母分别是负例总数和正例总数，均为正。随着 t 降低，FPR 和 TPR 都不减。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "指示函数统计阈值事件，除以相应类别样本数得到条件频率。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-q",
+          "source": "正负样本各独立抽取一件时，比较 u_i 与 v_j。正例胜出记 1，同分记 1/2，负例胜出记 0，把全部 n_+n_- 对的得分取平均，得到",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-auc",
+          "file": "auc.tex",
+          "display": "auc"
+        },
+        {
+          "kind": "text",
+          "anchor": "d2-result",
+          "source": "每项都在 0 到 1 之间，所以平均值也在该区间。AUC 衡量排序能力，和某一个固定阈值的 ROC 点不同。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "等概率配对平均等于逐对指示函数得分的算术平均，同分取半分保持对称。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-q",
+          "source": "若所有正例分数都高于所有负例分数，每个正负配对都胜出，AUC=1。若两类分数完全相同，每个配对得 1/2，AUC=1/2。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d3-result",
+          "source": "边界值来自逐对公式，说明 AUC 关注相对排序而不是概率校准。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "AUC 的边界值由每一对的得分为 1 或 1/2 直接得到。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-q",
+          "source": "用正例分数 (0.95,0.80,0.40) 和负例分数 (0.85,0.60,0.20) 复算。0.95 胜三次，0.80 胜三次，0.40 胜两次且输一次，总得分为 8，故 AUC=8/9。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d4-result",
+          "source": "同一样本参与多个配对时，这些配对不是相互独立试验，但不影响 AUC 的有限样本定义。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "逐一比较九个分数对得到 8 个胜出、0 个同分、1 个落后，分母为 9。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

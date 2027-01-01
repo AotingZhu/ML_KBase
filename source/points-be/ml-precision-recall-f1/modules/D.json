@@ -1,0 +1,132 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "固定一个二分类阈值时，如何从 TP、FP、FN、TN 推导精确率、召回率和 F1，并处理分母为零的边界情况？四类计数均为非负整数。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-q",
+          "source": "实际正例中被正确报警的数目是 TP，所有报警数是 TP+FP，所有实际正例数是 TP+FN。因此",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-rates",
+          "file": "rates.tex",
+          "display": "rates"
+        },
+        {
+          "kind": "text",
+          "anchor": "d1-result",
+          "source": "精确率的分母要求至少有一次报警，召回率的分母要求至少有一个实际正例。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "把混淆矩阵的互斥计数按预测条件和真实条件相加即可得到两个分母。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-q",
+          "source": "当 P、R 已定义且 P+R>0 时，F1 是它们的调和平均。将 P、R 代入并通分，得到",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d2-mid",
+          "source": "2PR/(P+R)=2·TP²/[(TP+FP)(TP+FN)] ÷ [TP(2TP+FP+FN)/((TP+FP)(TP+FN))]。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-fone",
+          "file": "fone.tex",
+          "display": "fone"
+        },
+        {
+          "kind": "text",
+          "anchor": "d2-result",
+          "source": "约去 TP 需要 TP>0。若 TP=0 但存在 FP 或 FN，计数式直接给出 F1=0。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "调和平均的代数化简使用公共分母，约分前必须确认原式分母和被约因子非零。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-q",
+          "source": "P、R 是比例，均在 [0,1] 内。正数条件下调和平均不超过算术平均，因此 F1 也位于 0 与 1 之间，只有 P=R=1 时达到 1。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d3-result",
+          "source": "F1 强调同时保持精确率和召回率，不能用高精确率掩盖极低召回率。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "比例范围来自计数非负，调和平均性质要求正数条件。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-q",
+          "source": "若没有报警，TP+FP=0，精确率没有定义。若没有实际正例，TP+FN=0，召回率没有定义。若 TP=FP=FN=0，F1 的报告需要预先规定。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d4-result",
+          "source": "(TP,FP,FN,TN)=(2,1,1,2) 得 F1=2/3。(3,2,0,1) 得 F1=3/4。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "边界判断直接检查分母和计数式，数值例子用于反向核对。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "在同一测试集上，如何把多个模型的逐样本表现合成为可比较的分数，并在 K 折结果中作出选择？设测试集 D={(x_i,y_i)}_{i=1}^m，模型 k 的输出为 f_k(x_i)，评分函数 s 的方向已约定为越大越好。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-q",
+          "source": "先定义模型 k 在测试集上的平均评分。对每个样本计算 s(f_k(x_i),y_i)，再把 m 个评分相加并除以 m，得到",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-score",
+          "file": "score.tex",
+          "display": "score"
+        },
+        {
+          "kind": "text",
+          "anchor": "d1-result",
+          "source": "因为 m 是正整数，除以 m 只是取算术平均，只有在同一数据集、同一评分定义下才可直接比较。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "算术平均的定义要求样本数为正。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-q",
+          "source": "若 A 与 B 使用同一批测试样本，逐样本相减后再取平均，配对差为",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-difference",
+          "file": "difference.tex",
+          "display": "difference"
+        },
+        {
+          "kind": "text",
+          "anchor": "d2-mid",
+          "source": "令 d_i=s(f_A(x_i),y_i)-s(f_B(x_i),y_i)，有限和的线性性质给出 Δ=(1/m)∑d_i。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d2-result",
+          "source": "Δ>0 表示 A 的平均评分高于 B，符号判断依赖于 s 已规定为越大越好。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "每一项都在同一 i 上配对，不能把两个模型的样本顺序任意错开。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-q",
+          "source": "在 K 折交叉验证中，模型 k 在第 r 折得到分数 S_{kr}，K 为正整数。对 K 个折分数取平均，得到",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-mean",
+          "file": "cv-mean.tex",
+          "display": "cv-mean"
+        },
+        {
+          "kind": "text",
+          "anchor": "d3-result",
+          "source": "若评分越大越好，应选择平均分最大的模型。若记录的是损失且越小越好，应选择平均损失最小的模型，不能混用方向。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "有限个数的算术平均要求 K>0，平均值应与折分数或标准差一起报告。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-q",
+          "source": "五折分数 0.91、0.90、0.92、0.89、0.90 的和为 4.52，除以 5 得 0.904。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d4-result",
+          "source": "该数值是五个折分数的平均，不是总体真实性能的证明。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "直接代入 K 折平均式即可复算。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

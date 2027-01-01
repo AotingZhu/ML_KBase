@@ -1,0 +1,132 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "给定 m 个连续标签 y_i 和预测 ŷ_i，如何由残差得到 MSE、MAE，并推导相对于均值基线的 R²？设 m>0，e_i=y_i-ŷ_i，且 SS_tot=∑(y_i-ȳ)^2>0。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-q",
+          "source": "先把每个预测误差写成残差 e_i=y_i-ŷ_i。平方误差的平均和绝对误差的平均分别是",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-metrics",
+          "file": "mse-mae.tex",
+          "display": "mse-mae"
+        },
+        {
+          "kind": "text",
+          "anchor": "d1-result",
+          "source": "平方会放大大误差，绝对值保持原量纲。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "平方函数和绝对值函数分别定义 MSE 与 MAE，m>0 保证平均有定义。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-q",
+          "source": "对 e=(-2,1,1)，平方和为 6，绝对值和为 4。除以 m=3 后得到 MSE=2、MAE=4/3。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d2-result",
+          "source": "同一残差集合可以产生不同的误差尺度，MAE 单位与 y 相同，MSE 单位是 y 的平方。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "逐项求和后除以样本数是平均定义。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-q",
+          "source": "均值基线的平方和为 SS_tot=∑(y_i-ȳ)^2，模型平方残差为 SS_res=∑(y_i-ŷ_i)^2。相对于均值基线的未解释比例定义为",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-r2",
+          "file": "r2.tex",
+          "display": "r2"
+        },
+        {
+          "kind": "text",
+          "anchor": "d3-mid",
+          "source": "SS_tot>0 允许除法。展开得到 R²=(SS_tot-SS_res)/SS_tot。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d3-result",
+          "source": "SS_res=SS_tot 时 R²=0，SS_res<SS_tot 时 R²>0，SS_res>SS_tot 时 R²<0。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "R² 的分母是均值基线的平方误差，正性是可约分的必要条件。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-q",
+          "source": "若所有预测都等于 ȳ，则每个模型残差等于 y_i-ȳ，故 SS_res=SS_tot，代回定义得到 R²=0。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d4-result",
+          "source": "仅凭残差列表不能确定 R²，还必须知道 SS_tot。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "把均值基线逐项代入 SS_res 后得到等价替换。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}
