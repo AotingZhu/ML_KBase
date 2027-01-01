@@ -1,0 +1,171 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "一个点只在附近找不到更低的函数值，为什么就能断定它在整个定义域上最低？先用平方函数算出割线与函数图像的高度差，再把这个关系用于任意凸函数。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-chord",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-chord-body",
+          "source": "设非空定义域 C 是实数空间中的凸集，实值函数 f 定义在 C 上。任取 u、v 属于 C 和 0≤t≤1，沿线段走到 zₜ。用端点函数值按相同比例插值得到割线高度。凸性要求下式对所有这些选择都成立。",
+          "marks": [
+            {
+              "start": 16,
+              "end": 18,
+              "type": "mention",
+              "target": [
+                "detail",
+                "opt-convex-set"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-chord-eq",
+          "file": "d-chord.tex",
+          "display": "d-chord"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-chord-basis",
+          "source": "定义域的条件保证每个 zₜ 都可以代入 f。左侧是先插值再求函数值，右侧是先求函数值再插值。若 u≠v 且 0<t<1 时总是严格小于，就称 f 严格凸。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-square",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-square-body",
+          "source": "取整条实轴上的 f(x)=x²。把割线高度减去实际函数值，逐项展开并提取公因子。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-square-eq",
+          "file": "d-square.tex",
+          "display": "d-square"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-square-note1",
+          "source": "例如 u=0、v=4、t=1/4 时，插值点为 1，割线高度为 4，实际高度为 1，相差 3。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-square-basis",
+          "source": "因为 t 和 1−t 都非负，右端非负。不同端点之间的内部点使三个因子都严格为正，故平方函数严格凸。端点处差为零，符合定义。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-near",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-near-body",
+          "source": "回到一般凸函数。设 x₀ 是局部最小点，即存在半径 r>0，使 C 内距 x₀ 小于 r 的点都不比它低。反设存在 y 属于 C 且 f(y)<f(x₀)。沿着 y 的方向只走很短一段。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-near-eq",
+          "file": "d-near.tex",
+          "display": "d-near"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-near-basis",
+          "source": "两点函数值不同，故两点不同，欧氏范数给出的 d 严格为正，可以作分母。所选 t 在 0 与 1 之间，且 zₜ 到 x₀ 的距离为 td≤r/2<r。线段留在 C 内，即使 x₀ 在边界也适用。",
+          "marks": [
+            {
+              "start": 16,
+              "end": 18,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-norm"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-contradiction",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-contradiction-body",
+          "source": "用凸性给这个近点的函数值设上界。因为 y 更低，割线上只要向 y 移动正的比例，函数值就已经严格低于 f(x₀)。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-contradiction-eq",
+          "file": "d-contradiction.tex",
+          "display": "d-contradiction"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-contradiction-basis",
+          "source": "这与局部最小要求冲突，因此不存在这样的 y。任何已经取得的局部最小点都是全局最小点。论证没有要求函数可微，也没有假设局部最小点位于内部。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-unique",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-unique-body",
+          "source": "再问最低点能有几个。若严格凸的 f 在不同的 u、v 处都取到最小值 M，取 t=1/2，便会在中点得到更低的值。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-unique-eq",
+          "file": "d-unique.tex",
+          "display": "d-unique"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-unique-note1",
+          "source": "所以严格凸函数至多有一个最小点。平方函数在整条实轴上于 0 取到唯一最小值。若把定义域改成开区间 (0,1)，它仍严格凸，却取不到最小值。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-unique-basis",
+          "source": "中点仍在定义域内，低于最小值会引出矛盾。开区间例中，每个正的 x 都有更小的可选点 x/2。普通凸性还允许整段同高，例如常函数的每一点都最小。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

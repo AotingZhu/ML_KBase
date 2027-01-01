@@ -1,0 +1,202 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "两台设备的非负负载为 x、y，总负载至少为 2，耗能为 x²+y²。只看一个候选分配，可以知道最低耗能至多是多少。怎样再从另一侧给出下界，证明候选已经最优？",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-primal",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-primal-body",
+          "source": "将这个约束优化问题的耗能下确界记为 p*。保留非负限制，把总负载条件统一写成左端不大于零。试用 (1,1)，它可行且耗能为 2。",
+          "marks": [
+            {
+              "start": 3,
+              "end": 7,
+              "type": "mention",
+              "target": [
+                "detail",
+                "opt-constrained-optimization"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-primal-eq",
+          "file": "d-primal.tex",
+          "display": "d-primal"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-primal-basis",
+          "source": "平方和不会为负，任何可行方案的代价都不会低于最低代价。此时只知道 2 是上界。要证明这里的最小值确实取到，下面会构造一个与之相等的下界。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-multiplier",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-multiplier-body",
+          "source": "给不等式配一个非负的拉格朗日乘子λ，形成拉格朗日函数 L。固定 λ 时，先只对原来可行的点比较 L 和耗能。",
+          "marks": [
+            {
+              "start": 10,
+              "end": 16,
+              "type": "mention",
+              "target": [
+                "detail",
+                "opt-lagrange-multiplier"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-multiplier-eq",
+          "file": "d-multiplier.tex",
+          "display": "d-multiplier"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-multiplier-note1",
+          "source": "只要 x+y≥2，附加项就非正，故 L 不超过该点耗能。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-multiplier-basis",
+          "source": "乘子的符号由不等式的方向决定。若允许 λ<0，对总负载严格超过 2 的点，附加项会变成正数，这个逐点比较就会失效。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-weak",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-weak-body",
+          "source": "现在对所有非负负载取 L 的下确界，暂时放开总负载要求。所得数值 g(λ) 对每个原可行点都给出同一个下界。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-weak-eq",
+          "file": "d-weak.tex",
+          "display": "d-weak"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-weak-note1",
+          "source": "所以 g(λ)≤p*。在 λ≥0 中寻找尽可能大的 g(λ)，就是这里的对偶问题。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-weak-basis",
+          "source": "第一处不等号因为原可行点也在扩大后的取值范围内，第二处来自乘子符号。每个下界都不超过原问题的最优值，取它们的上确界也不超过。这就是弱对偶。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-inner",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-inner-body",
+          "source": "固定 λ，对两个负载分别配方。每项都补入 λ²/4，故一共要扣掉 λ²/2。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-inner-eq",
+          "file": "d-inner.tex",
+          "display": "d-inner"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-inner-basis",
+          "source": "因为 λ≥0，取 u=v=λ/2 同时满足两个非负限制，并让平方项都为零。即便此时总负载不足 2，这对负载仍可用于计算内层下确界，它未必是原问题的可行解。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-outer",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-outer-body",
+          "source": "再对 λ 配方，这次要最大化下界。常数 2 减去非负平方项，在 λ=2 时达到最大值。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-outer-eq",
+          "file": "d-outer.tex",
+          "display": "d-outer"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-outer-basis",
+          "source": "λ=2 在允许范围内。与 λ=1 时只有 1.5 的下界相比，新的下界更紧。此时内层取到最低值的负载为 (1,1)，恰好也满足原来的总负载要求。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-gap",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-gap-body",
+          "source": "把最好的下界和开头可行解给出的上界放在一起。两端相等，夹在其中的最优值只能为 2。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-gap-eq",
+          "file": "d-gap.tex",
+          "display": "d-gap"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-gap-note1",
+          "source": "因此各承担 1 就是最优方案，原问题和对偶问题的最优值相等。若换成可行方案 (2,0)，它的耗能为 4，与同一下界相差 2，正好多耗了 2。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-gap-basis",
+          "source": "本例的强对偶由相等的上下界直接证明。一般情况下，给定可行方案的代价减去任一对偶下界，只能保证是该方案超出最优值的上限。要把它当成精确差额，还须证明下界已达到原最优值。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

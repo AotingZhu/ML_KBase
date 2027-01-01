@@ -1,0 +1,199 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "两个报警器的真实错率都是一半。只用一件包裹验证，却总能选出一个验证错率为零的报警器。这个零是怎么来的？再留出独立测试集，能测到什么？",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-split",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-split-body",
+          "source": "将独立同分布的带标签记录按事先确定的互不重叠下标分成训练集 T、验证集 V 和测试集 U，大小分别为 n、m、r，均为正整数。只用 T 拟合 K≥2 个预定配置，得到 f₁ 到 f_K。用如下损失函数把判错记为 1，判对记为 0。",
+          "marks": [
+            {
+              "start": 1,
+              "end": 6,
+              "type": "mention",
+              "target": [
+                "detail",
+                "stat-iid"
+              ]
+            },
+            {
+              "start": 96,
+              "end": 100,
+              "type": "mention",
+              "target": [
+                "detail",
+                "ml-loss-function"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-split-eq",
+          "file": "d-split.tex",
+          "display": "d-split"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-split-note1",
+          "source": "这里 Z 是同分布的独立新记录，R(f) 是固定规则的泛化误差，即对新记录取期望后的错率。",
+          "marks": [
+            {
+              "start": 27,
+              "end": 31,
+              "type": "mention",
+              "target": [
+                "detail",
+                "ml-generalization-error"
+              ]
+            },
+            {
+              "start": 38,
+              "end": 40,
+              "type": "mention",
+              "target": [
+                "detail",
+                "stat-expectation"
+              ]
+            }
+          ]
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-split-basis",
+          "source": "分开下标能隔离三次用数的前提是记录之间独立。若同一包裹有多次拍照，按照片随机拆分就可能让同一件包裹跨组，产生数据泄漏。",
+          "marks": [
+            {
+              "start": 54,
+              "end": 58,
+              "type": "mention",
+              "target": [
+                "detail",
+                "ml-data-leakage"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-candidate",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-candidate-body",
+          "source": "给定训练集并固定拟合所用的随机数。对事先指定的候选 k，验证集平均错率的条件期望恰等于这条规则的真实错率。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-candidate-eq",
+          "file": "d-candidate.tex",
+          "display": "d-candidate"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-candidate-basis",
+          "source": "在这个条件下，fₖ 已经固定，验证记录仍与新记录同分布。逐项取期望，每项贡献相同。这里不能把 k 换成读过 V 才决定的下标。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-selection",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-selection-body",
+          "source": "令 k̂ 为验证错率最小的下标，并列时取最小编号。对任一预先固定的 k，胜者的验证错率都不大于它。先取条件期望，再对右侧取最小值。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-selection-eq",
+          "file": "d-selection.tex",
+          "display": "d-selection"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-selection-basis",
+          "source": "第一行用到期望保序，对每个 k 成立才可取右端最小值。第二行因为选中的真实错率必定不低于所有候选真实错率的最小值。因此最低验证错率平均而言可能偏低，单次划分未必偏低。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-coin",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-coin-body",
+          "source": "取 K=2、m=1。假设每个包裹独立地以一半概率破损。两个配置忽略特征，分别恒报完好和恒报破损。记验证标签为 y。若 y 是 0 就选前者，若是 1 就选后者。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-coin-eq",
+          "file": "d-coin.tex",
+          "display": "d-coin"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-coin-basis",
+          "source": "两条规则的验证错误刚好互补，故最低值总为零。下一件与验证件独立，无论选谁，预测错的概率都是一半。这里偏低了整整 50 个百分点。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-test",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-test-body",
+          "source": "选好配置后锁定最终规则 g。它可以是选中的原规则，也可以按约定用 T 与 V 重新拟合。保持 U 完全未用，再计算测试错率。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-test-eq",
+          "file": "d-test.tex",
+          "display": "d-test"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-test-note1",
+          "source": "在刚才的例子里，测试错率平均为 0.5，即使验证错率始终为 0。测试只有一件时，实际读数仍只能是 0 或 1。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-test-basis",
+          "source": "给定 T、V 和全部拟合随机数，g 已确定，测试记录仍独立于它。由此估到的是这次锁定的 g 的风险。若根据测试结果继续改配置再报最低值，选择带来的偏差就可能重现。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}
