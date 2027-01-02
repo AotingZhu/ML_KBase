@@ -1,0 +1,190 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "一个实矩阵有 n 列，为什么输出可能只有少数几个独立方向？给定 m 行 n 列的 A 和 n 维实列向量 x，把列空间的维数记作 r。我们要说明行空间为什么也有 r 维，并数清有多少个独立的输入方向会被消去。",
+      "marks": [
+        {
+          "start": 3,
+          "end": 5,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-matrix"
+          ]
+        },
+        {
+          "start": 50,
+          "end": 52,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-vector"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-question-2",
+      "file": "d-problem.tex",
+      "display": "math-rank-d-problem"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-eliminate",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-eliminate-body",
+          "source": "对 A 做初等行变换，化为行最简形 R，记非零行数为 k。把所有行变换合为一个可逆的 m 阶方阵 E。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-eliminate-body-2",
+          "file": "d-eliminate.tex",
+          "display": "math-rank-d-eliminate"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-eliminate-basis",
+          "source": "换行、乘非零数、加上另一行的倍数都有逆操作。若一组列按某些系数组合为零，变换后仍为零，逆操作也成立。因此哪些列线性无关不会因行变换改变。",
+          "marks": [
+            {
+              "start": 55,
+              "end": 59,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-linear-independence"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-columns",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-columns-body",
+          "source": "在 R 中，每个非零行的首个非零元为主元 1，所在列的其他元素全为零。把这 k 个主元列排在一起，得到前 k 行为单位阵、其余行为零的一组列。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-columns-body-2",
+          "file": "d-columns.tex",
+          "display": "math-rank-d-columns"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-columns-basis",
+          "source": "这些列分别占据不同坐标轴，且 R 的每一列在末尾的零行上都为零，所以它们构成列空间的一组基。列之间的所有线性关系都保留，故原矩阵对应位置的列也是原列空间的基。",
+          "marks": [
+            {
+              "start": 44,
+              "end": 45,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-basis"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-rows",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-rows-body",
+          "source": "再看行。若 R 的 k 个非零行按系数组合为零，逐个读取主元所在的列，每次都只能读到一个系数，所以所有系数都为零。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-rows-body-2",
+          "file": "d-rows.tex",
+          "display": "math-rank-d-rows"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-rows-basis",
+          "source": "每个新行是原行的线性组合，逆操作又把原行写成新行的组合，两个行空间相同。R 的非零行既独立又张成行空间，因此行秩等于列秩。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-free",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-free-body",
+          "source": "解齐次方程时，每个主元对应一个由其余自由变量确定的坐标。自由坐标共有 n 减 r 个。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-free-body-2",
+          "file": "d-free.tex",
+          "display": "math-rank-d-free"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-free-basis",
+          "source": "任意给定自由坐标都恰好对应一个解，且主元坐标是自由坐标的线性组合。依次让一个自由坐标为 1、其余为 0，得到的解线性无关且张成整个解空间。若 r 等于 n，就只剩零解。若 A 为零，全部坐标都自由。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-example",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-example-body",
+          "source": "下面三列中，第三列等于前两列之和。把第二行减去第一行的两倍，再用新的第二行消掉第一行的第二项。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-example-body-2",
+          "file": "d-example.tex",
+          "display": "math-rank-d-example"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-example-basis",
+          "source": "两个主元说明输出有两个独立方向。令第三个坐标为 t，前两个坐标都必须等于负 t。代回原矩阵得到零，正好有一个被消去的方向。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-example-basis-2",
+          "file": "d-kernel.tex",
+          "display": "math-rank-d-kernel"
+        }
+      ]
+    }
+  ]
+}

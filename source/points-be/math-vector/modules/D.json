@@ -1,0 +1,150 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "把一条样本记录写成列向量后，为什么给每个特征乘上权重再求和，就能得到一个分数？设样本有 d 个实数特征，d 至少为 1。样本 x 与权重 w 使用相同的特征顺序，先不加截距。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-question-2",
+      "file": "d-given.tex",
+      "display": "math-vector-d-given"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-axes",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-axes-body",
+          "source": "构造 d 个单位向量。第 i 个只在位置 i 上取 1，其余位置都是 0。将它乘以第 i 个特征的数值，再把这些单独的贡献相加。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-axes-body-2",
+          "file": "d-axes.tex",
+          "display": "math-vector-d-axes"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-axes-basis",
+          "source": "检查第 j 个位置时，只有下标等于 j 的项会留下来。每个位置都与原记录相同，这个和就等于 x。反过来，若换一组系数仍得到 x，逐个读取位置就会得到原系数，这说明标准基下的坐标唯一。",
+          "marks": [
+            {
+              "start": 81,
+              "end": 88,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-basis"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-linear",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-linear-body",
+          "source": "设打分规则 L 将向量映到实数，满足可加性和数乘相容性。把只开启一个特征时的单位分数记为对应的权重。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-linear-body-2",
+          "file": "d-linear.tex",
+          "display": "math-vector-d-linear"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-linear-basis",
+          "source": "这里 u、v 是同维输入，两个系数为任意实数。反复使用线性条件，先拆开有限和，再把各个倍数提出来。因此只知道 d 个单位分数就能确定每个样本的线性分数。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-score",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-score-body",
+          "source": "把权重转成一行，与样本这一列相乘。这就是两者的欧氏内积，结果只有一个数。",
+          "marks": [
+            {
+              "start": 25,
+              "end": 27,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-inner-product"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-score-body-2",
+          "file": "d-score.tex",
+          "display": "math-vector-d-score"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-score-basis",
+          "source": "按矩阵乘法，一行 d 列乘 d 行一列，内侧维数相同。若另加非零截距，零输入也会有非零分数，此时整体是仿射映射，线性推导适用于其中的加权和。",
+          "marks": [
+            {
+              "start": 1,
+              "end": 3,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-matrix"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-example",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-example-body",
+          "source": "一条记录有三个特征。分别算出三个贡献，再把第二、第三个特征的顺序交换一次。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-example-body-2",
+          "file": "d-example.tex",
+          "display": "math-vector-d-example"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-example-basis",
+          "source": "只调换记录里的两个位置，会让数值乘上不同的权重。若权重也同步调换，三项只是相加顺序变了，分数仍为 7。这解释了为什么向量的维数和坐标含义都要对齐。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

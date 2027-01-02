@@ -1,0 +1,167 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "从 a 出发移动 h，为什么二阶近似中的二次项要除以 2？设实函数 f 在包含 a 与 a+h 的开区间上有连续的三阶导数。我们先让近似式在 a 处与原函数匹配到二阶，再估计走到新位置后会差多少。",
+      "marks": [
+        {
+          "start": 59,
+          "end": 61,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-derivative"
+          ]
+        }
+      ]
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-match",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-match-body",
+          "source": "令 t 表示相对 a 的位移，用待定系数写一个二次多项式。依次在位移为零处计算函数值、斜率和斜率的变化率。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-match-body-2",
+          "file": "d-match.tex",
+          "display": "math-taylor-expansion-d-match"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-match-basis",
+          "source": "对二次项求一次导数得到一次项，再求一次就留下常数 2 倍的原系数。位移为零对应原函数在 a 处取值。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-coefficients",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-coefficients-body",
+          "source": "要求三项分别相等，逐个解出系数。二阶导数等于二次项系数的两倍，所以最后一个系数必须除以 2。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-coefficients-body-2",
+          "file": "d-coefficients.tex",
+          "display": "math-taylor-expansion-d-coefficients"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-coefficients-basis",
+          "source": "每个条件恰好确定一个系数。这只保证了起点处的匹配，尚不能把新位置的函数值和多项式画上等号。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-remainder",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-remainder-body",
+          "source": "定义误差函数 g。由于刚才的匹配，起点处的误差和前两阶导数都为零，而三阶导数完全来自 f。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-remainder-body-2",
+          "file": "d-error.tex",
+          "display": "math-taylor-expansion-d-error"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-remainder-body-3",
+          "source": "从第三阶开始逐次积分，先恢复二阶，再恢复一阶，最后得到误差本身。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-remainder-body-4",
+          "file": "d-integrals.tex",
+          "display": "math-taylor-expansion-d-integrals"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-remainder-basis",
+          "source": "各阶导数连续，可以逐次使用微积分基本定理。每次积分的起点值均为零，所以没有遗漏常数项。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-bound",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-bound-body",
+          "source": "在 a 到 a+h 之间取三阶导数绝对值的上界 M。每次积分都用绝对值估计，依次得到三层上界。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-bound-body-2",
+          "file": "d-bound.tex",
+          "display": "math-taylor-expansion-d-bound"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-bound-basis",
+          "source": "连续函数在闭线段上有界。这里 s、t 都在 0 与 h 之间。若 h 为负，反向积分取绝对值后仍可沿位移长度估计。固定起点附近的一段闭区间就能用同一个 M 比较不同步长。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-example",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-example-body",
+          "source": "所以精确等式必须带上余项。取三次函数在 1 附近展开，向右走 0.1，看看舍去余项会怎样。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-example-body-2",
+          "file": "d-answer.tex",
+          "display": "math-taylor-expansion-d-answer"
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-example-body-3",
+          "file": "d-example.tex",
+          "display": "math-taylor-expansion-d-example"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-example-basis",
+          "source": "此例三阶导数恒为 6，实际误差恰好达到上界。步长减半，三次误差缩到原来的八分之一。对一般函数，在同一上界下缩小到八分之一的是误差界。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

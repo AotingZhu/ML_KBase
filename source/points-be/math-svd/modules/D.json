@@ -1,0 +1,301 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "一个把 n 维输入送到 m 维输出的实矩阵 A，即使不是方阵，能否把它的作用拆成换坐标、逐轴伸缩和在输出空间重组这三步？我们要给输入和输出各选一组基。每组都由两两正交的单位向量组成。伸缩量为零时，也要保证分解成立。",
+      "marks": [
+        {
+          "start": 19,
+          "end": 21,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-matrix"
+          ]
+        },
+        {
+          "start": 73,
+          "end": 74,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-basis"
+          ]
+        },
+        {
+          "start": 81,
+          "end": 83,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-orthogonality"
+          ]
+        },
+        {
+          "start": 86,
+          "end": 88,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-vector"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-question-2",
+      "file": "d-goal.tex",
+      "display": "math-svd-d-goal"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-gram",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-gram-body",
+          "source": "先在输入空间构造方阵 B。对任意实列向量 x，B 对应的二次型正好是输出的欧氏范数平方。",
+          "marks": [
+            {
+              "start": 28,
+              "end": 31,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-quadratic-form"
+              ]
+            },
+            {
+              "start": 39,
+              "end": 41,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-norm"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-gram-body-2",
+          "file": "d-gram.tex",
+          "display": "math-svd-d-gram"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-gram-basis",
+          "source": "A 的转置有 m 列，A 有 m 行，相乘时对 m 个输出坐标求和。结果实对称，且对所有输入都有非负二次型，因此 B 是半正定矩阵。",
+          "marks": [
+            {
+              "start": 60,
+              "end": 65,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-psd-matrix"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-right",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-right-body",
+          "source": "对 B 做特征分解，把单位特征向量按特征值从大到小排成 V。记正特征值的个数为 r，重数计入。",
+          "marks": [
+            {
+              "start": 5,
+              "end": 9,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-eigendecomposition"
+              ]
+            },
+            {
+              "start": 13,
+              "end": 17,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-eigenvalue"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-right-body-2",
+          "file": "d-right.tex",
+          "display": "math-svd-d-right"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-right-basis",
+          "source": "B 满足实对称矩阵的谱定理的条件，即使出现重根也能选到完整的标准正交基。由于每个特征值都是长度平方，开非负平方根就得到该方向的伸缩量。",
+          "marks": [
+            {
+              "start": 4,
+              "end": 13,
+              "type": "theorem",
+              "target": [
+                "detail",
+                "math-eigendecomposition"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-left",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-left-body",
+          "source": "对每个正伸缩量，把输出除以其长度，得到单位向量。再计算两个这样的输出方向之间的内积。",
+          "marks": [
+            {
+              "start": 39,
+              "end": 41,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-inner-product"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-left-body-2",
+          "file": "d-left.tex",
+          "display": "math-svd-d-left"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-left-basis",
+          "source": "两个除数都严格为正。下标相异时，右侧基的正交性使分子为零。下标相同时分子分母都是同一个正特征值。这样得到的 r 个方向在 m 维空间中彼此独立，故 r 不超过 m。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-zeros",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-zeros-body",
+          "source": "若特征值为零，相应输出的长度为零，所以输出本身就是零。把已有的 r 个输出方向补成 m 维空间的一组标准正交基，按列组成 U。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-zeros-body-2",
+          "file": "d-zeros.tex",
+          "display": "math-svd-d-zeros"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-zeros-basis",
+          "source": "有限维空间中，若当前方向还未张成全空间，就选一个在其张成空间之外的向量，减去在各已有单位方向上的正交投影，再除以剩余的非零长度。重复到满 m 个方向。Σ 仅前 r 个对角元为正，其余位置全为零，补入的列不会改变乘积。",
+          "marks": [
+            {
+              "start": 48,
+              "end": 52,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-projection"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-assemble",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-assemble-body",
+          "source": "V 为正交方阵，等式右乘它的转置就恢复 A。展开为逐列的外积之和，还能直接读出输出空间。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-assemble-body-2",
+          "file": "d-assemble.tex",
+          "display": "math-svd-d-assemble"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-assemble-basis",
+          "source": "任意输出都是前 r 个左侧方向的线性组合，且每个这样的方向都能由相应输入方向除以正伸缩量得到。因此 A 的秩恰为 r。零矩阵对应空和。若输入维数大于输出维数，Σ 仍只有较小维数那么多个对角位置。",
+          "marks": [
+            {
+              "start": 53,
+              "end": 54,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-rank"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-example",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-example-body",
+          "source": "考虑两行三列的例子。第一行沿前两个坐标的和取值，第二行只读第三个坐标。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-example-body-2",
+          "file": "d-example.tex",
+          "display": "math-svd-d-example"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-example-basis",
+          "source": "逐列相乘，前两个输出沿两条坐标轴，最后一列消失。取 U 为二阶单位阵即可，第三个输入方向无需除以零。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-example-basis-2",
+          "file": "d-verify.tex",
+          "display": "math-svd-d-verify"
+        }
+      ]
+    }
+  ]
+}
