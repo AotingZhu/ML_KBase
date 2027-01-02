@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-update",
+      "source": "F_t 是第 t 轮后的函数，h_t 是在当前伪残差上拟合的弱学习器，η 是固定或可调的学习率。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-update-formula",
+      "source": "",
+      "marks": [],
+      "file": "additive-update.tex",
+      "display": "additive-update"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-gradient",
+      "source": "对样本 i，伪残差是损失对当前预测的负导数。平方损失时，它恰好等于真实值减当前预测。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-gradient-formula",
+      "source": "",
+      "marks": [],
+      "file": "negative-gradient.tex",
+      "display": "negative-gradient"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-objective",
+      "source": "每轮希望选择 h，使经验损失下降。训练过程是函数空间中的逐步优化，不要求一次找到全局最优函数。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-objective-formula",
+      "source": "",
+      "marks": [],
+      "file": "stage-objective.tex",
+      "display": "stage-objective"
+    }
+  ]
+}

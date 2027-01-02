@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-map",
+      "source": "用 Ω 表示所有可能的试验结果，ω 表示其中一次结果，X(ω) 是随机变量的实现值。分布函数 F_X(t) 回答“X 不超过 t 的概率是多少”。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-cdf-formula",
+      "source": "",
+      "marks": [],
+      "file": "cdf.tex",
+      "display": "cdf"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-pmf-pdf",
+      "source": "离散型变量在每个取值 x 上有质量 p_X(x)，连续型变量在实数轴上有密度 f_X(x)。密度不是点概率，区间概率由密度在区间上的面积给出。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-pmf-pdf-formula",
+      "source": "",
+      "marks": [],
+      "file": "pmf-pdf.tex",
+      "display": "pmf-pdf"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-moments",
+      "source": "若期望存在，μ_X 是分布加权平均，方差是平方偏离的期望。离散求和与连续积分分别对应两种取值结构。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-moments-formula",
+      "source": "",
+      "marks": [],
+      "file": "moments.tex",
+      "display": "moments"
+    }
+  ]
+}

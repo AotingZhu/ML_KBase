@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-objective",
+      "source": "X 是 n×p 特征矩阵，y 是 n 维标签，β 是 p 维系数，截距 b 可单独处理。损失与惩罚的权重必须明确，否则不同实现的参数含义不能直接比较。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-objective-formula",
+      "source": "",
+      "marks": [],
+      "file": "objective.tex",
+      "display": "objective"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-mix",
+      "source": "α=1 退化为 Lasso，α=0 对应 Ridge（在本参数化下）。0<α<1 同时具有两类惩罚。λ=0 时没有正则化。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-mix-formula",
+      "source": "",
+      "marks": [],
+      "file": "mixing.tex",
+      "display": "mixing"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-coordinate",
+      "source": "对单个坐标做优化时，L1 项的次梯度在零点是区间而非单个数，因此软阈值形式会把足够小的坐标直接置零。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-coordinate-formula",
+      "source": "",
+      "marks": [],
+      "file": "subgradient.tex",
+      "display": "subgradient"
+    }
+  ]
+}

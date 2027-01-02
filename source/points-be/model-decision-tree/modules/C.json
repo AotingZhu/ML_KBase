@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-gini",
+      "source": "节点 t 中类别 k 的比例为 p_{k|t}。基尼不纯度是随机抽取两次标签时类别不一致的概率，也可写成 1−各类别比例平方和。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-gini-formula",
+      "source": "",
+      "marks": [],
+      "file": "gini.tex",
+      "display": "gini"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-entropy",
+      "source": "熵衡量节点标签分布的不确定性。分裂的加权不纯度越小，说明子节点相对更纯。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-entropy-formula",
+      "source": "",
+      "marks": [],
+      "file": "entropy.tex",
+      "display": "entropy"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-split",
+      "source": "父节点 t 按候选切分 s 分成子节点 t_L 与 t_R。信息增益用父节点不纯度减去按样本比例加权的子节点不纯度。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-split-formula",
+      "source": "",
+      "marks": [],
+      "file": "split-gain.tex",
+      "display": "split-gain"
+    }
+  ]
+}

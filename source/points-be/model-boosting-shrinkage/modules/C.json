@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-update",
+      "source": "h_t 是第 t 轮拟合出的弱学习器，η 是收缩率。保持 h_t 不变时，η 直接缩放本轮对函数值的增量。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-update-formula",
+      "source": "",
+      "marks": [],
+      "file": "shrinkage-update.tex",
+      "display": "shrinkage-update"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-path",
+      "source": "经过 T 轮后，模型是各轮弱学习器的加权和。若 η 固定，所有轮次的系数相同；实际实现也可能结合轮次权重或正则化。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-path-formula",
+      "source": "",
+      "marks": [],
+      "file": "ensemble-path.tex",
+      "display": "ensemble-path"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-budget",
+      "source": "学习率与轮数共同决定总的拟合预算，不能只用单一参数解释模型复杂度。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-budget-formula",
+      "source": "",
+      "marks": [],
+      "file": "budget.tex",
+      "display": "budget"
+    }
+  ]
+}

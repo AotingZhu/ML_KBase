@@ -1,0 +1,24 @@
+{
+  "id": "B",
+  "title": "原理理解",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "b-bootstrap",
+      "source": "对 n 个训练样本有放回抽样 n 次，得到一份 bootstrap 样本并训练一个基学习器。重复 B 次得到 f_1,...,f_B，回归取平均，分类取多数票。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-variance",
+      "source": "若各预测误差近似独立，平均会抵消一部分随机波动。实际学习器往往相关，因此方差下降受相关性限制。Bagging 主要针对高方差、对数据扰动敏感的模型。",
+      "marks": []
+    },
+    {
+      "kind": "text",
+      "anchor": "b-oob",
+      "source": "一次 bootstrap 样本平均只包含约 63.2% 的不同训练样本，未被抽中的样本可作为该基学习器的 out-of-bag 观测。汇总 OOB 预测可得到内部误差估计，但它仍不是独立外部测试集。",
+      "marks": []
+    }
+  ]
+}

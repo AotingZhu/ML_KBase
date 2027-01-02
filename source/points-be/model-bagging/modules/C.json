@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "title": "数学基础",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "c-ensemble",
+      "source": "令 f_b(x) 是第 b 个 bootstrap 基学习器的输出。回归集成是这些输出的算术平均，B 越大时，有限样本下的蒙特卡洛波动通常减小。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-ensemble-formula",
+      "source": "",
+      "marks": [],
+      "file": "ensemble-mean.tex",
+      "display": "ensemble-mean"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-bootstrap",
+      "source": "bootstrap 抽样以放回方式从 n 个样本中抽 n 次。某一原始样本一次不被抽中的概率为 (1−1/n)^n，n 较大时趋近 e^{-1}。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-bootstrap-formula",
+      "source": "",
+      "marks": [],
+      "file": "bootstrap.tex",
+      "display": "bootstrap"
+    },
+    {
+      "kind": "text",
+      "anchor": "c-vote",
+      "source": "分类时可用多数票或类别概率平均。若基学习器误差相关，平均误差方差不会按独立情形完全下降。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "c-vote-formula",
+      "source": "",
+      "marks": [],
+      "file": "vote-variance.tex",
+      "display": "vote-variance"
+    }
+  ]
+}
