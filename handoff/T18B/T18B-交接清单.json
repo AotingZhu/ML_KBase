@@ -1,32 +1,336 @@
 {
   "task_id": "T18B",
-  "status": "not_started",
+  "status": "completed_with_open_issues",
   "task_title": "逐点计算、演示与注册",
   "baseline_versions": {
-    "requirement": "待填写",
-    "review": "待填写",
-    "technical": "待填写",
-    "execution": "待填写",
-    "tests": "待填写"
+    "requirement": "01 V1.1 @ d295e2de80fe1162212ffc8ad927f9fbf509bb23",
+    "review": "02 @ d295e2de80fe1162212ffc8ad927f9fbf509bb23",
+    "technical": "03 V1.3 @ d295e2de80fe1162212ffc8ad927f9fbf509bb23",
+    "execution": "04 @ d295e2de80fe1162212ffc8ad927f9fbf509bb23",
+    "tests": "05 测试用例及审核报告 @ d295e2de80fe1162212ffc8ad927f9fbf509bb23"
   },
   "direct_dependencies": [
     "T11A",
     "T12A",
     "T18A"
   ],
-  "required_files": [],
-  "exported_files": [],
-  "changed_files": [],
+  "required_files": [
+    "source/points/math-chain-rule/demo.js",
+    "source/points/math-chain-rule/registration.json",
+    "handoff/T18B/T18B-交接摘要.md",
+    "handoff/T18B/T18B-证据索引.md"
+  ],
+  "exported_files": [
+    "source/points/math-chain-rule/demo.js",
+    "source/points/math-chain-rule/registration.json",
+    "handoff/T18B/T18B-交接摘要.md",
+    "handoff/T18B/T18B-交接清单.json",
+    "handoff/T18B/T18B-证据索引.md",
+    "handoff/T18B/evidence/math-chain-rule.cjs",
+    "handoff/T18B/evidence/math-chain-rule.txt",
+    "handoff/T18B/evidence/math-chain-rule.png"
+  ],
+  "changed_files": [
+    "source/points/math-chain-rule/demo.js",
+    "source/points/math-chain-rule/registration.json",
+    "handoff/T18B/T18B-交接摘要.md",
+    "handoff/T18B/T18B-交接清单.json",
+    "handoff/T18B/T18B-证据索引.md",
+    "handoff/T18B/evidence/math-chain-rule.cjs",
+    "handoff/T18B/evidence/math-chain-rule.txt",
+    "handoff/T18B/evidence/math-chain-rule.png"
+  ],
   "acceptance": {
-    "status": "not_verified",
-    "items": []
+    "status": "passed_for_isolated_batch",
+    "role": "support",
+    "items": [
+      {
+        "scene": "02",
+        "req_ac": "016",
+        "evidence": "E2",
+        "status": "passed"
+      },
+      {
+        "scene": "02",
+        "req_ac": "017",
+        "evidence": "E3",
+        "status": "not_applicable"
+      },
+      {
+        "scene": "06",
+        "req_ac": "045",
+        "evidence": "E4",
+        "status": "passed"
+      },
+      {
+        "scene": "06",
+        "req_ac": "046",
+        "evidence": "E5",
+        "status": "passed"
+      },
+      {
+        "scene": "06",
+        "req_ac": "047",
+        "evidence": "E6",
+        "status": "not_applicable"
+      },
+      {
+        "scene": "06",
+        "req_ac": "048",
+        "evidence": "E7",
+        "status": "not_applicable"
+      },
+      {
+        "scene": "06",
+        "req_ac": "049",
+        "evidence": "E8",
+        "status": "not_applicable"
+      },
+      {
+        "scene": "06",
+        "req_ac": "050",
+        "evidence": "E9",
+        "status": "not_applicable"
+      },
+      {
+        "scene": "06",
+        "req_ac": "051",
+        "evidence": "E10",
+        "status": "not_applicable"
+      },
+      {
+        "scene": "06",
+        "req_ac": "052",
+        "evidence": "E11",
+        "status": "passed"
+      },
+      {
+        "scene": "06",
+        "req_ac": "053",
+        "evidence": "E12",
+        "status": "passed"
+      },
+      {
+        "scene": "06",
+        "req_ac": "054",
+        "evidence": "E13",
+        "status": "not_applicable"
+      },
+      {
+        "scene": "06",
+        "req_ac": "055",
+        "evidence": "E14",
+        "status": "passed"
+      },
+      {
+        "scene": "06",
+        "req_ac": "056",
+        "evidence": "E15",
+        "status": "passed"
+      },
+      {
+        "scene": "06",
+        "req_ac": "057",
+        "evidence": "E16",
+        "status": "passed"
+      }
+    ],
+    "additional": [
+      "E1 注册集合",
+      "E17 复位、清理与 D 隔离",
+      "E18 离线约束、EX-001～008、REQ-162",
+      "06-3.3 §6、06-4 §5 复算"
+    ],
+    "not_verified": [
+      "T18C 全库注册与编译",
+      "T19 实际入口和整包联验",
+      "T20 三平台终验"
+    ]
   },
   "evidence": {
     "index_file": "handoff/T18B/T18B-证据索引.md",
-    "files": []
+    "files": [
+      "handoff/T18B/evidence/math-chain-rule.cjs",
+      "handoff/T18B/evidence/math-chain-rule.txt",
+      "handoff/T18B/evidence/math-chain-rule.png"
+    ]
   },
-  "known_issues": [],
+  "known_issues": [
+    "T11A、T12A 的真实入口限制保留。本批在离线内存页面用受控时钟和单点数据验证。",
+    "T18A 书目定位、历史提交说明与 F 复算细节不阻断本点。仅发布 math-chain-rule，未覆盖其他 ID。"
+  ],
   "downstream_tasks": [
     "T18C"
-  ]
+  ],
+  "task_version": "T18B v1",
+  "branch": "task/T18B",
+  "input_commit": "d295e2de80fe1162212ffc8ad927f9fbf509bb23",
+  "scope": {
+    "ids": [
+      "math-chain-rule"
+    ],
+    "accepted": [
+      "math-chain-rule"
+    ],
+    "blocked": [],
+    "overall_status": "in_progress"
+  },
+  "dependency_versions": {
+    "T11A": {
+      "task_version": "T11A v1",
+      "status": "completed_with_open_issues",
+      "input_commit": "1ed8eafff5dcb140f8bf8ea8a5d9bee3736b132f",
+      "required_files": [
+        "runtime/assets/js/parameters.js",
+        "handoff/T11A/T11A-交接摘要.md"
+      ]
+    },
+    "T12A": {
+      "task_version": "T12A v1",
+      "status": "completed_with_open_issues",
+      "input_commit": "bf314eec91690ed44686a7a0c820ffac6524e237",
+      "required_files": [
+        "runtime/assets/js/demo.js",
+        "handoff/T12A/T12A-交接摘要.md"
+      ]
+    },
+    "T18A": {
+      "task_version": "T18A v1",
+      "status": "completed_with_open_issues",
+      "input_commit": "588078538088c305f0f9def1414a4e757f44b6cc",
+      "required_files": [
+        "handoff/T18A/T18A-交接摘要.md",
+        "handoff/T18A/T18A-证据索引.md",
+        "handoff/T18A/evidence/math-chain-rule.md",
+        "source/points/math-chain-rule/coverage.json",
+        "source/points/math-chain-rule/modules/A.json",
+        "source/points/math-chain-rule/modules/B.json",
+        "source/points/math-chain-rule/modules/C.json",
+        "source/points/math-chain-rule/latex/scalar-chain.tex",
+        "source/points/math-chain-rule/latex/local-linearization.tex",
+        "source/points/math-chain-rule/latex/branch-sum.tex",
+        "source/points/math-chain-rule/latex/second-derivative.tex",
+        "source/points/math-chain-rule/modules/D.json",
+        "source/points/math-chain-rule/latex/d-inner-quotient.tex",
+        "source/points/math-chain-rule/latex/d-outer-error.tex",
+        "source/points/math-chain-rule/latex/d-compose-quotient.tex",
+        "source/points/math-chain-rule/latex/d-scalar-limit.tex",
+        "source/points/math-chain-rule/latex/d-components-size.tex",
+        "source/points/math-chain-rule/latex/d-linear-part.tex",
+        "source/points/math-chain-rule/latex/d-remainder-bound.tex",
+        "source/points/math-chain-rule/latex/d-paths-limit.tex",
+        "source/points/math-chain-rule/latex/d-two-factors.tex",
+        "source/points/math-chain-rule/latex/d-factor-rates.tex",
+        "source/points/math-chain-rule/latex/d-product-split.tex",
+        "source/points/math-chain-rule/latex/d-product-limit.tex",
+        "source/points/math-chain-rule/latex/d-second-result.tex",
+        "source/points/math-chain-rule/modules/E.json",
+        "source/points/math-chain-rule/modules/F.json",
+        "source/points/math-chain-rule/code/chain_rule_demo.py",
+        "source/points/math-chain-rule/modules/G.json",
+        "source/points/math-chain-rule/modules/H.json",
+        "source/points/math-chain-rule/modules/I.json",
+        "handoff/T18A/input/math-chain-rule/06-3.3.md",
+        "handoff/T18A/input/math-chain-rule/06-4.md"
+      ]
+    }
+  },
+  "input_files": [
+    "execution/00-A轮执行契约.md",
+    "execution/00-任务依赖与交接规则.md",
+    "execution/00-公共执行契约.md",
+    "execution/00-基线索引.md",
+    "execution/cards/T18B.md",
+    "execution/excerpts/T18B-01-需求依据.md",
+    "execution/excerpts/T18B-03-技术依据.md",
+    "baseline/01-需求规格书-冻结版.md",
+    "baseline/03-技术实施方案-正式基线版(冻结版）.md",
+    "handoff/T11A/T11A-交接摘要.md",
+    "handoff/T11A/T11A-交接清单.json",
+    "runtime/assets/js/parameters.js",
+    "handoff/T12A/T12A-交接摘要.md",
+    "handoff/T12A/T12A-交接清单.json",
+    "runtime/assets/js/demo.js",
+    "handoff/T18A/T18A-交接摘要.md",
+    "handoff/T18A/T18A-交接清单.json",
+    "handoff/T18A/T18A-证据索引.md",
+    "handoff/T18A/evidence/math-chain-rule.md",
+    "source/points/math-chain-rule/coverage.json",
+    "source/points/math-chain-rule/modules/A.json",
+    "source/points/math-chain-rule/modules/B.json",
+    "source/points/math-chain-rule/modules/C.json",
+    "source/points/math-chain-rule/latex/scalar-chain.tex",
+    "source/points/math-chain-rule/latex/local-linearization.tex",
+    "source/points/math-chain-rule/latex/branch-sum.tex",
+    "source/points/math-chain-rule/latex/second-derivative.tex",
+    "source/points/math-chain-rule/modules/D.json",
+    "source/points/math-chain-rule/latex/d-inner-quotient.tex",
+    "source/points/math-chain-rule/latex/d-outer-error.tex",
+    "source/points/math-chain-rule/latex/d-compose-quotient.tex",
+    "source/points/math-chain-rule/latex/d-scalar-limit.tex",
+    "source/points/math-chain-rule/latex/d-components-size.tex",
+    "source/points/math-chain-rule/latex/d-linear-part.tex",
+    "source/points/math-chain-rule/latex/d-remainder-bound.tex",
+    "source/points/math-chain-rule/latex/d-paths-limit.tex",
+    "source/points/math-chain-rule/latex/d-two-factors.tex",
+    "source/points/math-chain-rule/latex/d-factor-rates.tex",
+    "source/points/math-chain-rule/latex/d-product-split.tex",
+    "source/points/math-chain-rule/latex/d-product-limit.tex",
+    "source/points/math-chain-rule/latex/d-second-result.tex",
+    "source/points/math-chain-rule/modules/E.json",
+    "source/points/math-chain-rule/modules/F.json",
+    "source/points/math-chain-rule/code/chain_rule_demo.py",
+    "source/points/math-chain-rule/modules/G.json",
+    "source/points/math-chain-rule/modules/H.json",
+    "source/points/math-chain-rule/modules/I.json",
+    "handoff/T18A/input/math-chain-rule/06-3.3.md",
+    "handoff/T18A/input/math-chain-rule/06-4.md",
+    "source/common/inline.js",
+    "runtime/assets/data/coverage.js",
+    "runtime/assets/js/detail.js",
+    "runtime/assets/css/detail.css",
+    "build/compile.cjs",
+    "build/verify.cjs",
+    "handoff/T18B/T18B-交接摘要.md",
+    "handoff/T18B/T18B-交接清单.json",
+    "handoff/T18B/T18B-证据索引.md"
+  ],
+  "points": {
+    "math-chain-rule": {
+      "final_level": "一般",
+      "parameters": false,
+      "dynamic": true,
+      "demo_type": "steps",
+      "controls": [
+        "playPauseResume",
+        "jump"
+      ],
+      "expected": [
+        "demo"
+      ],
+      "declared": [
+        "demo"
+      ],
+      "registered": [
+        "demo"
+      ],
+      "duration_ms": 16000,
+      "step_count": 8,
+      "implementation": [
+        "source/points/math-chain-rule/demo.js",
+        "source/points/math-chain-rule/registration.json"
+      ],
+      "source": "handoff/T18A/T18A-证据索引.md E5，06-3.3 §1～7",
+      "status": "completed_with_open_issues"
+    }
+  },
+  "sha256": {
+    "source/points/math-chain-rule/demo.js": "32259a5878727364a4c04162e317fc650d4b33ab5671b5a234f0e13acf05dc61",
+    "source/points/math-chain-rule/registration.json": "9d8da0a1ac28b0a2652c96640d5353df22d136a0898007732506d77606693fa1",
+    "handoff/T18B/T18B-交接摘要.md": "2fcf3c37d418551637f6f5ead1151e78a14453a3f16cba00dd8a15c25c940bbe",
+    "handoff/T18B/T18B-证据索引.md": "0ed7077937aedff6d85a1cbc0d6117a00f6a13ee8ff8b9a7e665f148502e5649",
+    "handoff/T18B/evidence/math-chain-rule.cjs": "06788ea6c1cb5147ed0e705692277a97bb19d3fffba11e63443fcb6833cfe026",
+    "handoff/T18B/evidence/math-chain-rule.txt": "cdd02af73b4f922291715c34d6807bbb4cfe5849ef1ccec16e879ce8c02d622e",
+    "handoff/T18B/evidence/math-chain-rule.png": "8ded209ea047c4240ec0da4ac339232e4ad170897b051a3a6ca7116765d002f2"
+  }
 }
