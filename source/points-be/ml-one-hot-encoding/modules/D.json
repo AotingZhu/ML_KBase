@@ -1,0 +1,138 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "无序类别 c_1 到 c_K 如何变成可进入线性模型的数值向量，并为何会出现一个可消除的系数冗余？设 K≥1，样本 c 属于且只属于这 K 个类别之一。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-q",
+          "source": "对类别 c 定义第 j 个位置的指示量。条件 c=c_j 时取 1，否则取 0，因此编码向量为",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-indicator",
+          "file": "indicator.tex",
+          "display": "indicator"
+        },
+        {
+          "kind": "text",
+          "anchor": "d1-result",
+          "source": "因为样本只属于一个类别，恰有一个位置为 1，其余位置为 0，元素之和为 1。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "互斥且完备的类别假设保证恰好一个指示函数成立。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-q",
+          "source": "n 个样本逐行堆叠编码向量。令 X_{ij}=e(c^(i))_j，则 X 有 n 行 K 列，每行元素和为 1，矩阵形式为",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-matrix",
+          "file": "matrix.tex",
+          "display": "matrix"
+        },
+        {
+          "kind": "text",
+          "anchor": "d2-result",
+          "source": "右乘 K 维全 1 向量会对每行求和，因此得到 n 维全 1 向量。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "矩阵乘法的第 i 个分量是第 i 行与全 1 列向量的内积。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-q",
+          "source": "只使用这个字段做线性预测，设截距为 b，系数向量为 w。若 c^(i)=c_k，编码向量只有第 k 个位置为 1，所以",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-score",
+          "file": "score.tex",
+          "display": "score"
+        },
+        {
+          "kind": "text",
+          "anchor": "d3-result",
+          "source": "预测值只保留对应类别的系数 w_k，编码没有给类别强加大小顺序。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "将 one-hot 的单个非零位置代入线性组合，其他项都乘以 0。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-q",
+          "source": "对任意常数 δ，把 b 改为 b+δ，把所有 w_j 改为 w_j-δ。代入每个样本的预测式得到",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d4-mid",
+          "source": "(b+δ)+(w_k-δ)=b+w_k。两项 δ 抵消，所以所有预测不变。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d4-result",
+          "source": "参数表示存在一维平移冗余。固定 b=0 或固定一个基准系数为 0，可以选出唯一表示，但这是参数约束。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "冗余来自每行 one-hot 元素和为 1，代数抵消未改变任何样本预测。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

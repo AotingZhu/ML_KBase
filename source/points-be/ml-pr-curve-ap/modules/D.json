@@ -1,0 +1,138 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "给定带真值的二分类分数，如何从阈值名单推导 PR 曲线坐标，并计算平均精确率 AP？设 n 个样本中至少有一个正例，分数越大越倾向正类，同分样本使用同一阈值。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-q",
+          "source": "把不同分数按严格降序记为阈值 t_1 到 t_m。阈值 t_j 选中的名单满足 s_i≥t_j。正例总数、名单长度和名单中的正例数分别为",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-counts",
+          "file": "counts.tex",
+          "display": "counts"
+        },
+        {
+          "kind": "text",
+          "anchor": "d1-result",
+          "source": "每个阈值至少选中一个样本，所以 K_j>0。阈值降低时 K_j 与 H_j 都不会减少。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "指示函数把阈值条件转成 0 或 1，同分样本由同一阈值同时纳入。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-q",
+          "source": "名单中正例比例是精确率，名单覆盖全部正例的比例是召回率，因此",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-pr",
+          "file": "pr.tex",
+          "display": "pr"
+        },
+        {
+          "kind": "text",
+          "anchor": "d2-result",
+          "source": "K_j>0 保证 P_j 可除，N_+>0 保证 R_j 可除。空名单的召回率约定为 0，精确率没有分母时不定义。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "两个指标都是计数除以相应总数的比例，分母正性来自题设。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-q",
+          "source": "AP 把每一步新增的召回宽度 R_j-R_{j-1} 乘以该步精确率 P_j，再求和，得到",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-ap",
+          "file": "ap.tex",
+          "display": "ap"
+        },
+        {
+          "kind": "text",
+          "anchor": "d3-mid",
+          "source": "R_j 单调不减，宽度非负，最终召回率为 1 时宽度总和为 1，因此 AP 是按召回增量加权的精确率平均。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d3-result",
+          "source": "真值序列 1、0、1、0、1、0 时，已有式给出 AP=34/45。直线连接点后的梯形面积通常不同。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "AP 的求和式是离散面积定义，最终阈值纳入全部正例时 R_m=1。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-q",
+          "source": "若两个正例分数相同，它们必须在同一个阈值步骤中同时加入，此时 ΔR 等于新增正例数除以 N_+，不能任意拆分。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d4-result",
+          "source": "若没有正例，N_+=0，召回率和 AP 失去分母，必须在协议中声明处理方式。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "同分处理保持阈值分类器的实际行为，分母条件决定 AP 是否适用。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

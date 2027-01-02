@@ -1,0 +1,138 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "模型输出 q 被称为概率时，如何把校准条件写成条件期望，如何用分箱估计它，并计算 Brier 分数？设 Y∈{0,1}，模型输出 Q∈[0,1]。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-q",
+          "source": "校准要求预测值 q 等于拥有该预测值的总体中正例的条件概率。对二元 Y，条件期望就是条件正例概率，因此",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-condition",
+          "file": "condition.tex",
+          "display": "condition"
+        },
+        {
+          "kind": "text",
+          "anchor": "d1-result",
+          "source": "等式要求在 Q 分布下几乎处处成立。它描述总体条件关系，不要求每个有限样本的 y_i 等于 q_i。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "二元变量满足 E[Y|Q=q]=Pr(Y=1|Q=q)，a.s. 允许概率为零的预测值集合例外。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-q",
+          "source": "连续预测值通常不会重复，将预测值划分为非空分箱 B，对箱内 n_B 个样本分别平均预测概率和真实标签",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-bin",
+          "file": "bin.tex",
+          "display": "bin"
+        },
+        {
+          "kind": "text",
+          "anchor": "d2-result",
+          "source": "理想校准时，样本量增大后箱内平均标签应接近箱内平均预测值。可靠性图通常以 q̄_B 为横坐标，以 p̂_B 为纵坐标。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "分箱均值是有限样本的条件均值估计，n_B>0 是平均有定义的条件。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-q",
+          "source": "Brier 分数把每个概率预测与二元标签的平方差取平均",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-brier",
+          "file": "brier.tex",
+          "display": "brier"
+        },
+        {
+          "kind": "text",
+          "anchor": "d3-mid",
+          "source": "含 60 个正例和 40 个负例的箱内，若都预测 0.8，平方误差为 [60(0.8-1)^2+40(0.8-0)^2]/100=0.28。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d3-result",
+          "source": "若全预测 0.6，结果为 [60(0.6-1)^2+40(0.6-0)^2]/100=0.24。较小的回算分数只说明该组平方误差更小。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "将 y=1 与 y=0 分开计数，再按频数加权即可得到数值。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-q",
+          "source": "校准条件是总体条件关系，分箱是有限样本诊断，Brier 分数是概率误差的综合平方损失。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d4-result",
+          "source": "报告时应说明分箱规则、每箱样本数、正类定义和分数方向，不能把单一 Brier 数值等同于校准证明。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "总体性质与有限样本统计量处于不同逻辑层级，均需要明确评价集和协议。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

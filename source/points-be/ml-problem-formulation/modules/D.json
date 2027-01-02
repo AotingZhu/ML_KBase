@@ -1,0 +1,132 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "如何把业务目标写成可估计的风险、价值和约束优化问题？设第 i 件包裹的特征 x_i 在决策时可见，a∈{0,1} 分别表示普通包装和加固。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-q",
+          "source": "若 T(a) 是从决策到首次破损的时间，48 小时内破损可写为",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-risk",
+          "file": "risk.tex",
+          "display": "risk"
+        },
+        {
+          "kind": "text",
+          "anchor": "d1-result",
+          "source": "p_a(x) 是给定特征 x 时处理 a 下的条件破损风险。每件实际只观察被选择处理的结局，另一个处理的潜在结局不能直接读出。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "指示函数把事件转成 0 或 1，条件概率定义 p_a(x)。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-q",
+          "source": "设 L_i 是破损损失，c_i 是加固成本。加固相对普通包装期望避免的损失是 L_i[p_0(x_i)-p_1(x_i)]，扣除成本后得到净价值",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-value",
+          "file": "value.tex",
+          "display": "value"
+        },
+        {
+          "kind": "text",
+          "anchor": "d2-result",
+          "source": "风险下降足够大时 v_i>0，加固有正的期望净收益。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "期望损失等于损失金额乘以破损概率，两种策略的期望损失相减后扣除成本。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-q",
+          "source": "令 z_i∈{0,1} 表示是否加固，最多允许 k 件。假设每件价值可加且互不影响，优化问题为",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-choice",
+          "file": "choice.tex",
+          "display": "choice"
+        },
+        {
+          "kind": "text",
+          "anchor": "d3-result",
+          "source": "目标函数包含估计价值，约束同时限制选择变量的取值和总名额。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "二元变量表示不可分割的选择，互不影响假设使各件贡献可以相加。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-q",
+          "source": "若可行解选了 i 却未选 j，且 v_j>v_i，交换两件后的目标增量是 v_j-v_i>0，名额总数不变，原解不可能最优。重复交换后，最优解可按 v_i 从高到低选择至多 k 个正价值项目。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d4-result",
+          "source": "若名额未用满且下一个价值非正，增加该项目不会提高目标，所以不应强行选满 k 件。该结论依赖每件占一个名额、价值可加和没有相互作用。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "交换论证保持可行性并严格提高目标，排除了逆序选择。并列价值可产生多个等价最优解。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

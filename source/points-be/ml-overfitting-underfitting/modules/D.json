@@ -1,0 +1,132 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "一个模型在训练集上表现很好，为什么仍可能在新样本上变差？设 f 已经拟合完成，T 是训练集，V 是与训练过程独立的验证集，目标总体分布为 P。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-q",
+          "source": "对含 m 个样本的评价集 S，先计算每个样本的绝对误差，再取平均，得到经验风险",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-mae",
+          "file": "mae.tex",
+          "display": "mae"
+        },
+        {
+          "kind": "text",
+          "anchor": "d1-mid",
+          "source": "左式只对已观测样本求和。若样本独立同分布且 f 在评价前已经固定，样本平均可以作为总体风险的估计。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d1-result",
+          "source": "右式是未来随机对在 P 下的期望，描述模型面对新样本的平均误差。训练集参与了拟合，不能直接把训练经验风险当作总体量。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "期望是总体风险的定义，样本平均是经验风险的定义。独立同分布和模型固定是估计解释的条件。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-q",
+          "source": "分别在验证集和训练集计算经验风险，并相减，得到泛化间隔",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-gap",
+          "file": "gap.tex",
+          "display": "gap"
+        },
+        {
+          "kind": "text",
+          "anchor": "d2-result",
+          "source": "G 较大通常表示训练误差明显低于验证误差，提示可能过拟合或存在分布差异。G 接近零不能证明模型足够好，因为两种误差都可能很高。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "G 只是两个有限样本平均值之差，不是总体风险差，也不能单独识别原因。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-q",
+          "source": "训练与验证都高，说明模型没有学到足够结构，是欠拟合的候选信号。训练低而验证高，说明模型在训练样本上适应过度，是过拟合的候选信号。两者都低，才同时满足拟合和泛化的表面要求。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d3-result",
+          "source": "这些是诊断规则，不是由单次差值推出的定理。还要检查验证集规模、分布、预处理泄漏和评价噪声。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "G 的定义只提供差值，分类需要同时查看两种风险及其随复杂度的变化。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-q",
+          "source": "例如直线模型的训练与验证误差为 10 和 11，复杂模型为 1 和 2。两者 G 都是 1，但验证误差分别是 11 和 2。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d4-result",
+          "source": "因此不能只最小化 G，应优先比较独立验证误差，再结合 G 判断过拟合迹象。有限样本下 G 也可能为负。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "直接代入 G=R_V-R_T 可验证两个差值相同，这个反例说明单一诊断量不足。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

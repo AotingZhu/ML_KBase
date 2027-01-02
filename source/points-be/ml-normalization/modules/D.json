@@ -1,0 +1,144 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "特征按列缩放时，如何从训练集统计量构造变换，并证明它的端点、均值和维度性质？设 X∈R^{n×p}，每列使用训练集参数，且 n>0。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-q",
+          "source": "对第 j 列，设训练最小值 a_j、最大值 b_j 且 b_j>a_j。希望把 a_j 映射到 0，把 b_j 映射到 1，先平移再除以区间长度，得到",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-minmax",
+          "file": "minmax.tex",
+          "display": "minmax"
+        },
+        {
+          "kind": "text",
+          "anchor": "d1-mid",
+          "source": "代入 a_j 得 0，代入 b_j 得 1。分母严格为正，因此两个代入都合法。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d1-result",
+          "source": "训练范围端点被线性映射到 [0,1]，超出训练范围的值可以得到小于 0 或大于 1 的结果。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "线性平移与正数缩放保持顺序，b_j>a_j 保证分母非零。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-q",
+          "source": "若目标区间是 [l,u]，先得到 [0,1] 坐标，再乘以 u-l 并平移 l，得到",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-target",
+          "file": "target-range.tex",
+          "display": "target-range"
+        },
+        {
+          "kind": "text",
+          "anchor": "d2-mid",
+          "source": "代入 a_j 得 l，代入 b_j 得 u。若 u≥l，顺序不会反转。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "这是区间的仿射变换，第二次变换只改变输出范围。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-q",
+          "source": "标准化使用训练均值 μ_j=(1/n)∑x_{ij} 和训练标准差 σ_j>0。定义",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-standard",
+          "file": "standard.tex",
+          "display": "standard"
+        },
+        {
+          "kind": "text",
+          "anchor": "d3-mid",
+          "source": "(1/n)∑z_{ij}=(1/(nσ_j))(∑x_{ij}-nμ_j)=0，因为 ∑x_{ij}=nμ_j。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d3-result",
+          "source": "若 σ_j 采用同一训练集的总体标准差，则 (1/n)∑z_{ij}²=1。参数必须固定后再用于验证集和测试集。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "均值定义给出 ∑(x_{ij}-μ_j)=0，σ_j>0 使除法有效。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-q",
+          "source": "若 X 有 n 行 p 列，每个元素只使用同一列的一个标量参数，变换后仍是一个标量，因此输出仍有 n×p 个元素。",
+          "marks": []
+        },
+        {
+          "kind": "text",
+          "anchor": "d4-result",
+          "source": "训练最小值 2、最大值 6 时，x=4 的结果为 0.5。测试值 x=8 使用训练参数得到 1.5，不能重新使用测试集统计量。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "按列逐元素变换不会改变行数和列数，固定训练参数是避免信息泄漏的必要协议。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}
