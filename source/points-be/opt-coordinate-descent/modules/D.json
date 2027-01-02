@@ -1,0 +1,224 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "用两列特征拟合一个响应时，为什么刚调到最好的第一个系数，调完第二个后又值得重调？从线性回归的平方误差出发，算出每次只改一个系数时的精确更新量。",
+      "marks": [
+        {
+          "start": 41,
+          "end": 45,
+          "type": "mention",
+          "target": [
+            "detail",
+            "model-linear-regression"
+          ]
+        }
+      ]
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-residual",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-residual-body",
+          "source": "给定 n×p 的实矩阵 X，n、p 均为正整数。第 j 列 xⱼ 和响应 y 均为 n 维实向量，系数 w 为 p 维实向量，无额外约束。用欧氏范数写出目标函数，把当前残差记为 r。",
+          "marks": [
+            {
+              "start": 9,
+              "end": 11,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-matrix"
+              ]
+            },
+            {
+              "start": 46,
+              "end": 48,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-vector"
+              ]
+            },
+            {
+              "start": 72,
+              "end": 74,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-norm"
+              ]
+            },
+            {
+              "start": 76,
+              "end": 80,
+              "type": "mention",
+              "target": [
+                "detail",
+                "opt-objective-function"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-residual-eq",
+          "file": "d-residual.tex",
+          "display": "d-residual"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-residual-basis",
+          "source": "每列乘一个实数后仍为 n 维，求和后才与 y 相减。系数 1/2 是正常数，不改变最低点的位置。残差包含当前所有列的贡献。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-change",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-change-body",
+          "source": "固定其余系数，让第 j 个系数增加实数 h。用 eⱼ 表示第 j 位为 1、其余为 0 的 p 维向量。预测增加 h 倍的第 j 列，因此残差相应减少。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-change-eq",
+          "file": "d-change.tex",
+          "display": "d-change"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-change-basis",
+          "source": "因为 Xeⱼ=xⱼ，只有这一列的贡献改变。展开平方时，两个交叉项中的内积互为转置且均为实数，所以相等，合并后得到负的一次项。",
+          "marks": [
+            {
+              "start": 34,
+              "end": 36,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-inner-product"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-complete",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-complete-body",
+          "source": "记 a=xⱼᵀxⱼ、b=xⱼᵀr。先假定该列非零，故 a 是严格为正的平方和。配方后，唯一最优增量是 b/a，更新时把它加到旧系数上。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-complete-eq",
+          "file": "d-complete.tex",
+          "display": "d-complete"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-complete-basis",
+          "source": "最后的平方项非负且恰在 h=b/a 时为零。若该列全零，则 a=b=0，原式与 h 无关，保留旧系数即可。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-refresh",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-refresh-body",
+          "source": "对非零列更新后立即刷新残差，再处理下一列。此时目标下降量可精确计算，新残差与刚用过的列具有正交性。",
+          "marks": [
+            {
+              "start": 45,
+              "end": 48,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-orthogonality"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-refresh-eq",
+          "file": "d-refresh.tex",
+          "display": "d-refresh"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-refresh-note1",
+          "source": "若随后第 k 列又增加 q，新残差在第 j 列上的内积变为下式。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-refresh-eq2",
+          "file": "d-refresh-2.tex",
+          "display": "d-refresh-2"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-refresh-basis",
+          "source": "下降量来自配方时减下的常数。两列不正交且 q 非零时，刚归零的内积会再次偏离零，所以一轮更新通常还要继续。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-cycle",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-cycle-body",
+          "source": "取两列 (1,1)ᵀ、(0,1)ᵀ，响应 (2,4)ᵀ，从零系数开始。第一列的 a=2、b=6，增量为 3。接着用新残差算第二列，a=1、b=1，增量为 1。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-cycle-eq",
+          "file": "d-cycle.tex",
+          "display": "d-cycle"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-cycle-note1",
+          "source": "再看第一列，内积已变成 −1，于是增量为 −0.5。得到 (2.5,1)，目标降至 0.25。直接代入 (2,2) 可使残差为零，证明第一轮还没有达到全局最优。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-cycle-basis",
+          "source": "第三次更新的残差是 (−0.5,0.5)ᵀ，平方和的一半为 0.25。若第二步错用起点的残差，增量就会是 4，无法沿用上述逐步下降保证。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

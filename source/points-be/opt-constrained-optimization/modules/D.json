@@ -1,0 +1,155 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "两台设备分担一份工作。负载分别为 x、y，允许连续调节且均非负，总负载至少为 2。若耗能为 x²+y²，为什么恰好各承担 1 最省？最低负载要求提高时，最优值怎样变？",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-domain",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-domain-body",
+          "source": "用 b≥0 表示最低总负载，主例取 b=2。把所有允许的决策写成可行域 F，再在其中比较目标函数。无约束时能耗最小点是原点，若 b>0 它就不可行。",
+          "marks": [
+            {
+              "start": 44,
+              "end": 48,
+              "type": "mention",
+              "target": [
+                "detail",
+                "opt-objective-function"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-domain-eq",
+          "file": "d-domain.tex",
+          "display": "d-domain"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-domain-basis",
+          "source": "平方非负，只有两坐标同时为零才有零能耗。可行域始终非空，例如 (b,0) 满足全部要求。判断能耗高低前必须先检查候选是否可行。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-split",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-split-body",
+          "source": "记总负载为 s=x+y，负载差为 d=x−y。分别平方后相加，两个交叉项抵消，耗能就拆成了两部分。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-split-eq",
+          "file": "d-split.tex",
+          "display": "d-split"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-split-basis",
+          "source": "这是对所有实数 x、y 都成立的恒等式。固定 s≥b 时，第二项最小为零，要求 x=y。取 x=y=s/2 确实非负，能实现这个最小值。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-bound",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-bound-body",
+          "source": "再让总负载变化。对每个可行点，把耗能与 b²/2 相减。差额分成超出负载要求的代价和分配不均的代价。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-bound-eq",
+          "file": "d-bound.tex",
+          "display": "d-bound"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-bound-basis",
+          "source": "因为 s≥b≥0，两因子均非负。乘积为零时，要么 s=b，要么 s+b=0，后者也只能是 s=b=0。两项同时为零要求且只要求 s=b、d=0。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-attain",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-attain-body",
+          "source": "联立两个等号条件。两式相加得到 2x=b，相减得到 2y=b。把解代回全部约束，故下界可达且最优解唯一。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-attain-eq",
+          "file": "d-attain.tex",
+          "display": "d-attain"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-attain-note1",
+          "source": "主例 b=2 时，(1,1) 耗能为 2。同样完成任务的 (2,0) 耗能为 4，多出的 2 全来自分配不均。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-attain-basis",
+          "source": "可行点达到所有可行点共享的下界就证明了全局最优。仅仅满足总负载等号还不够，第二个等号条件排除了偏向一台设备的分配。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-change",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-change-body",
+          "source": "将要求从 b 提高到 b+h，h>0，直接比较两个已求出的最优值。若从 2 提高到 3，最优分配变为各 1.5，最低耗能从 2 增至 4.5。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-change-eq",
+          "file": "d-change.tex",
+          "display": "d-change"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-change-basis",
+          "source": "这个差额是精确值。用 bh 估算只保留一次项，少算 h²/2。若 b 降到零，原点重新可行，公式也给出零能耗。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

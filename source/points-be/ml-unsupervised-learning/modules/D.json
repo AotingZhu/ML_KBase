@@ -1,0 +1,165 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "没有“轻件”和“重件”的人工标签，怎样把重量为 1、2、8、9 千克的包裹分成两组？以K-Means 聚类为例，推导分组和更新中心各自依据什么，以及两步交替能保证什么。",
+      "marks": [
+        {
+          "start": 43,
+          "end": 53,
+          "type": "mention",
+          "target": [
+            "detail",
+            "model-kmeans"
+          ]
+        }
+      ]
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-objective",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-objective-body",
+          "source": "给定 n 个实数观测 xᵢ，指定组数 K，1≤K≤n。让 cᵢ 表示第 i 件的组号，μₖ 表示第 k 组的实数中心。用每件与所在组中心的平方差之和作目标函数，同时寻找组号和中心。",
+          "marks": [
+            {
+              "start": 75,
+              "end": 79,
+              "type": "mention",
+              "target": [
+                "detail",
+                "opt-objective-function"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-objective-eq",
+          "file": "d-objective.tex",
+          "display": "d-objective"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-objective-basis",
+          "source": "组号是要求出的未知量，输入只含观测值。选择平方差意味着按重量相近来组织数据，无法由这个目标单独判断包裹是否易碎。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-assign",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-assign-body",
+          "source": "先固定所有中心。逐件比较它与各中心的平方差，把它交给差最小的一组，平局时取组号较小者。记新组号为 c′。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-assign-eq",
+          "file": "d-assign.tex",
+          "display": "d-assign"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-assign-note1",
+          "source": "初始中心为 1 和 8 时，两项之差为 (x−1)²−(x−8)²=14x−63。令它等于零得到分界 4.5，故前两件归第一组，后两件归第二组。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-assign-basis",
+          "source": "固定中心后，每个组号只决定自己那一项。此处没有组容量或非空约束，各项可各自取最小值，相加即得总目标不增加。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-average",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-average-body",
+          "source": "再固定新组号。对第 k 组的下标集合 Sₖ，若大小 mₖ>0，取组均值 bₖ。将任意候选中心 a 与组均值比较，额外代价恰为组大小乘中心偏移的平方。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-average-eq",
+          "file": "d-average.tex",
+          "display": "d-average"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-average-basis",
+          "source": "把 xᵢ−a 拆成 xᵢ−bₖ 与 bₖ−a 之和。展开后，交叉项是组内偏差和的常数倍，因而为零。末项仅在 a=bₖ 时为零，所以非空组的最佳中心唯一。空组没有代价项，保留原中心即可，无需除以零。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-descent",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-descent-body",
+          "source": "把各组的新中心记为 μ′。先换组号再换中心，两步合起来给出一次迭代的界。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-descent-eq",
+          "file": "d-descent.tex",
+          "display": "d-descent"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-descent-basis",
+          "source": "从右往左看，第一处下降来自逐件选择，第二处来自各组重新取均值。平方和有下界零，因此反复迭代时目标值会收敛。这个结论本身不保证达到全局最低值。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-check",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-check-body",
+          "source": "回到四件包裹。首次分组后代价为 2，更新中心到 1.5 和 8.5 后降至 1。新分界为 5，再分一次组号不变。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-check-eq",
+          "file": "d-check.tex",
+          "display": "d-check"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-check-basis",
+          "source": "对两个不同中心，距离相等的位置是两者中点。这次分组和组均值已互相匹配。把两组编号整个对调，代价仍相同，编号本身不带业务含义。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

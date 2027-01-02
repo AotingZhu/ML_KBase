@@ -1,0 +1,230 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "从 1000 条规则扩到 10 亿条，训练错率又降了两个百分点。为什么按同一置信要求比较，反而应选中间那层？关键是先给所有可能胜出的规则一个同时有效的保证。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-fixed",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-fixed-body",
+          "source": "训练集含 n≥1 个独立同分布的包裹样本，标签和预测均取 0 或 1。先固定一条与训练集无关的规则 f。用随机变量 Zᵢ 记录第 i 件是否判错，错记 1，对记 0。其样本均值是经验风险，期望是对同分布新包裹的错判概率。",
+          "marks": [
+            {
+              "start": 53,
+              "end": 57,
+              "type": "mention",
+              "target": [
+                "detail",
+                "stat-random-variable"
+              ]
+            },
+            {
+              "start": 89,
+              "end": 93,
+              "type": "formula",
+              "target": [
+                "detail",
+                "stat-empirical-risk"
+              ]
+            },
+            {
+              "start": 94,
+              "end": 96,
+              "type": "mention",
+              "target": [
+                "detail",
+                "stat-expectation"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-fixed-eq",
+          "file": "d-fixed.tex",
+          "display": "d-fixed"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-fixed-basis",
+          "source": "指示量服从伯努利分布，它的期望等于取 1 的概率。固定同一规则逐件计算，原样本间的独立性得以保留。",
+          "marks": [
+            {
+              "start": 5,
+              "end": 10,
+              "type": "mention",
+              "target": [
+                "detail",
+                "stat-bernoulli"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-tail",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-tail-body",
+          "source": "我们担心训练错率偏低。取 t>0，把真实错率高出训练错率至少 t 的事件改写为样本均值的下尾事件，再套用单侧 Hoeffding 不等式。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-tail-eq",
+          "file": "d-tail.tex",
+          "display": "d-tail"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-tail-basis",
+          "source": "该不等式要求各项独立且有界。这里每项在区间 [0,1] 内，区间长度平方和为 n。只控制低估风险这一侧，故不需要双侧界中的因子 2。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-budget",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-budget-body",
+          "source": "预先排好 J 个非空、有限、逐层嵌套的规则集，第 j 层有 Mⱼ 条。取 0<δ<1，每层分到 δ/J 的失败预算。要让单条规则的尾界不超过该层预算的 Mⱼ 分之一，先解出 t 的限制。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-budget-eq",
+          "file": "d-budget.tex",
+          "display": "d-budget"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-budget-basis",
+          "source": "两边为正，取自然对数保序。除以负数 −2n 时方向翻转。因 JMⱼ≥1 且 δ<1，右端严格为正，取其正平方根就是满足这一尾界要求的最小余量。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-union",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-union-body",
+          "source": "记 Eⱼ(f) 为第 j 层的 f 低估真实错率至少该层余量的事件。先在层内相加，再对各层相加，就能控制任何一个候选失守的概率。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-union-eq",
+          "file": "d-union.tex",
+          "display": "d-union"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-union-basis",
+          "source": "并集界来自逐次计数，一次抽样若有多条规则失守，右侧会重复计入它。故即使规则共用数据、同一规则出现在多层，仍然是上界。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-select",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-select-body",
+          "source": "取上述并集的补集。以至少 1−δ 的概率，下面的不等式对每层每条规则同时成立，因此也覆盖看完数据才选出的规则。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-select-eq",
+          "file": "bound.tex",
+          "display": "bound"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-select-note1",
+          "source": "每层选训练错率最低的 fⱼ，再在各层中选上界最低的 j*，输出该层的 fⱼ。并列时任选一个。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-select-eq2",
+          "file": "d-select-2.tex",
+          "display": "d-select-2"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-select-basis",
+          "source": "补集给出的低估量严格小于余量，放宽为小于等于仍成立。每层余量固定，故层内只比训练错率。有限非空保证两次最小值都能取到。若看标签后才缩小候选表，直接按缩小后的数量分预算就失去这份保证。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-compare",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-compare-body",
+          "source": "代入 n=1000、J=3、δ=0.05。三层候选数依次为 10、1000、10 亿，训练错误数为 150、100、80。用未舍入的余量分别计算上界 Uⱼ。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-compare-eq",
+          "file": "d-compare.tex",
+          "display": "d-compare"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-compare-note1",
+          "source": "第二层胜出。若只把 n 增至 4000 并假设错率不变，余量减半，第二、三层上界约为 13.71% 和 13.57%，第三层才略占优。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-compare-basis",
+          "source": "在 1000 件时，第三层新增余量约 3.72 个百分点，超过节省的 2 个百分点。四倍样本量使根号内的比值降至四分之一。比较的是泛化误差的上界，真实错率的排序还需独立数据检验。",
+          "marks": [
+            {
+              "start": 65,
+              "end": 69,
+              "type": "mention",
+              "target": [
+                "detail",
+                "ml-generalization-error"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

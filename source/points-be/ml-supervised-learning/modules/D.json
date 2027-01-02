@@ -1,0 +1,190 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "同一条配送线路上的包裹，实际送达时间各不相同。如果每条线路只能报一个小时数，怎样从带标签的记录中学出预测值？再问一步，这个预测值与未来订单的最优预测有什么关系？",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-risk",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-risk-body",
+          "source": "给定 n≥1 条样本 (xᵢ,yᵢ)，xᵢ 是有限种线路中的一种，实数 yᵢ 是送达用时。允许预测函数 f 为各线路独立指定一个实数。选择平方误差作损失函数，训练时最小化它在样本上的平均，也就是经验风险。",
+          "marks": [
+            {
+              "start": 74,
+              "end": 78,
+              "type": "mention",
+              "target": [
+                "detail",
+                "ml-loss-function"
+              ]
+            },
+            {
+              "start": 97,
+              "end": 101,
+              "type": "mention",
+              "target": [
+                "detail",
+                "stat-empirical-risk"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-risk-eq",
+          "file": "d-risk.tex",
+          "display": "d-risk"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-risk-basis",
+          "source": "每项都要将预测与该件包裹的真实用时配对。若只保留线路和用时各自的总表，打乱配对就可能改变最合适的预测。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-group",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-group-body",
+          "source": "把同一线路 x 的下标放入 Iₓ，记条数为 nₓ，令 S 是训练中出现过的线路集合。按线路重写目标，先单独考察一组的预测值 a=f(x)。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-group-eq",
+          "file": "d-group.tex",
+          "display": "d-group"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-group-basis",
+          "source": "每条记录恰属一组，分组求和没有改动权重。修改一条线路的预测不会改变别组的项，所以各组可分别最小化。若所有线路共用同一组回归系数，这一步通常不成立。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-cancel",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-cancel-body",
+          "source": "固定一条已见线路。因为 nₓ>0，可以取组均值。把每个误差写成“标签偏离组均值”加“组均值偏离预测”，展开后交叉项之和为零。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-cancel-eq",
+          "file": "d-cancel.tex",
+          "display": "d-cancel"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-cancel-basis",
+          "source": "组内每件的预测相同，交叉项中的第二个偏差可以移到求和号外。第一个偏差按组求和为零，并不要求每个标签都恰好等于均值。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-fit",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-fit-body",
+          "source": "去掉交叉项，与取组均值的预测规则 f̂ 比较。任一已见线路若偏离组均值，训练误差都会增加。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-fit-eq",
+          "file": "d-fit.tex",
+          "display": "d-fit"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-fit-note1",
+          "source": "甲线用时 2、4，乙线用时 5、5。分线报 3、5 小时，平均平方误差为 (1+1+0+0)/4=0.5。若统一报 4 小时，误差增至 (4+0+1+1)/4=1.5。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-fit-basis",
+          "source": "每个平方项的权重严格为正，等号要求所有已见线路都取各自均值。没出现的线路没有对应项，训练目标无法决定它该报多少。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-population",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-population-body",
+          "source": "对未来订单，令 X、Y 分别是线路和用时，假定 Y 的二阶矩有限。固定出现概率为正的线路 x，把样本平均换成给定线路后的期望，记真实条件均值为 mₓ。",
+          "marks": [
+            {
+              "start": 60,
+              "end": 62,
+              "type": "mention",
+              "target": [
+                "detail",
+                "stat-expectation"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-population-eq",
+          "file": "d-population.tex",
+          "display": "d-population"
+        },
+        {
+          "kind": "text",
+          "anchor": "d-population-note1",
+          "source": "因此要让未来的平均平方误差最小，每条有正概率的线路都应报真实条件均值。训练得到的组均值是用有限标签对它作的估计。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-population-basis",
+          "source": "展开平方后，交叉项仍因条件下的平均偏差为零而消失。第一项是给定线路后的方差，与 a 无关。总体风险按线路概率加权，各组可独立选值。要用旧订单估计未来表现，还需要线路内用时分布具有代表性。",
+          "marks": [
+            {
+              "start": 35,
+              "end": 37,
+              "type": "mention",
+              "target": [
+                "detail",
+                "stat-variance"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "两份可行的生产计划按任意比例混合，还能满足全部限制吗？先证明线性限制为何允许混合，再看加入“至少停一条线”的要求后，证明在哪一步失效。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-segment",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-segment-body",
+          "source": "用 p 维实向量记录各条线的连续产量，p≥1。取集合 C 中任意两个计划 u、v，用 t 表示第二份计划的占比。凸集要求每个混合计划都留在 C 中。",
+          "marks": [
+            {
+              "start": 6,
+              "end": 8,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-vector"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-segment-eq",
+          "file": "d-segment.tex",
+          "display": "d-segment"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-segment-basis",
+          "source": "两个权重非负且和为 1，从 t=0 到 t=1 正好覆盖整条线段。证明凸性要覆盖任意端点和比例，否定它只需找到一对端点和一个失败的比例。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-halfspace",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-halfspace-body",
+          "source": "先看一项资源上限。给定 p 维实向量 a 和实数 b，要求计划 x 的资源消耗 aᵀx 不超过 b。若 u、v 都合格，把混合计划代入同一个限制。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-halfspace-eq",
+          "file": "d-halfspace.tex",
+          "display": "d-halfspace"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-halfspace-basis",
+          "source": "前两行使用内积对计划变量的线性。最后一行将两条不等式分别乘非负数再相加，所以保序。若两端消耗都恰等于 b，每一步都取等号，等式限制也能保留。",
+          "marks": [
+            {
+              "start": 5,
+              "end": 7,
+              "type": "mention",
+              "target": [
+                "detail",
+                "math-inner-product"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-intersection",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-intersection-body",
+          "source": "把每条限制的可行集合记为 Cₖ，共 m 条，m 为正整数。假设它们各自都是凸集。满足全部限制等价于属于这些集合的交集。固定交集内任意两点，逐条应用刚才的线段条件。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-intersection-eq",
+          "file": "d-intersection.tex",
+          "display": "d-intersection"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-intersection-basis",
+          "source": "每条限制面对的是同一对端点和同一个 t。每个集合都接纳这个混合点，交集就接纳它。形如 xⱼ≥0 的限制写成 −xⱼ≤0 即可使用前一步。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-plans",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-plans-body",
+          "source": "两条生产线的日产量记为 x、y，要求非负且 x+2y≤6。可行域是三个线性不等式对应集合的交集，所以是凸集。取 u=(6,0)、v=(0,3)，可以直接检验整条边。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-plans-eq",
+          "file": "d-plans.tex",
+          "display": "d-plans"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-plans-basis",
+          "source": "两个分量在给定范围内都非负，资源消耗恒为 6。这对端点展示了边界也能保留。对任意两点成立的保证来自前面的交集证明。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-either",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-either-body",
+          "source": "现在追加 x=0 或 y=0。原来两端各停了一条线，仍可行，但等比例混合后两线都开工。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-either-eq",
+          "file": "d-either.tex",
+          "display": "d-either"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-either-basis",
+          "source": "两个分量的乘积不为零，说明新增要求失败。两端满足的是不同的停线条件，无法选出一条它们共同满足的停线等式。这次取的是两个方案集合的并，前面的交集论证不再适用。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-question",
+      "source": "为什么把克改成千克后，按标准化坐标找出的近邻不会变？先算出训练列的中心和尺度，再看两条记录的坐标差中还剩下什么。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-scale",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-scale-body",
+          "source": "把 n 条训练记录按行排成 n×p 的实矩阵 X，n、p 均为正整数。固定第 j 列，用下式定义均值和标准差。下文只对非恒定列作除法。若有删列，先删再编号，p 以保留列数为准。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-scale-eq",
+          "file": "scale.tex",
+          "display": "scale"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-scale-basis",
+          "source": "每个平方项都非负。非恒定列至少有一个值不同于均值，故平方和严格为正。又因 n 为正，开方得到 sⱼ>0。若 n=1，没有一列满足此条件。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-center",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-center-body",
+          "source": "对任意同列序的输入 x 用训练统计量变换。把第 i 行记作 Xᵢ，将这 n 行的新坐标相加再平均，分子恰好抵消。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-center-eq",
+          "file": "zscore.tex",
+          "display": "zscore"
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-center-eq1",
+          "file": "d-center-1.tex",
+          "display": "d-center-1"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-center-basis",
+          "source": "各行共用同一个非零除数，故能将它移到求和号外。减去的均值一共出现 n 次，其总量按定义恰等于原列总和。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-spread",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-spread-body",
+          "source": "仍按分母 n 计算训练方差。新中心是零，因此只需平均新坐标的平方，所得标准差也是 1。",
+          "marks": [
+            {
+              "start": 11,
+              "end": 13,
+              "type": "formula",
+              "target": [
+                "detail",
+                "stat-variance"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-spread-eq",
+          "file": "d-spread.tex",
+          "display": "d-spread"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-spread-basis",
+          "source": "把原标准差的定义平方并乘 n，恰好得到分子。等式只用到了这批训练行，换一批数据套用同一把尺子，均值和方差都可能改变。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-difference",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-difference-body",
+          "source": "比较两条 p 维记录 x 和 u。先逐列相减，再按欧氏距离的定义把差的平方相加。这样就能看见每列原始平方差的权重。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-difference-eq",
+          "file": "d-difference.tex",
+          "display": "d-difference"
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-difference-eq1",
+          "file": "distance.tex",
+          "display": "distance"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-difference-basis",
+          "source": "两点共用训练均值才会抵消。每个差除以 sⱼ，平方后对应的权重就是它的平方的倒数。所有距离非负，比较平方距离与比较距离的顺序相同。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-units",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-units-body",
+          "source": "给第 j 列换单位。将训练值、查询值和候选值都乘同一常数 a>0。用撇号记换算后的统计量，这一列对平方距离的贡献保持不变。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-units-eq",
+          "file": "d-units.tex",
+          "display": "d-units"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-units-basis",
+          "source": "均值的和式能提出常数 a，偏差平方能提出 a²。因 a 和 sⱼ 均为正，约去 a² 合法。若只换输入单位却沿用旧刻度，分母就没有这个因子。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-parcels",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-parcels-body",
+          "source": "训练行取 (8,900)、(8,1100)、(12,900)、(12,1100)。相对中心 (10,1000)，两列的偏差绝对值分别恒为 2 和 100。从中心出发，甲 (14,1000) 距离为 2，乙 (10,1050) 距离为 0.5。改用千克，乙仍更近。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-parcels-eq",
+          "file": "d-parcels.tex",
+          "display": "d-parcels"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-parcels-basis",
+          "source": "甲只改变路程，乙只改变重量，因此各有一项为零。恒定训练列若改用 1 作除数，训练方差仍是零，新记录在这列的差也不再自动抵消单位变化。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}
