@@ -1,0 +1,174 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "为什么直走和沿格线走都能定义距离，却会给同一台分拣机选出不同的旧件？取正整数 p，让 x、y、z 为任意 p 维实向量。先检验两种规则，再算出改变横轴尺度时，选择恰好翻转的临界点。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-separate",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-separate",
+          "source": "记经 y 中转的两段位移为 a、b。直达位移逐项相加。两种距离都非负，交换端点不改变数值，且距离为零恰好要求每个坐标都相同。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-separate-2",
+          "file": "d-legs.tex",
+          "display": "d-legs"
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-separate-3",
+          "file": "distances.tex",
+          "display": "distances"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-separate-why",
+          "source": "反向只改变差的符号，绝对值和平方均不变。有限个非负项之和为零，当且仅当各项都为零。剩下要证明的是中转不会更短。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-grid",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-grid",
+          "source": "先看一条轴。两段同向时长度相加，反向时较短的一段被抵消。对全部坐标求和就得到格线路程的上界。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-grid-2",
+          "file": "d-grid.tex",
+          "display": "d-grid"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-grid-why",
+          "source": "每个和都落在两段绝对值之和及其相反数之间，因而其绝对值不超过这个和。有限求和保留不等号。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-cross",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-cross",
+          "source": "直线距离的平方多了交叉项。记两段的欧氏长度为 r、s，用内积记交叉项的一半。当 s 大于零时，拿 a 减去 b 的任意实数倍，所得各坐标的平方和不能为负。",
+          "marks": [
+            {
+              "start": 28,
+              "end": 30,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-inner-product"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-cross-2",
+          "file": "d-cross.tex",
+          "display": "d-cross"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-cross-why",
+          "source": "取 t=c/s²，右端变成 r²−c²/s²。乘以正数 s² 得 c²≤r²s²，故 c≤rs。若 s=0，则 b 每项为零，c=0，同一上界依然成立。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-straight",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-straight",
+          "source": "把上界放回直达距离的平方，得到三角不等式。两种规则至此都通过了度量检验。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-straight-2",
+          "file": "d-bound.tex",
+          "display": "d-bound"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-straight-why",
+          "source": "两边都取非负平方根，且 r+s 非负。若直接用平方值作距离，这最后一步便缺失了。数轴上从 0 经 1 到 2，分段平方和为 2，小于直达的 4。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-scale",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-scale",
+          "source": "新件在原点 O，旧件为 P=(3,4)、Q=(6,0)。固定正尺度 (s₁,1)，记 w=1/s₁。横坐标统一乘 w 后，分别比较两件到 O 的距离。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-scale-2",
+          "file": "d-threshold.tex",
+          "display": "d-threshold"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-scale-why",
+          "source": "这里 d₁、d₂ 均在换算后的坐标上求值。正尺度使不同点仍可区分，前面的证明仍适用。直线距离非负，可以平方比较，再由 w>0 取正根。各自等号处并列，低于阈值选 Q，高于阈值选 P。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-choice",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-choice",
+          "source": "原尺度 w=1 介于两个阈值之间，格线选 Q，直线选 P。横轴一格改成 0.5 个原始单位后，w=2 超过两个阈值，两者都选 P。",
+          "marks": []
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-choice-why",
+          "source": "原来 P 的两种路程是 7 和 5，Q 都是 6。换算后 P 的路程为 10 和 √52，Q 都是 12。度量公理约束的是每种规则内部的路程关系，并不要求不同规则给出相同排序。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "在 (1,2) 处，怎样把长度 0.1 分给两个坐标，让 f(x,y)=x²+2y² 的一阶下降量最大？先在 p 维实空间内点 x 处推导一般结论。假设实值函数 f 在此可微，p 为正整数，所有长度均取欧氏范数。",
+      "marks": [
+        {
+          "start": 101,
+          "end": 105,
+          "type": "mention",
+          "target": [
+            "detail",
+            "math-norm"
+          ]
+        }
+      ]
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-linear",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-linear",
+          "source": "按可微的定义，把增量分成线性部分 L(h) 和余量 r(h)。先令 h 只沿第 j 个坐标轴变化，以此认出 L 的各项系数。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-linear-2",
+          "file": "d-linear.tex",
+          "display": "d-linear"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-linear-why",
+          "source": "eⱼ 是第 j 个标准单位列。令 h=teⱼ，先对非零 t 除以 t。线性部分变为 L(eⱼ)，余量商的绝对值趋于零。左边的极限按导数定义就是该坐标的偏导。仅有各偏导存在还不足以保证这个线性分解。",
+          "marks": [
+            {
+              "start": 65,
+              "end": 69,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-derivative"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-direction",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-direction",
+          "source": "令 g 为按顺序排好上述系数的 p×1 列。对固定的单位列 u，沿 h=tu 再取一次变化率，得到一个标量。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-direction-2",
+          "file": "d-rate.tex",
+          "display": "d-rate"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-direction-why",
+          "source": "位移长度为 t 的绝对值，所以余量除以 t 仍趋于零。把 u 按坐标拆开，利用 L 的线性性逐项求和，最后按内积公式写成行乘列。当 u 与 g 正交时，一阶项为零。",
+          "marks": [
+            {
+              "start": 54,
+              "end": 58,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-inner-product"
+              ]
+            },
+            {
+              "start": 72,
+              "end": 74,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-orthogonality"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-minimum",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-minimum",
+          "source": "若 g 非零，把它除以正长度得到单位列。将这个单位列与 u 相加，展开和的长度平方，就能同时找到下界和取等条件。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-minimum-2",
+          "file": "d-square.tex",
+          "display": "d-square"
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-minimum-3",
+          "file": "descent.tex",
+          "display": "descent"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-minimum-why",
+          "source": "两个单位列各贡献 1，交叉项为两倍点积。依据范数的正定性，平方和为零恰好要求两列互为相反数，这个方向确实长 1，因此达到全局最小的一阶变化率。若 g=0，所有方向的一阶变化率都为零，不能再做除法。",
+          "marks": [
+            {
+              "start": 17,
+              "end": 19,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-inner-product"
+              ]
+            },
+            {
+              "start": 22,
+              "end": 28,
+              "type": "theorem",
+              "target": [
+                "detail",
+                "math-norm"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-step",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-step",
+          "source": "回到二维，分别求偏导得到 2x 和 4y。在 (1,2) 代入，g=(2,8)ᵀ。取最陡单位方向的十分之一作为坐标增量 (h,k)ᵀ。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-step-2",
+          "file": "d-take.tex",
+          "display": "d-take"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-step-why",
+          "source": "增量的平方和恰好是 0.01。沿纵轴向下走同样长，一阶变化为 −0.8，而这里约为 −0.82462。要比较实际损失，还需算入弯曲带来的变化。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-actual",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-actual",
+          "source": "将两个平方分别展开并减去起点的 9。代入刚求出的增量，能算出精确损失。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-actual-2",
+          "file": "change.tex",
+          "display": "change"
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-actual-3",
+          "file": "d-actual.tex",
+          "display": "d-actual"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-actual-why",
+          "source": "二次项补回约 0.01941。只沿纵轴走得到 1+2×1.9²=8.22，所以这次确实多降了一些。二次项也随方向变化，前面证明的最优性只针对一阶项，不能据此断定它在半径 0.1 的整圈上使实际损失最小。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

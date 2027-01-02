@@ -1,0 +1,213 @@
+{
+  "id": "D",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "把 (x,y)ᵀ 送到 (2x+y,x+2y)ᵀ 的装置连用 k 轮，为什么两项之差始终不变？先对 n 阶实方阵 A 推出对角分解的条件，再用它求出从 (2,0)ᵀ 出发的第十轮读数。n、k 均为正整数。",
+      "marks": []
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d-columns",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-columns",
+          "source": "设有 n 对实数 λᵢ 和非零实列向量 vᵢ 满足特征向量方程。把向量按列排成 P，把相应的倍数依次放在对角矩阵 Λ 中。比较两边的第 i 列。",
+          "marks": [
+            {
+              "start": 25,
+              "end": 31,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-eigenvalue"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-columns-2",
+          "file": "d-columns.tex",
+          "display": "d-columns"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-columns-why",
+          "source": "按矩阵乘法，右乘 Λ 时，第 i 个输出列只取 P 的第 i 列并乘 λᵢ。两边均为 n×n，所有列相同即整个矩阵相等。这一步尚未要求 P 可逆。",
+          "marks": [
+            {
+              "start": 1,
+              "end": 5,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-matrix"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-basis",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-basis",
+          "source": "再要求这 n 列线性无关。它们构成一组基，此时才能在等式右侧同乘 P 的逆矩阵，把 A 单独留下。",
+          "marks": [
+            {
+              "start": 8,
+              "end": 12,
+              "type": "theorem",
+              "target": [
+                "detail",
+                "math-linear-independence"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 20,
+              "type": "theorem",
+              "target": [
+                "detail",
+                "math-basis"
+              ]
+            },
+            {
+              "start": 36,
+              "end": 39,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-matrix-inverse"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-basis-2",
+          "file": "d-cancel.tex",
+          "display": "d-cancel"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-basis-why",
+          "source": "n 维空间中 n 个线性无关的向量能唯一表示任一输入，取坐标的操作正是合成操作的逆。反过来，若已有这种分解且 P 可逆，右乘 P 就恢复逐列方程，故这样的基也是必要的。",
+          "marks": [
+            {
+              "start": 18,
+              "end": 26,
+              "type": "theorem",
+              "target": [
+                "detail",
+                "math-basis"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-coordinates",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-coordinates",
+          "source": "回到装置。把 (1,1)ᵀ 和 (1,−1)ᵀ 分别代入，输出为 (3,3)ᵀ 和 (1,−1)ᵀ。若两份系数是 α、β，用和与差就能唯一解回它们。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-coordinates-2",
+          "file": "d-coords.tex",
+          "display": "d-coords"
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-coordinates-3",
+          "file": "change.tex",
+          "display": "change"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-coordinates-why",
+          "source": "两式相加消掉 β，相减消掉 α。把所得系数写成对输入的两行运算就得到 P⁻¹。两列虽正交，长度却都是 √2，直接用转置会使系数加倍。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d-iterate",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-iterate",
+          "source": "先做两轮。中间一次合成接着一次取坐标，正好抵消。每多做一轮，对角部分就多乘一个 Λ。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-iterate-2",
+          "file": "d-iterate.tex",
+          "display": "d-iterate"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-iterate-why",
+          "source": "一轮的式子已经证得。若 k 轮成立，右乘 A 后中间再出现 P⁻¹P，由逆矩阵恒等式化成单位矩阵，得到 k+1 轮的式子。这里只改变了括号的位置。",
+          "marks": [
+            {
+              "start": 36,
+              "end": 42,
+              "type": "formula",
+              "target": [
+                "detail",
+                "math-matrix-inverse"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-readout",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d-readout",
+          "source": "输入 (2,0)ᵀ 的两个系数均为 1。k 轮后分别为 3ᵏ 和 1，合成时取和、差。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d-readout-2",
+          "file": "powers.tex",
+          "display": "powers"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d-readout-why",
+          "source": "任意初值的差都是 2β，第二个系数始终乘 1，所以差保持不变。此例第十轮为 (59050,59048)ᵀ。也可逐轮核对，(2x+y)−(x+2y)=x−y。若找不到足够多的独立实特征向量，前述换坐标步骤便无法完成。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}
