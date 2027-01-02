@@ -1,0 +1,120 @@
+{
+  "id": "ml-hinge-loss",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "问题：合页损失为什么只惩罚带符号间隔不足 1 的样本？对二分类标签 y∈{−1,+1} 和模型分数 s=f_w(x)，先把分类方向写入间隔 m=ys。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-formula-definition",
+      "file": "d-hinge-definition.tex",
+      "display": "d-hinge-definition"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-body",
+          "source": "若 y=+1，希望分数 s 为正；若 y=−1，希望分数 s 为负。两种情况统一为带符号间隔 m=ys，正确方向对应 m>0，间隔要求是 m≥1。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-formula",
+          "file": "d-margin.tex",
+          "display": "d-margin"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "因为 y 只取 ±1，乘以 y 会把正确方向的分数变成正数，错误方向变成负数。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-body",
+          "source": "把“距离阈值 1 还缺多少”写成 1−m。若 m≤1，缺口非负并产生线性惩罚；若 m>1，缺口为负，损失截断为 0。因此得到最大函数和对应的分段式。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-formula",
+          "file": "d-hinge-piecewise.tex",
+          "display": "d-hinge-piecewise"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "max(0,1−m) 保证损失非负。分段边界 m=1 来自两段表达式相等的位置。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-body",
+          "source": "当 m<1 时，损失对分数 s 的导数为 −y；当 m>1 时损失为常数 0，导数为 0。m=1 处左右导数不同，所以使用由两侧斜率构成的次梯度集合。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-formula",
+          "file": "d-hinge-subgradient.tex",
+          "display": "d-hinge-subgradient"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "链式法则给出 ∂m/∂s=y。拐点处不可微时，凸函数可以用次梯度描述一阶下降方向。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-body",
+          "source": "n 个样本的平均合页损失是各样本损失的平均。若加上参数正则化，优化变量是 w，标签和阈值 1 固定；每个违反间隔的样本贡献一个与 y_i 方向相反的梯度项。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d4-formula",
+          "file": "d-hinge-objective.tex",
+          "display": "d-hinge-objective"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "平均损失的梯度是单样本次梯度的平均。正则项的具体形式由模型设定，不能把它混入合页损失本身。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

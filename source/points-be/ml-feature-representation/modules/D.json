@@ -1,0 +1,120 @@
+{
+  "id": "ml-feature-representation",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "问题：原始输入经过特征表示后，为什么可以用同一个线性参数模型表达更丰富的关系？设表示映射 φ:X→R^d，把每个样本变为 d 维向量。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-formula-map",
+      "file": "d-feature-map.tex",
+      "display": "d-feature-map"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-body",
+          "source": "设原始样本 x∈X，特征表示为 φ(x)=(φ_1(x),…,φ_d(x))^T∈R^d，参数 θ∈R^d。表示后的线性预测器把参数与表示向量做内积。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-formula",
+          "file": "d-linear-representation.tex",
+          "display": "d-linear-representation"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "内积要求 θ 和 φ(x) 维度相同，结果是标量预测。这里的线性是对参数 θ 线性，未必是对原始 x 线性。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-body",
+          "source": "取一维输入并使用 φ(x)=(1,x,x^2)^T，代入线性预测器，得到 θ_0+θ_1x+θ_2x^2。于是二次函数在表示空间中仍是线性参数模型。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-formula",
+          "file": "d-polynomial-representation.tex",
+          "display": "d-polynomial-representation"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "把 φ 的三个分量逐项代入 θ^Tφ(x)，没有改变模型对参数的线性结构，只改变了输入坐标。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-body",
+          "source": "对平方损失，n 个样本的经验目标可写成表示矩阵 Φ 的最小二乘问题。对参数 θ 求梯度，梯度由表示矩阵的转置乘以残差组成。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-formula",
+          "file": "d-representation-gradient.tex",
+          "display": "d-representation-gradient"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "矩阵微积分公式 ∇_θ||y−Φθ||_2^2=−2Φ^T(y−Φθ) 要求 Φ 和 y 的维度相容。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-body",
+          "source": "因此特征表示的核心作用是把任务所需的结构编码进坐标。表示选择改变可表达函数集合和参数维度，也改变后续优化所看到的几何尺度；它不是对原始数据的无条件信息增加。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d4-formula",
+          "file": "d-feature-dimension.tex",
+          "display": "d-feature-dimension"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "φ 的输出维度 d 决定参数向量长度。若表示丢失与目标有关的信息，任何后续模型都无法从该表示恢复它。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

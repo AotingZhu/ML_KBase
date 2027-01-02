@@ -1,0 +1,120 @@
+{
+  "id": "ml-feature-selection",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "问题：选择一个特征子集后，目标函数和可比较的模型空间如何变化？设原始输入有 p 个特征，S⊆{1,…,p} 是保留的索引集合。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-formula-subset",
+      "file": "d-selected-subset.tex",
+      "display": "d-selected-subset"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-body",
+          "source": "对 S={j_1,…,j_d}，定义选择后的向量 x_S=(x_{j_1},…,x_{j_d})^T，并令 X_S 为从原设计矩阵取出这些列得到的子矩阵。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-formula",
+          "file": "d-selected-subset.tex",
+          "display": "d-selected-subset"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "取列操作不改变样本行的对应关系，只减少参数维度。特征顺序一旦固定，X_S 的列与 θ_S 一一对应。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-body",
+          "source": "在平方损失下，给定 S 的最佳线性模型由最小化残差平方和得到。若 X_S^TX_S 可逆，对目标求导并令梯度为零，得到该子集的正规方程解。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-formula",
+          "file": "d-subset-least-squares.tex",
+          "display": "d-subset-least-squares"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "求逆需要 X_S^TX_S 非奇异。若不满足，应使用伪逆或其他受约束求解，而不能直接写普通逆。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-body",
+          "source": "若 S⊆T，则只用 S 的模型可以在 T 的参数空间中把新增特征系数设为零。因此 T 的训练最小平方损失不大于 S 的训练最小平方损失。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-formula",
+          "file": "d-nested-training.tex",
+          "display": "d-nested-training"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "这是可行域包含关系：S 模型集合嵌入 T 模型集合。该结论只关于训练目标，不推出测试风险一定下降。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-body",
+          "source": "实际选择不能只取训练损失最小的最大子集，而应在独立验证数据上比较候选集合，或加入复杂度惩罚。选择完成后再在开发数据上按选定 S 拟合，并把最终测试集留到一次评估。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d4-formula",
+          "file": "d-subset-selection.tex",
+          "display": "d-subset-selection"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "验证风险估计的是候选选择规则在未参与拟合的数据上的表现。测试集若参与选择，就会把选择过程也纳入泄漏。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

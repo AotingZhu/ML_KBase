@@ -1,0 +1,126 @@
+{
+  "id": "ml-hyperparameter-tuning",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "问题：超参数选择如何把“训练模型”和“比较配置”分成两个优化层次？设 λ∈Λ 是候选超参数，训练算法 A 在训练子集上输出参数 θ̂_λ。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-formula-validation",
+      "file": "d-validation-risk.tex",
+      "display": "d-validation-risk"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-body",
+          "source": "对每个候选 λ，只使用训练子集 S_tr 运行训练算法，得到 θ̂_λ=A(S_tr;λ)。因此 λ 不直接等于模型参数，它决定参数拟合过程。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-formula",
+          "file": "d-hyperparameter-map.tex",
+          "display": "d-hyperparameter-map"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "把训练算法视为从数据和超参数到参数的映射，能区分内层拟合与外层选择。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-body",
+          "source": "在未参与该次拟合的验证集 S_val 上计算平均损失。对所有候选配置得到一组可比较的验证风险，外层选择使该风险最小的 λ。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-formula",
+          "file": "d-validation-risk.tex",
+          "display": "d-validation-risk"
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-formula-argmin",
+          "file": "d-tuning-argmin.tex",
+          "display": "d-tuning-argmin"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "验证风险的求和项来自同一个损失函数和同一验证划分。argmin 返回候选集合中达到最小值的元素，若并列需预先规定 tie-break 规则。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-body",
+          "source": "K 折交叉验证时，把开发数据划为 D_1,…,D_K。第 k 折用其余折训练、用 D_k 验证，得到 R_k(λ)，再对 K 个验证风险取平均，降低单次划分对选择的影响。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-formula",
+          "file": "d-kfold-risk.tex",
+          "display": "d-kfold-risk"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "每个样本在一次验证折中被评估，在其余折中用于训练。这里的平均是对折风险的平均，不是把测试集加入训练。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-body",
+          "source": "选定 λ̂ 后，可在全部开发数据上重训得到最终模型。最终测试集只用于一次报告性能，否则测试损失也会反过来影响配置选择。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d4-formula",
+          "file": "d-final-fit.tex",
+          "display": "d-final-fit"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "重训改变的是训练样本量，选定的超参数保持固定。测试隔离是外层评估无偏解释的必要条件。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

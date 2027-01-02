@@ -1,0 +1,126 @@
+{
+  "id": "ml-missing-imputation",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "问题：如何把缺失值替换为可计算的数值，同时保留缺失事实并避免评价数据泄漏？设 X_{ij} 是第 i 个样本的第 j 个特征，r_{ij}=1 表示观测到。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-formula-mask",
+      "file": "d-missing-mask.tex",
+      "display": "d-missing-mask"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-body",
+          "source": "定义缺失指示量 M_{ij}=1−r_{ij}。于是观测位置 M_{ij}=0，缺失位置 M_{ij}=1。该指示量把“数值缺失”和“数值为零”区分开。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-formula",
+          "file": "d-missing-mask.tex",
+          "display": "d-missing-mask"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "r_{ij} 只有 0 和 1，故 1−r_{ij} 正好交换两种状态。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-body",
+          "source": "对数值特征 j，只用训练集中 r_{ij}=1 的观测值估计代表位置。中位数 q_j 可定义为使观测值到它的绝对偏差和最小的任一解。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-formula",
+          "file": "d-imputation-median.tex",
+          "display": "d-imputation-median"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "中位数是绝对损失的最小化解。样本数为偶数时可能有一段最优区间，应规定取中点或使用实现默认值。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-body",
+          "source": "把估计出的 q_j 应用于每个样本：观测值原样保留，缺失值替换为 q_j。为了让模型知道替换发生过，可以把 M_{ij} 与填补后的数值一起作为输入。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-formula",
+          "file": "d-impute-rule.tex",
+          "display": "d-impute-rule"
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-formula-indicator",
+          "file": "d-impute-with-indicator.tex",
+          "display": "d-impute-with-indicator"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "分段定义直接对应 r_{ij}=1 和 r_{ij}=0 两种情况。增加 M 不恢复原始缺失值，只显式传递缺失模式。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-body",
+          "source": "在交叉验证或训练验证划分中，每个训练折单独拟合 q_j，再把该 q_j 应用于对应验证折。若先用全体数据估计 q_j，验证或测试分布就参与了训练前处理。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d4-formula",
+          "file": "d-fold-imputation.tex",
+          "display": "d-fold-imputation"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "填补器是训练流程的一部分，必须遵守与模型参数相同的数据隔离规则。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

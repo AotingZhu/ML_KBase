@@ -1,0 +1,120 @@
+{
+  "id": "ml-data-leakage",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "问题：为什么把训练集和测试集合并后拟合预处理统计量，会使测试性能估计失去独立性？设数据先划分为训练集 S_tr 和测试集 S_te，目标是只用 S_tr 拟合变换，再把同一个变换应用到两部分。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-formula-split",
+      "file": "d-split-mean.tex",
+      "display": "d-split-mean"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-body",
+          "source": "设第 j 个特征在训练集和测试集上的观测数分别为 n_tr、n_te，均值分别为 μ_tr、μ_te。总样本数 n=n_tr+n_te。预处理的目标是估计一个只依赖训练数据的统计量。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-formula",
+          "file": "d-split-mean.tex",
+          "display": "d-split-mean"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "均值的定义是观测值之和除以观测数。这里先明确分割，后续才能判断某个统计量是否使用了评价数据。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-body",
+          "source": "若错误地在合并数据上计算均值，合并后的均值等于两部分总和相加再除以总样本数。把各部分均值替换为各自的总和，可得到它是训练均值和测试均值的加权平均。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-formula",
+          "file": "d-leaked-mean.tex",
+          "display": "d-leaked-mean"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "代入 μ_tr=(1/n_tr)∑_{i∈S_tr}x_i 和 μ_te=(1/n_te)∑_{i∈S_te}x_i，只使用代数代换与 n=n_tr+n_te。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-body",
+          "source": "因此合并均值对任意一个测试观测 x_k 都有正的依赖。对 x_k 求偏导，得到 1/n。测试集的数值已经改变了训练阶段使用的中心化变换，即使没有使用测试标签，也发生了信息泄漏。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-formula",
+          "file": "d-leakage-dependence.tex",
+          "display": "d-leakage-dependence"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "对线性平均求偏导时，只有 x_k 的系数保留。训练统计量 μ_tr 则只含训练观测，对测试观测的偏导为 0。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-body",
+          "source": "正确流程先用训练集均值 μ_tr 拟合，再对任意样本应用 x'=(x−μ_tr)/σ_tr。这样测试变换的参数在测试样本到达前已经固定。若 σ_tr>0，变换有定义，且测试样本只作为一次独立的风险评估输入。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d4-formula",
+          "file": "d-proper-transform.tex",
+          "display": "d-proper-transform"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "标准化定义要求训练标准差非零。关键条件是参数只由 S_tr 估计，应用阶段不能重新估计。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}

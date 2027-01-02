@@ -1,0 +1,120 @@
+{
+  "id": "ml-least-squares-loss",
+  "title": "数学推导",
+  "blocks": [
+    {
+      "kind": "text",
+      "anchor": "d-intro",
+      "source": "问题：最小二乘损失的闭式解如何从逐样本平方误差推导出来？设加入截距后的设计矩阵为 X∈R^{n×p}，参数 β∈R^p，标签 y∈R^n。",
+      "marks": []
+    },
+    {
+      "kind": "latex",
+      "anchor": "d-formula-objective",
+      "file": "d-ls-objective.tex",
+      "display": "d-ls-objective"
+    }
+  ],
+  "derivation": [
+    {
+      "id": "d1",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d1-body",
+          "source": "第 i 个样本预测为 x_i^Tβ，残差向量为 r=y−Xβ。把各残差平方相加并除以 n，得到均方最小二乘目标。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d1-formula",
+          "file": "d-ls-objective.tex",
+          "display": "d-ls-objective"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d1-basis",
+          "source": "X 的第 i 行是 x_i^T，因此 Xβ 的第 i 个分量正好是第 i 个预测。二范数平方等于分量平方和。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d2-body",
+          "source": "将二次型展开为 y^Ty−2β^TX^Ty+β^TX^TXβ。对 β 求梯度，常数项梯度为零，线性项给出 −2X^Ty，二次项给出 2X^TXβ。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d2-formula",
+          "file": "d-ls-gradient.tex",
+          "display": "d-ls-gradient"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d2-basis",
+          "source": "X^TX 是对称矩阵，因此 ∇_β(β^TX^TXβ)=2X^TXβ。所有乘积维度均为标量。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d3-body",
+          "source": "令梯度为零并约去公共因子 2/n，得到正规方程 X^TXβ=X^Ty。若 X^TX 可逆，左乘其逆得到唯一的闭式解。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d3-formula",
+          "file": "d-normal-equation.tex",
+          "display": "d-normal-equation"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d3-basis",
+          "source": "令梯度为零只给出候选驻点。平方损失的 Hessian 为 (2/n)X^TX，半正定，因此目标是凸函数；可逆时 Hessian 正定，驻点就是唯一全局最小点。",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "body": [
+        {
+          "kind": "text",
+          "anchor": "d4-body",
+          "source": "若 X^TX 奇异，普通逆不存在。此时最小二乘解可能不唯一，可用 Moore–Penrose 伪逆得到最小范数解，并且所有解都满足正规方程。",
+          "marks": []
+        },
+        {
+          "kind": "latex",
+          "anchor": "d4-formula",
+          "file": "d-pseudoinverse-solution.tex",
+          "display": "d-pseudoinverse-solution"
+        }
+      ],
+      "basis": [
+        {
+          "kind": "text",
+          "anchor": "d4-basis",
+          "source": "伪逆适用于秩不足或非方阵情形。不能在奇异矩阵上继续使用普通逆的公式。",
+          "marks": []
+        }
+      ]
+    }
+  ]
+}
